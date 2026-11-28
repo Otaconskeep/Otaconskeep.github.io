@@ -98877,14 +98877,48 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
       "title": "llama.cpp b12835",
-      "summary": "TP: can assign data to single device ( #32983 )",
+      "summary": "TP: can assign data to single device ( #32983 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-28T12:26:44Z",
+      "published": "2026-11-28T17:11:24Z",
       "added_at": "2026-11-28T14:32:02Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/a7b1cb3e2024e4bf.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "title": "b12839: HIP: implement a ddp path for sum reduction operator (#32215)",
+      "summary": "HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds_swizzle hip: when lane0 only is used, handle fast warp_reduce_su",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-11-28T14:28:54Z",
+      "added_at": "2026-11-28T17:32:01Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/c2ea83863dbd3dfd.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+      "title": "b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+      "summary": "HIP: few-row MMQ with WMMA for RDNA3.5 Port of the few-row MMQ kernel to RDNA3 with 16x16x16 int8 WMMA, for up to 16 src1 columns. src1 is the A operand and src0 the B operand so the row scales stay lane-local. src1 gets its own quantizer layout. Covers Q4_K, Q5_K, Q6_K and IQ4_N",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-11-28T12:27:36Z",
+      "added_at": "2026-11-28T17:32:01Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/2fa369193149020a.png",
       "video": "",
       "categories": [
         "local-models",
