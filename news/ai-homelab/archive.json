@@ -98756,15 +98756,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828",
-      "title": "b12828: model : expand Inkling 2 tau after embeddings (#33186)",
-      "summary": "model : inkling2 expand tau after the embeddings model : build inkling2 embeddings before tau",
+      "title": "llama.cpp b12828",
+      "summary": "model : expand Inkling 2 tau after embeddings ( #33186 ) model : inkling2 expand tau after the embeddings model : build inkling2 embeddings before tau Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-28T10:09:28Z",
+      "published": "2026-11-28T12:06:57Z",
       "added_at": "2026-11-28T12:02:02Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/f69caa651940129c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830",
+      "title": "b12830: chat : Allow K2 Horizon tool call during thought (#32993)",
+      "summary": "Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon. K2 Horizon models can emit tool calls without closing the thinking block. Without this fix the parser would only stop on explicit end tag, and the tool call was lost without executing. W",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-11-28T11:22:49Z",
+      "added_at": "2026-11-28T12:32:04Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/95ba2e621180dabf.png",
       "video": "",
       "categories": [
         "local-models",
