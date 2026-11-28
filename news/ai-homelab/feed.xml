@@ -3,13 +3,41 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-11-28T04:21:28Z</lastBuildDate>
+<lastBuildDate>2026-11-28T13:42:25Z</lastBuildDate>
+<item>
+<title>llama.cpp b12832</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12832</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12832</guid>
+<pubDate>2026-11-28T13:54:44Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/aa441d49c2f36d9a.png" alt=""><p>Article · llama.cpp. ggml : add CONCAT backward pass ( #32151 ) Each input&#x27;s gradient is a view of the output gradient at its offset along dim, made contiguous. Mark a and b as params so grad mode checks the op, with grad_nmax raised to 40000 to keep the default shapes. The output is weighted by rand</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12831</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12831</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12831</guid>
+<pubDate>2026-11-28T13:36:27Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9a2d3c87e0218f17.png" alt=""><p>Article · llama.cpp. ggml-cpu: optimize s390x vector intrinsic ( #32253 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website:</p>]]></description>
+</item>
 <item>
 <title>llama.cpp b12830</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12830</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12830</guid>
 <pubDate>2026-11-28T13:03:46Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/95ba2e621180dabf.png" alt=""><p>Article · llama.cpp. chat : Allow K2 Horizon tool call during thought ( #32993 ) Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon. K2 Horizon models can emit tool calls without closing the thinking block. Without this fix the parser would only stop on expli</p>]]></description>
+</item>
+<item>
+<title>I&#x27;ve been working on Mnemo, an open-source, self-hosted learning app that turns your existing AI agent into a personal learning companion. Turn PDF</title>
+<link>https://mastodon.social/@leotrax3d/117694194227668791</link>
+<guid isPermaLink="true">https://mastodon.social/@leotrax3d/117694194227668791</guid>
+<pubDate>Sat, 28 Nov 2026 13:01:23 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #selfhosting. s, notes, websites and videos into flashcards, mind maps, quizzes and study plans. Local-first, bring your own AI (Claude Code, Codex, Ollama), and no telemetry or cloud dependency Still early in development, but ready to explore. GitHub:]]></description>
+</item>
+<item>
+<title>Heretic Author p-e-w&#x27;s &quot;Farewell&quot; post</title>
+<link>https://reddthat.com/post/77364304</link>
+<guid isPermaLink="true">https://reddthat.com/post/77364304</guid>
+<pubDate>Sat, 28 Nov 2026 12:57:32 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>llama.cpp b12828</title>
@@ -19,11 +47,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f69caa651940129c.png" alt=""><p>Article · llama.cpp. model : expand Inkling 2 tau after embeddings ( #33186 ) model : inkling2 expand tau after the embeddings model : build inkling2 embeddings before tau Website:</p>]]></description>
 </item>
 <item>
-<title>b12831: ggml-cpu: optimize s390x vector intrinsic (#32253)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12831</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12831</guid>
-<pubDate>2026-11-28T11:47:38Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9a2d3c87e0218f17.png" alt=""><p>Article · llama.cpp. Signed-off-by: Aaron Teo aaron.teo1@ibm.com</p>]]></description>
+<title>b12833: webgpu : add CONV_TRANSPOSE_1D support (#32719)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12833</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12833</guid>
+<pubDate>2026-11-28T12:05:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/af809f7b109cffb7.png" alt=""><p>Article · llama.cpp. webgpu : add CONV_TRANSPOSE_1D support webgpu : remove redundant CONV_TRANSPOSE_1D checks</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12827</title>
@@ -38337,13 +38365,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
 </item>
 <item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>2026-09-24T07:26:37-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
 <link>https://www.reddit.com/r/ollama/comments/1wp1lct/the_alignment_tax_is_ruining_agentic_workflows/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/ollama/comments/1wp1lct/the_alignment_tax_is_ruining_agentic_workflows/</guid>
@@ -38454,13 +38475,6 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
-</item>
-<item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>2026-09-23T11:17:55-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -38792,6 +38806,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -38818,6 +38839,13 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -39524,7 +39552,7 @@
 <link>https://blawg.pages.dev/ollama-vs-llama-server</link>
 <guid isPermaLink="true">https://blawg.pages.dev/ollama-vs-llama-server</guid>
 <pubDate>Sun, 12 Jul 2026 12:22:17 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>Rebuilding My Homelab with Compose, Ruby, IPv6, and No Kubernetes</title>
