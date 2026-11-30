@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-11-30T04:17:51Z</lastBuildDate>
 <item>
+<title>llama.cpp b12859</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12859</guid>
+<pubDate>2026-11-30T11:32:02Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f3e8694da0986bb0.png" alt=""><p>Article · llama.cpp. ggml : clean up FA bias API ( #33178 ) ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration,</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12858</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12858</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12858</guid>
@@ -52,13 +59,6 @@
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
 <pubDate>2026-11-30T07:51:50Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. chore: ⬆️ Update leejet/stable-diffusion.cpp to `b3319c02f7a7…</p>]]></description>
-</item>
-<item>
-<title>b12859: ggml : clean up FA bias API (#33178)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12859</guid>
-<pubDate>2026-11-30T07:39:56Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f3e8694da0986bb0.png" alt=""><p>Article · llama.cpp. ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, th</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12856</title>
