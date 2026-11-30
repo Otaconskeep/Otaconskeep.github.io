@@ -44,7 +44,7 @@
 <link>https://lemmy.world/post/55043557</link>
 <guid isPermaLink="true">https://lemmy.world/post/55043557</guid>
 <pubDate>Mon, 30 Nov 2026 17:29:43 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by trilobite to selfhosted -27 points | 26 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by trilobite to selfhosted -28 points | 28 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about]]></description>
 </item>
 <item>
 <title>n8n@2.50.5</title>
@@ -59,6 +59,20 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
 <pubDate>2026-11-30T17:00:48Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 2.50.5 (2026-11-30) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45685 ) ( 045bbca ) Features core: Enable workflow suggestions and self-healing by default ( #45796 ) ( f978d7c )</p>]]></description>
+</item>
+<item>
+<title>b12877: ggml : add HRX backend (experimental, TinyStories-15M) (#32700)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12877</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12877</guid>
+<pubDate>2026-11-30T16:16:32Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3d3404cbac263a43.png" alt=""><p>Article · llama.cpp. ggml : add HRX backend (experimental, TinyStories-15M) New ggml backend for AMD GPUs using the HRX runtime. Kernels are written in Loom and JIT-compiled at first use. Ops are dispatched one node at a time; shapes and strides are passed as launch scalars. This version has only the</p>]]></description>
+</item>
+<item>
+<title>b12873: gguf: reject keys and tensor names containing NUL bytes (#33355)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12873</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12873</guid>
+<pubDate>2026-11-30T15:30:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/94a4709532ba6ba7.png" alt=""><p>Article · llama.cpp. gguf: reject keys and tensor names containing NUL bytes Keys and tensor names are compared as full strings when checking for duplicates, but looked up as C strings by gguf_find_key and ggml_set_name. A key such as tokenizer.chat_template0x therefore shadows the real key for llama</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12872</title>
