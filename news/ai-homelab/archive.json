@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master",
-      "summary": "chore: ⬆️ Update leejet/stable-diffusion.cpp to `b3319c02f7a7…",
+      "title": "dev-master: fix(ci): attach the add-on catalog after a tag retry (#13596)",
+      "summary": "Finalize when both the public release and its tag catalog exist. A late packaging retry can then attach the index without a release rerun. Signed-off-by: Ettore Di Giacinto mudler@localai.io Co-authored-by: Ettore Di Giacinto mudler@localai.io",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-30T07:51:50Z",
+      "published": "2026-11-30T20:33:56Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99589,7 +99589,7 @@
     {
       "url": "https://lemmy.world/post/55043557",
       "title": "(maybe OT) AI has broken RSA",
-      "summary": "submitted by trilobite to selfhosted -25 points | 26 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about",
+      "summary": "submitted by trilobite to selfhosted -27 points | 26 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -99656,15 +99656,49 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870",
-      "title": "b12870: hexagon: add support for online FWHT-32 and Quant Scales (#33347)",
-      "summary": "hexagon : add online FWHT-32 rotation for HMX W8A8 matmul hexagon : add quant scale tensor support and fuse weight scales into matmul hexagon : add support for F8_E4M3 hexagon : fuse rms_norm into mul_mat hexagon : split matmul-ops.c into separate HMX-F16, HMX-W8A8, and HVX files",
+      "title": "llama.cpp b12870",
+      "summary": "hexagon: add support for online FWHT-32 and Quant Scales ( #33347 ) hexagon : add online FWHT-32 rotation for HMX W8A8 matmul hexagon : add quant scale tensor support and fuse weight scales into matmul hexagon : add support for F8_E4M3 hexagon : fuse rms_norm into mul_mat hexagon",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-30T14:23:29Z",
+      "published": "2026-11-30T21:30:14Z",
       "added_at": "2026-11-30T21:32:12Z",
       "image": "https://opengraph.githubassets.com/3852bde97b431ba77a5590465d6000e22b6b5a38c05af7af998bd4deea1addec/ggml-org/llama.cpp/releases/tag/b12870",
       "file": "media/941d7000a1c7f833.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12872",
+      "title": "llama.cpp b12872",
+      "summary": "server: run tool commands as a job ended with everything it started (…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-11-30T15:09:01Z",
+      "added_at": "2026-11-30T22:02:08Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/580185ea424b4658.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12871",
+      "title": "llama.cpp b12871",
+      "summary": "vulkan: handle ADD_ID with more tokens than maxComputeWorkGroupCount[…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-11-30T14:40:16Z",
+      "added_at": "2026-11-30T22:02:08Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/d6d5f3aecb6e3847.png",
       "video": "",
       "categories": [
         "local-models",
