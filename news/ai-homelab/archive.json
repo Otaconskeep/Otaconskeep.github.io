@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "2.49.9 (2026-11-30) Bug Fixes core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45454 ) ( f243df4 ) core: Assign binary data stored before its execution to that execution ( #45520 ) ( a2a08c2 ) core: Stop retrying permanent LLM provider errors ( #4546",
+      "summary": "3.4.1 (2026-11-26) Bug Fixes ai-builder: Apply the configured reasoning effort to OpenRouter ( #45004 ) ( 93a9bd9 ) Apply execution data size limit in MCP get_workflow_execution ( #45097 ) ( 3b3939d ) Community package supportedNodesApiVersion v3 compatibility ( 136be23 ) core, e",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-30T08:19:28Z",
+      "published": "2026-12-01T08:59:24Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "2.50.5 (2026-11-30) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45685 ) ( 045bbca ) Features core: Enable workflow suggestions and self-healing by default ( #45796 ) ( f978d7c )",
+      "summary": "3.5.0 (2026-12-01)",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-30T17:00:48Z",
+      "published": "2026-12-01T08:56:35Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -100042,6 +100042,40 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12893",
+      "title": "b12893: webgpu: split the GDN replay into a separate pipeline (#33289)",
+      "summary": "add replay pipeline to GDN add switching between 1-pass and 2-pass path depding on the maxStorageBuffersPerShaderStage of the platform.",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T08:22:15Z",
+      "added_at": "2026-12-01T09:02:09Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/228d47fefc5ce2e1.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.0",
+      "title": "n8n@3.5.0",
+      "summary": "3.5.0 (2026-12-01)",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T08:58:17Z",
+      "added_at": "2026-12-01T09:02:16Z",
+      "image": "https://opengraph.githubassets.com/46ac2f6d498ab8d3a7da5c68c9e15c2f49196e46735248b92c9b3b77b2954f20/n8n-io/n8n/releases/tag/n8n%403.5.0",
+      "file": "media/fe168eab5e993039.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
