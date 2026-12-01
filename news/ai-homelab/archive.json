@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(addons): forward the chat turn mark of a call to the owner",
-      "summary": "In distributed mode a frontend forwards an add-on call to the owner. The mark that says the call runs inside a chat turn lives only in the context, so it was lost on the way. A proposal confirmation that a chat turn applies then reached the owner as a plain call. The owner did no",
+      "title": "dev-master: fix(launcher): always exit when Quit is chosen from the tray (#13626)",
+      "summary": "shutdown() set quitRequested before its first step and ran the tray and notifier steps with no guard around them. A throw or a stall in any step left the app alive with the guard set, so every later quit request (tray, Cmd+Q, dock) was ignored and the window stayed up after the s",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T20:53:40Z",
+      "published": "2026-12-01T21:58:24Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -100993,15 +100993,49 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12909",
-      "title": "b12909: vulkan: read IQ1/IQ2/IQ3 grid tables from a storage buffer (#32915)",
-      "summary": "Upload the grid tables once per device and copy them to shared memory from a storage buffer instead of from GLSL constant arrays, avoiding divergent constant loads in init_iq_shmem. Assisted-by: Claude Opus 5.5",
+      "title": "llama.cpp b12909",
+      "summary": "vulkan: read IQ1/IQ2/IQ3 grid tables from a storage buffer ( #32915 ) Upload the grid tables once per device and copy them to shared memory from a storage buffer instead of from GLSL constant arrays, avoiding divergent constant loads in init_iq_shmem. Assisted-by: Claude Opus 5.5",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T14:42:58Z",
+      "published": "2026-12-01T22:17:35Z",
       "added_at": "2026-12-01T22:02:08Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/e1020d854e3bafac.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12910",
+      "title": "llama.cpp b12910",
+      "summary": "gguf: document and test the NUL byte rule for keys and tensor names (…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T14:43:55Z",
+      "added_at": "2026-12-01T22:32:07Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/a9ea1b7c75cae13f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.0",
+      "title": "LiteLLM v1.112.0",
+      "summary": "Verify Docker Image Signature cosign verify \\ --certificate-identity",
+      "source": "LiteLLM",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T22:24:54Z",
+      "added_at": "2026-12-01T22:32:10Z",
+      "image": "https://opengraph.githubassets.com/93137d8ca34e574fc703778bde8f66c94e6841a2b022b99b05b9b74a31c150fe/BerriAI/litellm/releases/tag/v1.112.0",
+      "file": "media/e535ead1f0be0f1f.png",
       "video": "",
       "categories": [
         "local-models",
