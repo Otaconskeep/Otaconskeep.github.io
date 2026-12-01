@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(ui): load the chat page's translations with its chunk",
-      "summary": "Send on Home preloads the chat page chunk, so the page renders at once when Home navigates to the new chat. Since the page dock came to the chat page, the page and its Dock button also read the \"pages\" translations, which Home never loads. The first render of the chat page then s",
+      "title": "dev-master: fix(chat): draw addon composer buttons like the other bar buttons",
+      "summary": "The addon buttons in the chat composer were plain buttons with only the home-attach-btn class, so the browser drew its own grey button face behind them. The icon inside also kept the tile of the addon gallery: a filled background, and a coloured plate with a white letter when the",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T11:38:52Z",
+      "published": "2026-12-01T12:43:14Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99589,7 +99589,7 @@
     {
       "url": "https://lemmy.world/post/55043557",
       "title": "(maybe OT) AI has broken RSA",
-      "summary": "submitted by trilobite to selfhosted -49 points | 40 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about",
+      "summary": "submitted by trilobite to selfhosted -51 points | 40 comments I was reading on a news (fact checking news site) that Anthropic and/or OpenAI may have broken RSA encryption. If that were to be true, we are all screwed. But that has made me wonder whether i should be thinking about",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -100196,6 +100196,23 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://sh.itjust.works/post/70747092",
+      "title": "Olmicro, from 275 million to 2.7 billion parameters.",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Tue, 01 Dec 2026 04:17:33 +0000",
+      "added_at": "2026-12-01T14:02:07Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
       ]
     }
   ]
