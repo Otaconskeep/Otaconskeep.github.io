@@ -2113,7 +2113,7 @@
       "url": "https://blawg.pages.dev/ollama-vs-llama-server",
       "title": "Ollama vs. Llama.cpp – Quick Benchmark",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · llama.cpp",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 12 Jul 2026 12:22:17 +0000",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · llama.cpp",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -100285,11 +100285,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12904",
       "title": "llama.cpp b12904",
-      "summary": "vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compil…",
+      "summary": "vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compilers - part 1: accumulate folding ( #32528 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T14:08:27Z",
+      "published": "2026-12-01T20:16:45Z",
       "added_at": "2026-12-01T19:32:06Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/f1d9fe3b732249d6.png",
@@ -100314,6 +100314,664 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12905",
+      "title": "b12905: cuda : use dst strides in unary_op_kernel_strided (#33322)",
+      "summary": "Index dst via dst->nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding. Assisted-by: Antigravity",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T14:23:34Z",
+      "added_at": "2026-12-01T20:32:07Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/53faa1dd7bdefe99.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/stemdeck",
+      "title": "StemDeck Is a Self-Hosted Music Studio for Separating Vocals and Instruments",
+      "summary": "StemDeck is a free, self-hosted music separation studio that lets you isolate instruments, practice with individual tracks, and process audio locally without cloud uploads.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 30 Nov 2026 13:16:44 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/527?v=1796044604",
+      "file": "media/88dfdd78377ed019.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/inkheart",
+      "title": "Inkheart: A Lightweight Self-Hosted PDF Library and Reader",
+      "summary": "Inkheart is a lightweight, self-hosted PDF library that keeps your existing folder structure intact while adding full-text search, browser-based reading, progress tracking, and collections.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sun, 29 Nov 2026 16:19:03 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/526?v=1795969143",
+      "file": "media/3752e11a989777b0.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/llm-wiki-v2",
+      "title": "LLM Wiki v2 Turns Your Documents Into a Self-Hosted AI Knowledge Base",
+      "summary": "LLM Wiki v2 is a self-hosted knowledge management tool that uses AI to organize documents into Markdown notes, answer questions with citations, and provide persistent memory for AI assistants.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 27 Nov 2026 11:33:04 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/525?v=1795779184",
+      "file": "media/f4bd9327de32d027.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/fossfeed-is-live",
+      "title": "FossFeed Is LIVE (Soft Launch)",
+      "summary": "Welcome to FossFeed where activity matters more than stars!",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Thu, 26 Nov 2026 19:55:17 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/1?v=1796067816",
+      "file": "media/0c64052a8f9df354.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/serveros",
+      "title": "ServerOS: A Self-Hosted Control Panel for Managing Your Linux Servers",
+      "summary": "ServerOS is an open-source control panel for managing existing Linux servers. Deploy applications, monitor resources, automate workflows, and manage backups through a centralized web interface.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Thu, 26 Nov 2026 11:36:11 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/524?v=1795692971",
+      "file": "media/09508565236a1918.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/openpost",
+      "title": "OpenPost Combines Social Media Scheduling, Content Creation, and Automation in One Self-Hosted App",
+      "summary": "OpenPost is an open-source social media scheduler with built-in image and video editing, workflow automation, and support for 16 platforms. Here's what to know about self-hosting it.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 25 Nov 2026 11:31:05 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/523?v=1795606265",
+      "file": "media/c141a45a2b867a2d.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/haven",
+      "title": "Haven: A Self-Hosted Discord Alternative for Private Communities",
+      "summary": "Haven is an open-source, self-hosted Discord alternative featuring private messaging, voice and video chat, screen sharing, and community management.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Tue, 24 Nov 2026 11:44:07 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/522?v=1795520647",
+      "file": "media/8a9fa244293a583f.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/solidping",
+      "title": "SolidPing: Self-Hosted Uptime Monitoring With Distributed Checks and Incident Management",
+      "summary": "SolidPing is an open-source, self-hosted uptime monitoring platform with distributed checks, incident management, alerting, and public status pages.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 23 Nov 2026 13:15:07 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/521?v=1795439706",
+      "file": "media/7892aab4c25ca3c3.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/dockmesh",
+      "title": "Dockmesh is a Self-Hosted Docker Manager for Multiple Servers",
+      "summary": "Dockmesh is a self-hosted Docker manager for controlling containers across multiple servers, with Compose support, backups, and a central web dashboard.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sun, 22 Nov 2026 14:24:19 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/520?v=1795357459",
+      "file": "media/197d6c7a50337fa6.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/artcraft",
+      "title": "ArtCraft: Ten Open-Source Creative Apps in One LinuxServer Docker Container",
+      "summary": "I am always interested in finding new open-source software, especially when it offers free alternatives to programs that usually cost money. ArtCraft is a project I recently came across that has quite a few creative apps for photo editing, graphic design, video editing and more. ",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 21 Nov 2026 13:34:18 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/519?v=1795268058",
+      "file": "media/f1b793f0d7499930.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/qrdx",
+      "title": "QRdx is an Open-Source QR Code Generator You Can Self-Host",
+      "summary": "QRdx is an open-source QR code generator with customizable designs, dynamic links, scan analytics, and hosted pages. Here's what it offers and how to self-host it.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 21 Nov 2026 12:03:17 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/518?v=1795262597",
+      "file": "media/7de80fa6b2abe547.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/holyarrs",
+      "title": "HolyArrs: One Self-Hosted App for Your Entire Media Stack",
+      "summary": "HolyArrs combines Sonarr, Radarr, Lidarr, Prowlarr, and other media management tools into one self-hosted application for your homelab.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 20 Nov 2026 15:02:32 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/517?v=1795186952",
+      "file": "media/a43ed56d11dd65d1.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/posteryard",
+      "title": "Posteryard Brings Clean, Consistent Posters to Plex, Jellyfin, and Emby",
+      "summary": "Posteryard automatically creates clean, consistent artwork for Plex, Jellyfin, and Emby, complete with quality badges, streaming logos, and automatic updates.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 20 Nov 2026 11:49:48 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/516?v=1795175388",
+      "file": "media/0070c2eb115f5a52.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/pulse-self-hosted-proxmox-docker-monitoring",
+      "title": "Pulse Monitors Your Proxmox and Docker Servers From One Dashboard",
+      "summary": "Pulse is a self-hosted monitoring dashboard for Proxmox and Docker, with resource tracking, backup monitoring, and customizable alerts.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Thu, 19 Nov 2026 12:19:13 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/515?v=1795090753",
+      "file": "media/44cb501d4b305e44.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/freehire",
+      "title": "FreeHire Is an Open-Source Job Search Engine You Can Self-Host",
+      "summary": "FreeHire is an open-source, self-hostable job search platform that aggregates listings from company career pages while offering resume tools, application tracking, job alerts, and optional AI assistance.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 18 Nov 2026 18:40:01 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/514?v=1795027201",
+      "file": "media/27ffbda790d3d0ec.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/droppedneedle",
+      "title": "DroppedNeedle Is a Self-Hosted Music Request and Discovery App",
+      "summary": "DroppedNeedle brings music requests, automated downloads, discovery, and library management together in a self-hosted application that integrates with your existing music servers.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 18 Nov 2026 12:57:23 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/513?v=1795006643",
+      "file": "media/4a69072a28713e03.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/what-cant-be-self-hosted-reddit-discussion",
+      "title": "What Can't Be Self-Hosted? Reddit Has Some Interesting Answers",
+      "summary": "What services can't be self-hosted? Reddit's r/selfhosted community debates the limits of running your own infrastructure, from email deliverability and payment processing to digital trust and cloud-dependent services.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 18 Nov 2026 11:45:53 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/512?v=1795002461",
+      "file": "media/c81686296bbd8c72.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/unsloth",
+      "title": "Unsloth Lets You Run and Fine-Tune AI Models on Your Own Hardware",
+      "summary": "Unsloth is an open-source tool for running and fine-tuning AI models on your own hardware, with reduced VRAM requirements and a browser-based interface.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Tue, 17 Nov 2026 11:45:08 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/511?v=1794915909",
+      "file": "media/1ea01cfb353f215f.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/telltaledns",
+      "title": "TelltaleDNS Helps You See What’s Really Happening on Your Network",
+      "summary": "TelltaleDNS is a self-hosted DNS resolver and ad blocker with per-device filtering, detailed query insights, encrypted DNS, and clustering support.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 16 Nov 2026 11:25:58 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/510?v=1794828358",
+      "file": "media/7f674714dd992c1a.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/someone-put-a-self-hosted-dashboard-on-a-31-5-inch-color-e-ink-display",
+      "title": "Someone Put a Self-Hosted Dashboard on a 31.5-Inch Color E-Ink Display",
+      "summary": "A developer turned a massive 31.5-inch color e-ink display into a self-hosted dashboard using Tesserae. The setup caught Reddit's attention, especially its $1,299 price tag.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sun, 15 Nov 2026 18:09:52 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/509?v=1794766192",
+      "file": "media/572622d38edf6891.jpg",
+      "video": "",
+      "categories": [
+        "homelab",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/thingport-a-self-hosted-3d-printing-model-library",
+      "title": "Thingport: A Self-Hosted 3D Printing Model Library",
+      "summary": "Thingport is a self-hosted 3D printing model library that imports designs from MakerWorld, Printables, and Thingiverse, with built-in previews and organization tools.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sun, 15 Nov 2026 12:22:09 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/508?v=1794745329",
+      "file": "media/ec29bcd197078c08.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/raspberry-pi-5-router-pi-dock-wifi",
+      "title": "Someone Built a Raspberry Pi 5 Router, and It Looks Absolutely Ridiculous",
+      "summary": "A community member built a homemade router using a Raspberry Pi 5, two Wi-Fi cards, and a tower of expansion boards. The open-source Pi-Dock-Wifi project includes Pi-hole, Docker Compose, and its own web dashboard.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 14 Nov 2026 21:39:41 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/507?v=1794692381",
+      "file": "media/d9b67bd27b869774.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/comicarr",
+      "title": "Comicarr: A Self-Hosted Comic and Manga Manager for Your Library",
+      "summary": "Comicarr is a self-hosted comic and manga manager that tracks missing issues, automates downloads, organizes collections, and integrates with your existing media setup.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 14 Nov 2026 16:57:40 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/506?v=1794675460",
+      "file": "media/223843653e62fd4a.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/floppy-self-hosted-trakt-alternative",
+      "title": "Floppy is a Self-Hosted Alternative to Trakt for Tracking All Your Media",
+      "summary": "Floppy is a self-hosted Trakt alternative that tracks your movies, TV shows, books, and games, with automatic watch history syncing from Jellyfin and Plex.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 14 Nov 2026 12:19:13 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/505?v=1794658753",
+      "file": "media/dcfbf9504cd27069.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/docknest",
+      "title": "DockNest Backs Up Your Docker Apps and Tests Whether They Can Be Restored",
+      "summary": "DockNest is a self-hosted Docker backup and recovery tool that automates backups, tests restores, and helps migrate applications between servers.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 13 Nov 2026 14:12:33 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/504?v=1794579262",
+      "file": "media/d871f6f3960f9e5b.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/crowdsec-or-fail2ban",
+      "title": "CrowdSec or Fail2ban? Which One Makes More Sense for a Homelab?",
+      "summary": "Fail2ban keeps server protection simple, while CrowdSec adds community threat intelligence. Which makes more sense in a homelab?",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Thu, 12 Nov 2026 11:47:14 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/503?v=1794484034",
+      "file": "media/5b531c884ecada2a.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/foss-community-tired-of-ai-clones",
+      "title": "FOSS Is Getting Tired of AI Clones",
+      "summary": "Vibe-coded apps are flooding GitHub, and the FOSS community is growing frustrated. Are these projects helping open source or making it harder to find quality software?",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 11 Nov 2026 16:17:52 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/502?v=1794413872",
+      "file": "media/7389424d102b41a5.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/alexandrie",
+      "title": "Alexandrie is a Self-Hosted Obsidian Alternative for Notes and Documentation",
+      "summary": "Alexandrie is a self-hosted alternative to Obsidian with Markdown editing, offline access, shared workspaces, and tools for organizing notes and documentation",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Wed, 11 Nov 2026 11:57:40 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/501?v=1794398260",
+      "file": "media/72a66cbb852ae530.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/tailscale-access-controls-homelab",
+      "title": "Tailscale Part 5: Securing Your Homelab with Access Controls",
+      "summary": "Learn how to secure your Tailscale network with device approval and access controls, giving you more control over who can access your homelab.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Tue, 10 Nov 2026 16:13:52 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/500?v=1794327232",
+      "file": "media/9fc4a13a1fa7c76a.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/anchor",
+      "title": "Anchor is a Self-Hosted Google Keep Alternative That Works Offline",
+      "summary": "Anchor is a self-hosted note-taking app with offline editing, mobile apps, note history, and automatic syncing between devices.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Tue, 10 Nov 2026 12:19:59 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/499?v=1794313199",
+      "file": "media/b5f31fbe9ee99d19.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/tailscale-exit-nodes-homelab",
+      "title": "Tailscale Part 4: Route Your Internet Traffic Through Home With Exit Nodes",
+      "summary": "Learn how Tailscale exit nodes let you securely route your internet traffic through your home connection while traveling or using public Wi-Fi.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 09 Nov 2026 13:48:59 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/498?v=1794232139",
+      "file": "media/bac7f676f37c09af.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/audiosilo",
+      "title": "AudioSilo is a Self-Hosted Audiobook Server From the Developer Behind Heimdall",
+      "summary": "AudioSilo is a free, self-hosted audiobook server from the developer behind Heimdall, featuring native mobile apps, offline listening, and progress syncing.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 09 Nov 2026 11:47:17 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/497?v=1794224837",
+      "file": "media/6bfbe9bc108b4fd6.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/tailscale-magicdns-homelab",
+      "title": "Tailscale Part 3: Make Remote Access Easier With MagicDNS",
+      "summary": "Tired of remembering IP addresses? Learn how Tailscale MagicDNS lets you access your homelab using simple device names instead.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sun, 08 Nov 2026 13:31:15 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/496?v=1794144675",
+      "file": "media/db594631b4bd9c0c.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/i-debloated-my-fire-tv",
+      "title": "I Debloated My Fire TV. It’s Faster Now.",
+      "summary": "I used ADB to disable 19 unnecessary Amazon services on my Fire TV Omni QLED. The difference in responsiveness was noticeable almost immediately.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 18:18:34 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/495?v=1794075514",
+      "file": "media/63b379e2bef64a91.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/raspberry-pi-game-boy-cyberdeck",
+      "title": "Someone Turned a Raspberry Pi Game Boy Into a DIY Cyberdeck",
+      "summary": "A Reddit user gave an old Raspberry Pi gaming handheld a second life by turning it into a homemade cyberdeck inspired by the ClockworkPi uConsole.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 15:50:06 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/494?v=1794066606",
+      "file": "media/f223717ff8837617.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/home-network",
+      "title": "The Home Network Explained",
+      "summary": "A beginner-friendly guide to understanding your home network. Learn how DNS works, what VLANs actually do, how firewalls protect your devices, and how to safely access your self-hosted services from outside your home.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 13:13:39 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/493?v=1794057219",
+      "file": "media/fa349b8da6e7eb3c.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/how-your-home-network-works",
+      "title": "The Home Network Explained: How Your Home Network Actually Works",
+      "summary": "Learn how your home network works, from routers and IP addresses to switches and local traffic, with practical examples for your homelab.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 13:01:46 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/492?v=1794056899",
+      "file": "media/40422da3e2a20dc4.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/tailscale",
+      "title": "Tailscale for Beginners: A Complete Homelab Guide",
+      "summary": "A five-part beginner-friendly guide to using Tailscale in your homelab. Learn how to connect remotely, access your home network, simplify device names, route internet traffic through home, and manage access securely.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 12:42:38 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/491?v=1794055358",
+      "file": "media/216b727317b5ff13.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/tailscale-subnet-routing-homelab",
+      "title": "Tailscale Part 2: Access Your Entire Homelab With Subnet Routing",
+      "summary": "Learn how Tailscale subnet routing lets you securely access your entire homelab remotely without installing Tailscale on every device.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 07 Nov 2026 12:27:19 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/490?v=1794054439",
+      "file": "media/255d06f3d88fdf8e.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/someone-built-a-4k-digital-camera-using-a-raspberry-pi-5",
+      "title": "Someone Built a 4K Digital Camera Using a Raspberry Pi 5",
+      "summary": "A Reddit user built a fully functional digital camera using a Raspberry Pi 5, a 3D-printed case, and open-source software.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 06 Nov 2026 20:26:07 GMT",
+      "added_at": "2026-12-01T20:32:36Z",
+      "image": "https://fossfeed.com/blog/cover/489?v=1793996767",
+      "file": "media/3f4f9da9f3777395.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]

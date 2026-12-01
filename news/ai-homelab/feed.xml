@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-01T13:34:45Z</lastBuildDate>
 <item>
+<title>llama.cpp b12904</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12904</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12904</guid>
+<pubDate>2026-12-01T20:16:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f1d9fe3b732249d6.png" alt=""><p>Article · llama.cpp. vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compilers - part 1: accumulate folding ( #32528 ) Website:</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12903</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12903</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12903</guid>
@@ -33,18 +40,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The Studio page now reads its history through its own page tools (ui-history-*) with sdk.api.read. No Studio executable runs behind the specs, and the dispatch stub of mockAddons answers every unknown read with 403. The browser logs each refusal as a console error, so every Studi</p>]]></description>
 </item>
 <item>
+<title>b12905: cuda : use dst strides in unary_op_kernel_strided (#33322)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12905</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12905</guid>
+<pubDate>2026-12-01T14:23:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/53faa1dd7bdefe99.png" alt=""><p>Article · llama.cpp. Index dst via dst-&gt;nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding. Assisted-by: Antigravity</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12900</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12900</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12900</guid>
 <pubDate>2026-12-01T14:23:02Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2de924d1d5805c9f.png" alt=""><p>Article · llama.cpp. server : unblock server_response readers on termination ( #33404 ) Website:</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b12904</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12904</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12904</guid>
-<pubDate>2026-12-01T14:08:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f1d9fe3b732249d6.png" alt=""><p>Article · llama.cpp. vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compil…</p>]]></description>
 </item>
 <item>
 <title>b12901: server: background tasks for the built-in shell tool (#33391)</title>
@@ -349,6 +356,13 @@
 </item>
 <item>
 <title>StemDeck Is a Self-Hosted Music Studio for Separating Vocals and Instruments</title>
+<link>https://fossfeed.com/noted/stemdeck</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/stemdeck</guid>
+<pubDate>Mon, 30 Nov 2026 13:16:44 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/88dfdd78377ed019.jpg" alt=""><p>Article · noted.lol. StemDeck is a free, self-hosted music separation studio that lets you isolate instruments, practice with individual tracks, and process audio locally without cloud uploads.</p>]]></description>
+</item>
+<item>
+<title>StemDeck Is a Self-Hosted Music Studio for Separating Vocals and Instruments</title>
 <link>https://noted.lol/stemdeck/</link>
 <guid isPermaLink="true">https://noted.lol/stemdeck/</guid>
 <pubDate>Mon, 30 Nov 2026 08:16:44 -0500</pubDate>
@@ -496,6 +510,13 @@
 </item>
 <item>
 <title>Inkheart: A Lightweight Self-Hosted PDF Library and Reader</title>
+<link>https://fossfeed.com/noted/inkheart</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/inkheart</guid>
+<pubDate>Sun, 29 Nov 2026 16:19:03 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3752e11a989777b0.jpg" alt=""><p>Article · noted.lol. Inkheart is a lightweight, self-hosted PDF library that keeps your existing folder structure intact while adding full-text search, browser-based reading, progress tracking, and collections.</p>]]></description>
+</item>
+<item>
+<title>Inkheart: A Lightweight Self-Hosted PDF Library and Reader</title>
 <link>https://noted.lol/inkheart/</link>
 <guid isPermaLink="true">https://noted.lol/inkheart/</guid>
 <pubDate>Sun, 29 Nov 2026 11:19:03 -0500</pubDate>
@@ -534,7 +555,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -825,6 +846,13 @@
 </item>
 <item>
 <title>LLM Wiki v2 Turns Your Documents Into a Self-Hosted AI Knowledge Base</title>
+<link>https://fossfeed.com/noted/llm-wiki-v2</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/llm-wiki-v2</guid>
+<pubDate>Fri, 27 Nov 2026 11:33:04 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f4bd9327de32d027.jpg" alt=""><p>Article · noted.lol. LLM Wiki v2 is a self-hosted knowledge management tool that uses AI to organize documents into Markdown notes, answer questions with citations, and provide persistent memory for AI assistants.</p>]]></description>
+</item>
+<item>
+<title>LLM Wiki v2 Turns Your Documents Into a Self-Hosted AI Knowledge Base</title>
 <link>https://noted.lol/llm-wiki-v2/</link>
 <guid isPermaLink="true">https://noted.lol/llm-wiki-v2/</guid>
 <pubDate>Fri, 27 Nov 2026 06:33:04 -0500</pubDate>
@@ -1020,6 +1048,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3a73f34cf158b195.png" alt=""><p>Article · llama.cpp. CUDA: move the fusion code out of ggml-cuda.cu ( #33087 ) Move the fusion matchers, ggml_cuda_can_fuse, ggml_cuda_try_fuse and the fusion alloc deps of graph_optimize into fusion.cu, unchanged. fusion.cuh exports ggml_cuda_try_fuse and ggml_cuda_fusion_add_alloc_deps. The GGML_CU</p>]]></description>
 </item>
 <item>
+<title>FossFeed Is LIVE (Soft Launch)</title>
+<link>https://fossfeed.com/noted/fossfeed-is-live</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/fossfeed-is-live</guid>
+<pubDate>Thu, 26 Nov 2026 19:55:17 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0c64052a8f9df354.jpg" alt=""><p>Article · noted.lol. Welcome to FossFeed where activity matters more than stars!</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12780</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12780</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12780</guid>
@@ -1074,6 +1109,13 @@
 <guid isPermaLink="true">https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</guid>
 <pubDate>Thu, 26 Nov 2026 11:37:17 GMT</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a734da9d3a1d8760.png" alt=""><p>Article · Hugging Face. Article from Hugging Face.</p>]]></description>
+</item>
+<item>
+<title>ServerOS: A Self-Hosted Control Panel for Managing Your Linux Servers</title>
+<link>https://fossfeed.com/noted/serveros</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/serveros</guid>
+<pubDate>Thu, 26 Nov 2026 11:36:11 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/09508565236a1918.jpg" alt=""><p>Article · noted.lol. ServerOS is an open-source control panel for managing existing Linux servers. Deploy applications, monitor resources, automate workflows, and manage backups through a centralized web interface.</p>]]></description>
 </item>
 <item>
 <title>ServerOS: A Self-Hosted Control Panel for Managing Your Linux Servers</title>
@@ -1284,6 +1326,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12723</guid>
 <pubDate>2026-11-25T14:05:09Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/429a2cadf7cdac94.png" alt=""><p>Article · llama.cpp. model : inkling2 graph with fewer ops in mix() and control() ( #32948 ) Assisted-by: Claude Opus 5.5 Website:</p>]]></description>
+</item>
+<item>
+<title>OpenPost Combines Social Media Scheduling, Content Creation, and Automation in One Self-Hosted App</title>
+<link>https://fossfeed.com/noted/openpost</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/openpost</guid>
+<pubDate>Wed, 25 Nov 2026 11:31:05 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c141a45a2b867a2d.jpg" alt=""><p>Article · noted.lol. OpenPost is an open-source social media scheduler with built-in image and video editing, workflow automation, and support for 16 platforms. Here&#x27;s what to know about self-hosting it.</p>]]></description>
 </item>
 <item>
 <title>OpenPost Combines Social Media Scheduling, Content Creation, and Automation in One Self-Hosted App</title>
@@ -1609,6 +1658,13 @@
 </item>
 <item>
 <title>Haven: A Self-Hosted Discord Alternative for Private Communities</title>
+<link>https://fossfeed.com/noted/haven</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/haven</guid>
+<pubDate>Tue, 24 Nov 2026 11:44:07 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8a9fa244293a583f.jpg" alt=""><p>Article · noted.lol. Haven is an open-source, self-hosted Discord alternative featuring private messaging, voice and video chat, screen sharing, and community management.</p>]]></description>
+</item>
+<item>
+<title>Haven: A Self-Hosted Discord Alternative for Private Communities</title>
 <link>https://noted.lol/haven/</link>
 <guid isPermaLink="true">https://noted.lol/haven/</guid>
 <pubDate>Tue, 24 Nov 2026 06:44:07 -0500</pubDate>
@@ -1833,6 +1889,13 @@
 </item>
 <item>
 <title>SolidPing: Self-Hosted Uptime Monitoring With Distributed Checks and Incident Management</title>
+<link>https://fossfeed.com/noted/solidping</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/solidping</guid>
+<pubDate>Mon, 23 Nov 2026 13:15:07 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7892aab4c25ca3c3.jpg" alt=""><p>Article · noted.lol. SolidPing is an open-source, self-hosted uptime monitoring platform with distributed checks, incident management, alerting, and public status pages.</p>]]></description>
+</item>
+<item>
+<title>SolidPing: Self-Hosted Uptime Monitoring With Distributed Checks and Incident Management</title>
 <link>https://noted.lol/solidping/</link>
 <guid isPermaLink="true">https://noted.lol/solidping/</guid>
 <pubDate>Mon, 23 Nov 2026 08:15:07 -0500</pubDate>
@@ -1984,6 +2047,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12632</guid>
 <pubDate>2026-11-22T14:41:59Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/14cfa1d88e05a6ae.png" alt=""><p>Article · llama.cpp. HIP: fix double halving of NVFP4 scales on CDNA3 ( #32790 ) Fixes #32789 Website:</p>]]></description>
+</item>
+<item>
+<title>Dockmesh is a Self-Hosted Docker Manager for Multiple Servers</title>
+<link>https://fossfeed.com/noted/dockmesh</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/dockmesh</guid>
+<pubDate>Sun, 22 Nov 2026 14:24:19 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/197d6c7a50337fa6.jpg" alt=""><p>Article · noted.lol. Dockmesh is a self-hosted Docker manager for controlling containers across multiple servers, with Compose support, backups, and a central web dashboard.</p>]]></description>
 </item>
 <item>
 <title>Dockmesh is a Self-Hosted Docker Manager for Multiple Servers</title>
@@ -2190,10 +2260,24 @@
 </item>
 <item>
 <title>ArtCraft: Ten Open-Source Creative Apps in One LinuxServer Docker Container</title>
+<link>https://fossfeed.com/noted/artcraft</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/artcraft</guid>
+<pubDate>Sat, 21 Nov 2026 13:34:18 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f1b793f0d7499930.jpg" alt=""><p>Article · noted.lol. I am always interested in finding new open-source software, especially when it offers free alternatives to programs that usually cost money. ArtCraft is a project I recently came across that has quite a few creative apps for photo editing, graphic design, video editing and more.</p>]]></description>
+</item>
+<item>
+<title>ArtCraft: Ten Open-Source Creative Apps in One LinuxServer Docker Container</title>
 <link>https://noted.lol/artcraft/</link>
 <guid isPermaLink="true">https://noted.lol/artcraft/</guid>
 <pubDate>Sat, 21 Nov 2026 08:34:18 -0500</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/88a650c5ccb455c1.png" alt=""><p>Article · noted.lol. I am always interested in finding new open-source software, especially when it offers free alternatives to programs that usually cost money. ArtCraft is a project I recently came across that has quite a few creative apps for photo editing, graphic design, video editing and more.</p>]]></description>
+</item>
+<item>
+<title>QRdx is an Open-Source QR Code Generator You Can Self-Host</title>
+<link>https://fossfeed.com/noted/qrdx</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/qrdx</guid>
+<pubDate>Sat, 21 Nov 2026 12:03:17 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7de80fa6b2abe547.jpg" alt=""><p>Article · noted.lol. QRdx is an open-source QR code generator with customizable designs, dynamic links, scan analytics, and hosted pages. Here&#x27;s what it offers and how to self-host it.</p>]]></description>
 </item>
 <item>
 <title>QRdx is an Open-Source QR Code Generator You Can Self-Host</title>
@@ -2379,6 +2463,13 @@
 </item>
 <item>
 <title>HolyArrs: One Self-Hosted App for Your Entire Media Stack</title>
+<link>https://fossfeed.com/noted/holyarrs</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/holyarrs</guid>
+<pubDate>Fri, 20 Nov 2026 15:02:32 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a43ed56d11dd65d1.jpg" alt=""><p>Article · noted.lol. HolyArrs combines Sonarr, Radarr, Lidarr, Prowlarr, and other media management tools into one self-hosted application for your homelab.</p>]]></description>
+</item>
+<item>
+<title>HolyArrs: One Self-Hosted App for Your Entire Media Stack</title>
 <link>https://noted.lol/holyarrs/</link>
 <guid isPermaLink="true">https://noted.lol/holyarrs/</guid>
 <pubDate>Fri, 20 Nov 2026 10:02:32 -0500</pubDate>
@@ -2446,6 +2537,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12564</guid>
 <pubDate>2026-11-20T12:04:38Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/45aa9cc06eaa53d9.png" alt=""><p>Article · llama.cpp. CUDA: optimize Orin single-column MMVQ ( #31268 ) CUDA: optimize Orin single-column MMVQ Create a separate Orin branch in calc_rows_per_block Website:</p>]]></description>
+</item>
+<item>
+<title>Posteryard Brings Clean, Consistent Posters to Plex, Jellyfin, and Emby</title>
+<link>https://fossfeed.com/noted/posteryard</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/posteryard</guid>
+<pubDate>Fri, 20 Nov 2026 11:49:48 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0070c2eb115f5a52.jpg" alt=""><p>Article · noted.lol. Posteryard automatically creates clean, consistent artwork for Plex, Jellyfin, and Emby, complete with quality badges, streaming logos, and automatic updates.</p>]]></description>
 </item>
 <item>
 <title>Posteryard Brings Clean, Consistent Posters to Plex, Jellyfin, and Emby</title>
@@ -2708,6 +2806,13 @@
 </item>
 <item>
 <title>Pulse Monitors Your Proxmox and Docker Servers From One Dashboard</title>
+<link>https://fossfeed.com/noted/pulse-self-hosted-proxmox-docker-monitoring</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/pulse-self-hosted-proxmox-docker-monitoring</guid>
+<pubDate>Thu, 19 Nov 2026 12:19:13 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/44cb501d4b305e44.jpg" alt=""><p>Article · noted.lol. Pulse is a self-hosted monitoring dashboard for Proxmox and Docker, with resource tracking, backup monitoring, and customizable alerts.</p>]]></description>
+</item>
+<item>
+<title>Pulse Monitors Your Proxmox and Docker Servers From One Dashboard</title>
 <link>https://noted.lol/pulse-self-hosted-proxmox-docker-monitoring/</link>
 <guid isPermaLink="true">https://noted.lol/pulse-self-hosted-proxmox-docker-monitoring/</guid>
 <pubDate>Thu, 19 Nov 2026 07:19:13 -0500</pubDate>
@@ -2904,6 +3009,13 @@
 </item>
 <item>
 <title>FreeHire Is an Open-Source Job Search Engine You Can Self-Host</title>
+<link>https://fossfeed.com/noted/freehire</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/freehire</guid>
+<pubDate>Wed, 18 Nov 2026 18:40:01 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/27ffbda790d3d0ec.jpg" alt=""><p>Article · noted.lol. FreeHire is an open-source, self-hostable job search platform that aggregates listings from company career pages while offering resume tools, application tracking, job alerts, and optional AI assistance.</p>]]></description>
+</item>
+<item>
+<title>FreeHire Is an Open-Source Job Search Engine You Can Self-Host</title>
 <link>https://noted.lol/freehire/</link>
 <guid isPermaLink="true">https://noted.lol/freehire/</guid>
 <pubDate>Wed, 18 Nov 2026 13:40:01 -0500</pubDate>
@@ -2939,10 +3051,24 @@
 </item>
 <item>
 <title>DroppedNeedle Is a Self-Hosted Music Request and Discovery App</title>
+<link>https://fossfeed.com/noted/droppedneedle</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/droppedneedle</guid>
+<pubDate>Wed, 18 Nov 2026 12:57:23 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4a69072a28713e03.jpg" alt=""><p>Article · noted.lol. DroppedNeedle brings music requests, automated downloads, discovery, and library management together in a self-hosted application that integrates with your existing music servers.</p>]]></description>
+</item>
+<item>
+<title>DroppedNeedle Is a Self-Hosted Music Request and Discovery App</title>
 <link>https://noted.lol/droppedneedle/</link>
 <guid isPermaLink="true">https://noted.lol/droppedneedle/</guid>
 <pubDate>Wed, 18 Nov 2026 07:57:23 -0500</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/13d985894f438f4a.png" alt=""><p>Article · noted.lol. DroppedNeedle brings music requests, automated downloads, discovery, and library management together in a self-hosted application that integrates with your existing music servers.</p>]]></description>
+</item>
+<item>
+<title>What Can&#x27;t Be Self-Hosted? Reddit Has Some Interesting Answers</title>
+<link>https://fossfeed.com/noted/what-cant-be-self-hosted-reddit-discussion</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/what-cant-be-self-hosted-reddit-discussion</guid>
+<pubDate>Wed, 18 Nov 2026 11:45:53 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c81686296bbd8c72.jpg" alt=""><p>Article · noted.lol. What services can&#x27;t be self-hosted? Reddit&#x27;s r/selfhosted community debates the limits of running your own infrastructure, from email deliverability and payment processing to digital trust and cloud-dependent services.</p>]]></description>
 </item>
 <item>
 <title>What Can&#x27;t Be Self-Hosted? Reddit Has Some Interesting Answers</title>
@@ -3426,6 +3552,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1xyim5h/release_paperlessai_v410_and_a_few_words_to_the/</guid>
 <pubDate>2026-11-17T11:59:38+00:00</pubDate>
 <description><![CDATA[Reddit · r/selfhosted. Hey fellow selfhosted-gang, Today I want to address a few words to the community regarding Paperless-AI and its repo health. As many of you know, there was a seriously long absence from me and the project itself. I want to reach out and explain what kept me from maintaining this]]></description>
+</item>
+<item>
+<title>Unsloth Lets You Run and Fine-Tune AI Models on Your Own Hardware</title>
+<link>https://fossfeed.com/noted/unsloth</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/unsloth</guid>
+<pubDate>Tue, 17 Nov 2026 11:45:08 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1ea01cfb353f215f.jpg" alt=""><p>Article · noted.lol. Unsloth is an open-source tool for running and fine-tuning AI models on your own hardware, with reduced VRAM requirements and a browser-based interface.</p>]]></description>
 </item>
 <item>
 <title>Unsloth Lets You Run and Fine-Tune AI Models on Your Own Hardware</title>
@@ -4094,6 +4227,13 @@
 </item>
 <item>
 <title>TelltaleDNS Helps You See What’s Really Happening on Your Network</title>
+<link>https://fossfeed.com/noted/telltaledns</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/telltaledns</guid>
+<pubDate>Mon, 16 Nov 2026 11:25:58 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7f674714dd992c1a.jpg" alt=""><p>Article · noted.lol. TelltaleDNS is a self-hosted DNS resolver and ad blocker with per-device filtering, detailed query insights, encrypted DNS, and clustering support.</p>]]></description>
+</item>
+<item>
+<title>TelltaleDNS Helps You See What’s Really Happening on Your Network</title>
 <link>https://noted.lol/telltaledns/</link>
 <guid isPermaLink="true">https://noted.lol/telltaledns/</guid>
 <pubDate>Mon, 16 Nov 2026 06:25:58 -0500</pubDate>
@@ -4423,6 +4563,13 @@
 </item>
 <item>
 <title>Someone Put a Self-Hosted Dashboard on a 31.5-Inch Color E-Ink Display</title>
+<link>https://fossfeed.com/noted/someone-put-a-self-hosted-dashboard-on-a-31-5-inch-color-e-ink-display</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/someone-put-a-self-hosted-dashboard-on-a-31-5-inch-color-e-ink-display</guid>
+<pubDate>Sun, 15 Nov 2026 18:09:52 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/572622d38edf6891.jpg" alt=""><p>Article · noted.lol. A developer turned a massive 31.5-inch color e-ink display into a self-hosted dashboard using Tesserae. The setup caught Reddit&#x27;s attention, especially its $1,299 price tag.</p>]]></description>
+</item>
+<item>
+<title>Someone Put a Self-Hosted Dashboard on a 31.5-Inch Color E-Ink Display</title>
 <link>https://noted.lol/someone-put-a-self-hosted-dashboard-on-a-31-5-inch-color-e-ink-display/</link>
 <guid isPermaLink="true">https://noted.lol/someone-put-a-self-hosted-dashboard-on-a-31-5-inch-color-e-ink-display/</guid>
 <pubDate>Sun, 15 Nov 2026 13:09:52 -0500</pubDate>
@@ -4609,6 +4756,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12413</guid>
 <pubDate>2026-11-15T12:42:16Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/dec28e7e21f35774.png" alt=""><p>Article · llama.cpp. chat: fix inkling 2 begin/end of image tokens placement ( #32294 ) chat: fix inkling 2 begin/end of image tokens placement add test Website:</p>]]></description>
+</item>
+<item>
+<title>Thingport: A Self-Hosted 3D Printing Model Library</title>
+<link>https://fossfeed.com/noted/thingport-a-self-hosted-3d-printing-model-library</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/thingport-a-self-hosted-3d-printing-model-library</guid>
+<pubDate>Sun, 15 Nov 2026 12:22:09 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ec29bcd197078c08.jpg" alt=""><p>Article · noted.lol. Thingport is a self-hosted 3D printing model library that imports designs from MakerWorld, Printables, and Thingiverse, with built-in previews and organization tools.</p>]]></description>
 </item>
 <item>
 <title>Thingport: A Self-Hosted 3D Printing Model Library</title>
@@ -4990,6 +5144,13 @@
 </item>
 <item>
 <title>Someone Built a Raspberry Pi 5 Router, and It Looks Absolutely Ridiculous</title>
+<link>https://fossfeed.com/noted/raspberry-pi-5-router-pi-dock-wifi</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/raspberry-pi-5-router-pi-dock-wifi</guid>
+<pubDate>Sat, 14 Nov 2026 21:39:41 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d9b67bd27b869774.jpg" alt=""><p>Article · noted.lol. A community member built a homemade router using a Raspberry Pi 5, two Wi-Fi cards, and a tower of expansion boards. The open-source Pi-Dock-Wifi project includes Pi-hole, Docker Compose, and its own web dashboard.</p>]]></description>
+</item>
+<item>
+<title>Someone Built a Raspberry Pi 5 Router, and It Looks Absolutely Ridiculous</title>
 <link>https://noted.lol/raspberry-pi-5-router-pi-dock-wifi/</link>
 <guid isPermaLink="true">https://noted.lol/raspberry-pi-5-router-pi-dock-wifi/</guid>
 <pubDate>Sat, 14 Nov 2026 16:39:41 -0500</pubDate>
@@ -5057,6 +5218,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xw7edn/after_medusa_halo_we_get_siren_halo/</guid>
 <pubDate>2026-11-14T17:02:40+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. Will have dedicated GDDR7 VRAM (Graphics Double Data Rate 7 Video RAM). Interesting that AMD is following in Intel&#x27;s razor lake-ax foot steps and introducing on package memory.]]></description>
+</item>
+<item>
+<title>Comicarr: A Self-Hosted Comic and Manga Manager for Your Library</title>
+<link>https://fossfeed.com/noted/comicarr</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/comicarr</guid>
+<pubDate>Sat, 14 Nov 2026 16:57:40 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/223843653e62fd4a.jpg" alt=""><p>Article · noted.lol. Comicarr is a self-hosted comic and manga manager that tracks missing issues, automates downloads, organizes collections, and integrates with your existing media setup.</p>]]></description>
 </item>
 <item>
 <title>Comicarr: A Self-Hosted Comic and Manga Manager for Your Library</title>
@@ -5141,6 +5309,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12378</guid>
 <pubDate>2026-11-14T13:14:08Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/99ff09176d48752f.png" alt=""><p>Article · llama.cpp. mtmd : avoid padding-only Whisper audio chunks (</p>]]></description>
+</item>
+<item>
+<title>Floppy is a Self-Hosted Alternative to Trakt for Tracking All Your Media</title>
+<link>https://fossfeed.com/noted/floppy-self-hosted-trakt-alternative</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/floppy-self-hosted-trakt-alternative</guid>
+<pubDate>Sat, 14 Nov 2026 12:19:13 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/dcfbf9504cd27069.jpg" alt=""><p>Article · noted.lol. Floppy is a self-hosted Trakt alternative that tracks your movies, TV shows, books, and games, with automatic watch history syncing from Jellyfin and Plex.</p>]]></description>
 </item>
 <item>
 <title>Floppy is a Self-Hosted Alternative to Trakt for Tracking All Your Media</title>
@@ -5610,6 +5785,13 @@
 <guid isPermaLink="true">https://huggingface.co/blog/ggml-org/llama-cpp-v1</guid>
 <pubDate>Fri, 13 Nov 2026 14:12:34 +0000</pubDate>
 <description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+</item>
+<item>
+<title>DockNest Backs Up Your Docker Apps and Tests Whether They Can Be Restored</title>
+<link>https://fossfeed.com/noted/docknest</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/docknest</guid>
+<pubDate>Fri, 13 Nov 2026 14:12:33 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d871f6f3960f9e5b.jpg" alt=""><p>Article · noted.lol. DockNest is a self-hosted Docker backup and recovery tool that automates backups, tests restores, and helps migrate applications between servers.</p>]]></description>
 </item>
 <item>
 <title>DockNest Backs Up Your Docker Apps and Tests Whether They Can Be Restored</title>
@@ -6250,6 +6432,13 @@
 </item>
 <item>
 <title>CrowdSec or Fail2ban? Which One Makes More Sense for a Homelab?</title>
+<link>https://fossfeed.com/noted/crowdsec-or-fail2ban</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/crowdsec-or-fail2ban</guid>
+<pubDate>Thu, 12 Nov 2026 11:47:14 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5b531c884ecada2a.jpg" alt=""><p>Article · noted.lol. Fail2ban keeps server protection simple, while CrowdSec adds community threat intelligence. Which makes more sense in a homelab?</p>]]></description>
+</item>
+<item>
+<title>CrowdSec or Fail2ban? Which One Makes More Sense for a Homelab?</title>
 <link>https://noted.lol/crowdsec-or-fail2ban/</link>
 <guid isPermaLink="true">https://noted.lol/crowdsec-or-fail2ban/</guid>
 <pubDate>Thu, 12 Nov 2026 06:47:14 -0500</pubDate>
@@ -6824,6 +7013,13 @@
 </item>
 <item>
 <title>FOSS Is Getting Tired of AI Clones</title>
+<link>https://fossfeed.com/noted/foss-community-tired-of-ai-clones</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/foss-community-tired-of-ai-clones</guid>
+<pubDate>Wed, 11 Nov 2026 16:17:52 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7389424d102b41a5.jpg" alt=""><p>Article · noted.lol. Vibe-coded apps are flooding GitHub, and the FOSS community is growing frustrated. Are these projects helping open source or making it harder to find quality software?</p>]]></description>
+</item>
+<item>
+<title>FOSS Is Getting Tired of AI Clones</title>
 <link>https://noted.lol/foss-community-tired-of-ai-clones/</link>
 <guid isPermaLink="true">https://noted.lol/foss-community-tired-of-ai-clones/</guid>
 <pubDate>Wed, 11 Nov 2026 11:17:52 -0500</pubDate>
@@ -6898,6 +7094,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xtgii5/how_are_the_k2_horizon_models/</guid>
 <pubDate>2026-11-11T12:29:32+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. I just recently came across these K2 models, by a lab called IFM. They range from 0.9B to 375b with a mixture of MoE and Dense models. I checked out the 7b variant, it seemed good and it’s 35B A4B seems to a better variant of Ornith 1.5, o am surprised there are no talk about the]]></description>
+</item>
+<item>
+<title>Alexandrie is a Self-Hosted Obsidian Alternative for Notes and Documentation</title>
+<link>https://fossfeed.com/noted/alexandrie</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/alexandrie</guid>
+<pubDate>Wed, 11 Nov 2026 11:57:40 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/72a66cbb852ae530.jpg" alt=""><p>Article · noted.lol. Alexandrie is a self-hosted alternative to Obsidian with Markdown editing, offline access, shared workspaces, and tools for organizing notes and documentation</p>]]></description>
 </item>
 <item>
 <title>Alexandrie is a Self-Hosted Obsidian Alternative for Notes and Documentation</title>
@@ -7461,6 +7664,13 @@
 </item>
 <item>
 <title>Tailscale Part 5: Securing Your Homelab with Access Controls</title>
+<link>https://fossfeed.com/noted/tailscale-access-controls-homelab</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/tailscale-access-controls-homelab</guid>
+<pubDate>Tue, 10 Nov 2026 16:13:52 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9fc4a13a1fa7c76a.jpg" alt=""><p>Article · noted.lol. Learn how to secure your Tailscale network with device approval and access controls, giving you more control over who can access your homelab.</p>]]></description>
+</item>
+<item>
+<title>Tailscale Part 5: Securing Your Homelab with Access Controls</title>
 <link>https://noted.lol/tailscale-access-controls-homelab/</link>
 <guid isPermaLink="true">https://noted.lol/tailscale-access-controls-homelab/</guid>
 <pubDate>Tue, 10 Nov 2026 11:13:52 -0500</pubDate>
@@ -7556,6 +7766,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xsljn6/nobody_wondering_why_the_us_takes_nvidia_ceo/</guid>
 <pubDate>2026-11-10T12:23:33+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. I understand the topic is prime material for shits and giggles. Chinese model, Nvidia being the centre piece of the AI trade, etc. But why go so public on this? All of this could&#x27;ve been dealt with behind the scenes in secret. Obviously this is a power play to force a hand. Nothi]]></description>
+</item>
+<item>
+<title>Anchor is a Self-Hosted Google Keep Alternative That Works Offline</title>
+<link>https://fossfeed.com/noted/anchor</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/anchor</guid>
+<pubDate>Tue, 10 Nov 2026 12:19:59 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b5f31fbe9ee99d19.jpg" alt=""><p>Article · noted.lol. Anchor is a self-hosted note-taking app with offline editing, mobile apps, note history, and automatic syncing between devices.</p>]]></description>
 </item>
 <item>
 <title>Anchor is a Self-Hosted Google Keep Alternative That Works Offline</title>
@@ -8154,6 +8371,13 @@
 </item>
 <item>
 <title>Tailscale Part 4: Route Your Internet Traffic Through Home With Exit Nodes</title>
+<link>https://fossfeed.com/noted/tailscale-exit-nodes-homelab</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/tailscale-exit-nodes-homelab</guid>
+<pubDate>Mon, 09 Nov 2026 13:48:59 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bac7f676f37c09af.jpg" alt=""><p>Article · noted.lol. Learn how Tailscale exit nodes let you securely route your internet traffic through your home connection while traveling or using public Wi-Fi.</p>]]></description>
+</item>
+<item>
+<title>Tailscale Part 4: Route Your Internet Traffic Through Home With Exit Nodes</title>
 <link>https://noted.lol/tailscale-exit-nodes-homelab/</link>
 <guid isPermaLink="true">https://noted.lol/tailscale-exit-nodes-homelab/</guid>
 <pubDate>Mon, 09 Nov 2026 08:48:59 -0500</pubDate>
@@ -8221,6 +8445,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xrpo1y/anyone_else_given_up_waiting_for_qwen4/</guid>
 <pubDate>2026-11-09T11:50:08+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. Feels like it will never come and now I&#x27;m forgetting the hype for it already. submitted by /u/Cautious_Chicken_604 [link] [comments]]]></description>
+</item>
+<item>
+<title>AudioSilo is a Self-Hosted Audiobook Server From the Developer Behind Heimdall</title>
+<link>https://fossfeed.com/noted/audiosilo</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/audiosilo</guid>
+<pubDate>Mon, 09 Nov 2026 11:47:17 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6bfbe9bc108b4fd6.jpg" alt=""><p>Article · noted.lol. AudioSilo is a free, self-hosted audiobook server from the developer behind Heimdall, featuring native mobile apps, offline listening, and progress syncing.</p>]]></description>
 </item>
 <item>
 <title>AudioSilo is a Self-Hosted Audiobook Server From the Developer Behind Heimdall</title>
@@ -8637,6 +8868,13 @@
 </item>
 <item>
 <title>Tailscale Part 3: Make Remote Access Easier With MagicDNS</title>
+<link>https://fossfeed.com/noted/tailscale-magicdns-homelab</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/tailscale-magicdns-homelab</guid>
+<pubDate>Sun, 08 Nov 2026 13:31:15 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db594631b4bd9c0c.jpg" alt=""><p>Article · noted.lol. Tired of remembering IP addresses? Learn how Tailscale MagicDNS lets you access your homelab using simple device names instead.</p>]]></description>
+</item>
+<item>
+<title>Tailscale Part 3: Make Remote Access Easier With MagicDNS</title>
 <link>https://noted.lol/tailscale-magicdns-homelab/</link>
 <guid isPermaLink="true">https://noted.lol/tailscale-magicdns-homelab/</guid>
 <pubDate>Sun, 08 Nov 2026 08:31:15 -0500</pubDate>
@@ -9008,6 +9246,13 @@
 </item>
 <item>
 <title>I Debloated My Fire TV. It’s Faster Now.</title>
+<link>https://fossfeed.com/noted/i-debloated-my-fire-tv</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/i-debloated-my-fire-tv</guid>
+<pubDate>Sat, 07 Nov 2026 18:18:34 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/63b379e2bef64a91.jpg" alt=""><p>Article · noted.lol. I used ADB to disable 19 unnecessary Amazon services on my Fire TV Omni QLED. The difference in responsiveness was noticeable almost immediately.</p>]]></description>
+</item>
+<item>
+<title>I Debloated My Fire TV. It’s Faster Now.</title>
 <link>https://noted.lol/i-debloated-my-fire-tv/</link>
 <guid isPermaLink="true">https://noted.lol/i-debloated-my-fire-tv/</guid>
 <pubDate>Sat, 07 Nov 2026 13:18:34 -0500</pubDate>
@@ -9068,6 +9313,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xq9yjf/released_an_opensource_eou_detection_model/</guid>
 <pubDate>2026-11-07T16:08:45+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. Voice agents serving Indic-language users cut callers off constantly Indic languages put the verb last, so &quot;aapko kal phone…&quot; pauses sound finished to a VAD, and the bot jumps in before &quot;kar dunga&quot; lands. VAD hears silence, not meaning Released an end-of-turn (EOU) detector fine-]]></description>
+</item>
+<item>
+<title>Someone Turned a Raspberry Pi Game Boy Into a DIY Cyberdeck</title>
+<link>https://fossfeed.com/noted/raspberry-pi-game-boy-cyberdeck</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/raspberry-pi-game-boy-cyberdeck</guid>
+<pubDate>Sat, 07 Nov 2026 15:50:06 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f223717ff8837617.jpg" alt=""><p>Article · noted.lol. A Reddit user gave an old Raspberry Pi gaming handheld a second life by turning it into a homemade cyberdeck inspired by the ClockworkPi uConsole.</p>]]></description>
 </item>
 <item>
 <title>Someone Turned a Raspberry Pi Game Boy Into a DIY Cyberdeck</title>
@@ -9152,6 +9404,34 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xq65rl/tsmc_might_do_in_memory_compute_for_us/</guid>
 <pubDate>2026-11-07T13:17:49+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. At the 2025 VLSI Symposium, TSMC presented a memory technology based on oxide semiconductors, using a cell made of one transistor and one capacitor (1T1C). The goal was to integrate this memory into advanced logic chips and give processors a cache with low power and low latency.]]></description>
+</item>
+<item>
+<title>The Home Network Explained</title>
+<link>https://fossfeed.com/noted/home-network</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/home-network</guid>
+<pubDate>Sat, 07 Nov 2026 13:13:39 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fa349b8da6e7eb3c.jpg" alt=""><p>Article · noted.lol. A beginner-friendly guide to understanding your home network. Learn how DNS works, what VLANs actually do, how firewalls protect your devices, and how to safely access your self-hosted services from outside your home.</p>]]></description>
+</item>
+<item>
+<title>The Home Network Explained: How Your Home Network Actually Works</title>
+<link>https://fossfeed.com/noted/how-your-home-network-works</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/how-your-home-network-works</guid>
+<pubDate>Sat, 07 Nov 2026 13:01:46 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/40422da3e2a20dc4.jpg" alt=""><p>Article · noted.lol. Learn how your home network works, from routers and IP addresses to switches and local traffic, with practical examples for your homelab.</p>]]></description>
+</item>
+<item>
+<title>Tailscale for Beginners: A Complete Homelab Guide</title>
+<link>https://fossfeed.com/noted/tailscale</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/tailscale</guid>
+<pubDate>Sat, 07 Nov 2026 12:42:38 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/216b727317b5ff13.jpg" alt=""><p>Article · noted.lol. A five-part beginner-friendly guide to using Tailscale in your homelab. Learn how to connect remotely, access your home network, simplify device names, route internet traffic through home, and manage access securely.</p>]]></description>
+</item>
+<item>
+<title>Tailscale Part 2: Access Your Entire Homelab With Subnet Routing</title>
+<link>https://fossfeed.com/noted/tailscale-subnet-routing-homelab</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/tailscale-subnet-routing-homelab</guid>
+<pubDate>Sat, 07 Nov 2026 12:27:19 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/255d06f3d88fdf8e.jpg" alt=""><p>Article · noted.lol. Learn how Tailscale subnet routing lets you securely access your entire homelab remotely without installing Tailscale on every device.</p>]]></description>
 </item>
 <item>
 <title>Tailscale Part 2: Access Your Entire Homelab With Subnet Routing</title>
@@ -9446,6 +9726,13 @@
 <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.2</guid>
 <pubDate>2026-11-06T20:37:56Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a60d3bd42932648e.png" alt=""><p>Article · ComfyUI. Article from ComfyUI.</p>]]></description>
+</item>
+<item>
+<title>Someone Built a 4K Digital Camera Using a Raspberry Pi 5</title>
+<link>https://fossfeed.com/noted/someone-built-a-4k-digital-camera-using-a-raspberry-pi-5</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/someone-built-a-4k-digital-camera-using-a-raspberry-pi-5</guid>
+<pubDate>Fri, 06 Nov 2026 20:26:07 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3f4f9da9f3777395.jpg" alt=""><p>Article · noted.lol. A Reddit user built a fully functional digital camera using a Raspberry Pi 5, a 3D-printed case, and open-source software.</p>]]></description>
 </item>
 <item>
 <title>Someone Built a 4K Digital Camera Using a Raspberry Pi 5</title>
@@ -40147,7 +40434,7 @@
 <link>https://blawg.pages.dev/ollama-vs-llama-server</link>
 <guid isPermaLink="true">https://blawg.pages.dev/ollama-vs-llama-server</guid>
 <pubDate>Sun, 12 Jul 2026 12:22:17 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>Rebuilding My Homelab with Compose, Ruby, IPv6, and No Kubernetes</title>
