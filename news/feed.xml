@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
+<title>llama.cpp b12927</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12927</guid>
+<pubDate>2026-12-02T14:11:25Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db42fa9c41050333.png" alt=""><p>Article · llama.cpp. CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iter</p>]]></description>
+</item>
+<item>
 <title>dev-master: fix(ui): let the hardware tag of a runtime setting wrap on a phone</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
@@ -117,11 +124,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1667da564ee76659.png" alt=""><p>Article · llama.cpp. llama : refactor decision model api ( #33305 ) non-overlap version wip drop ggml_prec_set Website:</p>]]></description>
 </item>
 <item>
-<title>b12927: CUDA: fix grid-stride loop step in k_get_rows (#33140)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12927</guid>
-<pubDate>2026-12-02T07:05:59Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db42fa9c41050333.png" alt=""><p>Article · llama.cpp. Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iterations and overlapping writes when ne00 &gt; 256.</p>]]></description>
+<title>b12928: CUDA: do not use __restrict__ in FA vec helpers with PDL (#33384)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12928</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12928</guid>
+<pubDate>2026-12-02T07:06:26Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/36f69d0a8996fad4.png" alt=""><p>Article · llama.cpp. ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take restrict pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_pdl_sync() (griddepcontrol.wait). With PDL the vec kernel calls</p>]]></description>
 </item>
 <item>
 <title>n8n@2.50.5</title>
