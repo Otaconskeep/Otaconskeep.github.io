@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.4.1 (2026-11-26) Bug Fixes ai-builder: Apply the configured reasoning effort to OpenRouter ( #45004 ) ( 93a9bd9 ) Apply execution data size limit in MCP get_workflow_execution ( #45097 ) ( 3b3939d ) Community package supportedNodesApiVersion v3 compatibility ( 136be23 ) core, e",
+      "summary": "3.4.2 (2026-12-02) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45961 ) ( 70e7c69 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T08:59:24Z",
+      "published": "2026-12-02T08:20:49Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News · homelab",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
+      "published": "2026-09-26T07:01:03-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -672,16 +672,17 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.5.0 (2026-12-01)",
+      "summary": "3.5.1 (2026-12-02) Bug Fixes editor: Show open questions in place of the chat input in Agents chats ( #45891 ) ( 4106295 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T08:56:35Z",
+      "published": "2026-12-02T08:18:55Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
       "video": "",
       "categories": [
+        "local-models",
         "home-automation",
         "releases"
       ]
@@ -1014,7 +1015,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
+      "published": "2026-09-23T11:17:55-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1033,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -88969,12 +88970,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: test(ui): open the model libraries from the library menu",
-      "summary": "The Models page moved \"Manage libraries\" from a toolbar button into the library menu when its controls were condensed, so the library sources spec waited for a button that no longer exists and the add-on library-sources suite failed. Open the menu and pick the item by its test id",
+      "title": "dev-master: feat(llama-cpp): sample without the full candidate array",
+      "summary": "common_sampler_sample() fills a candidate array of n_vocab entries from the logits row and runs the sampler chain on it. With a 150K to 250K vocabulary the fill and the top-k sort are host time between two decode steps while the GPU waits: in Thor profiles they were 24% to 52% of",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T07:14:17Z",
+      "published": "2026-12-02T07:28:26Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99453,12 +99454,12 @@
     },
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "title": "v2: :rocket: Release 2.50.5 (#45803)",
-      "summary": "Co-authored-by: Ryner01 13081502+Ryner01@users.noreply.github.com",
+      "title": "n8n v2",
+      "summary": "2.50.6 (2026-12-02) Bug Fixes core: Check display value types when resolving active credentials ( #45873 ) ( 4cc14f1 ) core: Default NODE_ENV to production in the CLI ( #45867 ) ( 8e80c7d ) Features core: Add npm deprecation notice to the 2.x release line ( #45887 ) ( cddd4f2 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-11-30T16:46:05Z",
+      "published": "2026-12-02T08:21:41Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -101396,6 +101397,92 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://lemmy.world/post/55109681",
+      "title": "attackscout-agent: a free, read-only CLI that audits a server from the inside (EOL software, CVEs from CISA KEV, exposed files, permissions, web server headers)",
+      "summary": "submitted by attackscout to selfhosted 2 points | 0 comments",
+      "source": "Lemmy selfhosted",
+      "kind": "social",
+      "lane": "Lemmy",
+      "published": "Wed, 2 Dec 2026 08:11:39 +0000",
+      "added_at": "2026-12-02T08:32:11Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "homelab",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.1",
+      "title": "LiteLLM v1.113.0-rc.1",
+      "summary": "Verify Docker Image Signature cosign verify \\ --certificate-identity",
+      "source": "LiteLLM",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T08:29:46Z",
+      "added_at": "2026-12-02T08:32:12Z",
+      "image": "https://opengraph.githubassets.com/7d331a8eb01d7c570447399b8e926a764d1fd624c1e3caa6da0f6ef190b29819/BerriAI/litellm/releases/tag/v1.113.0-rc.1",
+      "file": "media/d464ed11f0ab28d1.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.1",
+      "title": "n8n@3.5.1",
+      "summary": "3.5.1 (2026-12-02) Bug Fixes editor: Show open questions in place of the chat input in Agents chats ( #45891 ) ( 4106295 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T08:20:28Z",
+      "added_at": "2026-12-02T08:32:12Z",
+      "image": "https://opengraph.githubassets.com/aa820ce51e1b27009ec02c9a522309f108c61b3a8beffc5b611cb4548c334c0a/n8n-io/n8n/releases/tag/n8n%403.5.1",
+      "file": "media/39ef35aab801bae8.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2",
+      "title": "n8n@3.4.2",
+      "summary": "3.4.2 (2026-12-02) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45961 ) ( 70e7c69 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T08:22:47Z",
+      "added_at": "2026-12-02T08:32:12Z",
+      "image": "https://opengraph.githubassets.com/eaf8c3ac377d661566b4d0bc0674f3024ed4e6257b653d8fb764c76da01bab5e/n8n-io/n8n/releases/tag/n8n%403.4.2",
+      "file": "media/afb0a052d748c18a.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.6",
+      "title": "n8n@2.50.6",
+      "summary": "2.50.6 (2026-12-02) Bug Fixes core: Check display value types when resolving active credentials ( #45873 ) ( 4cc14f1 ) core: Default NODE_ENV to production in the CLI ( #45867 ) ( 8e80c7d ) Features core: Add npm deprecation notice to the 2.x release line ( #45887 ) ( cddd4f2 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T08:21:55Z",
+      "added_at": "2026-12-02T08:32:12Z",
+      "image": "https://opengraph.githubassets.com/371e2cf29ba17abbc1a0ce06e50042f1788065a2ec25400a8c3e74a6391df6b2/n8n-io/n8n/releases/tag/n8n%402.50.6",
+      "file": "media/1334c68f5e27022b.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
