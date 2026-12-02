@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
+<title>dev-master: feat(ui): choose the prefill budget as Auto, Off or a number</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-02T14:25:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The prefill budget was a free text box in the model editor, so a user had to know that &quot;auto&quot; and &quot;0&quot; are special words. Show it as a choice instead: Default, Auto, Off, or Fixed with a number box. A string setting that otherwise takes a whole number can now list named values in</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12927</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12927</guid>
 <pubDate>2026-12-02T14:11:25Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db42fa9c41050333.png" alt=""><p>Article · llama.cpp. CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iter</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(ui): let the hardware tag of a runtime setting wrap on a phone</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T13:45:14Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The MoE streaming setting names its hardware in a long tag. The kit&#x27;s tag keeps its text on one line, so on a 390px screen the tag grew to about 530px and the whole model editor scrolled sideways. Let the tag wrap inside the setting&#x27;s label row. The rule names two classes, so it</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12926</title>
