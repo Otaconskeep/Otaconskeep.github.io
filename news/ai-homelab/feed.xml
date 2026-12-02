@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T01:47:11Z</lastBuildDate>
 <item>
+<title>llama.cpp b12917</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12917</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12917</guid>
+<pubDate>2026-12-02T03:59:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3cfa4e0a44805945.png" alt=""><p>Article · llama.cpp. jinja : support Unicode whitespace and multi-byte chars in strip/trim ( #33461 ) jinja : support Unicode whitespace and multi-byte chars in strip/trim Assisted-by: Antigravity jinja : clarify Unicode strip comments and use args.func_name Assisted-by: Antigravity Co-authored-by: m</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12916</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12916</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12916</guid>
+<pubDate>2026-12-02T03:40:29Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/efb043316c030d13.png" alt=""><p>Article · llama.cpp. Vulkan: one thread per row for soft_max and sum_rows on short rows ( #33197 ) vulkan : one thread per row for soft_max and sum_rows on short rows A row of at most 8 columns got a whole workgroup with a shared memory reduction. Each invocation now handles a whole row, with fastdiv</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.20</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</guid>
+<pubDate>2026-12-02T03:37:31Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1516c44e0e85458b.png" alt=""><p>Article · Ollama. What&#x27;s Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12914</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12914</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12914</guid>
@@ -17,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12913</guid>
 <pubDate>2026-12-02T03:00:44Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b1ebcf8ae6ee2fde.png" alt=""><p>Article · llama.cpp. ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC 0 ( #33313 ) FlushVA encodes numlines - 1 in 4 bits (max 16 lines), so the 32-line Q4_0 panel flush in mul_mat_Q4_0_matrix_engine silently dropped lines 16..31. Add flush_to_l2_multi() in platform.h to chunk fl</p>]]></description>
-</item>
-<item>
-<title>Ollama v0.40.20-rc1</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</guid>
-<pubDate>2026-12-02T02:51:56Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1516c44e0e85458b.png" alt=""><p>Article · Ollama. MLX: version bump ( #20088 )</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12912</title>
@@ -117,6 +131,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/53faa1dd7bdefe99.png" alt=""><p>Article · llama.cpp. cuda : use dst strides in unary_op_kernel_strided ( #33322 ) Index dst via dst-&gt;nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding. Assisted-by: Antig</p>]]></description>
 </item>
 <item>
+<title>llama.cpp b12918</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12918</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12918</guid>
+<pubDate>2026-12-01T20:25:42Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/50768a0f18a5553b.png" alt=""><p>Article · llama.cpp. ggml-cuda : optimize mmvq nwarps for Pascal DP4A ( #25479 )</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12904</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12904</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12904</guid>
@@ -157,13 +178,6 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0</guid>
 <pubDate>2026-12-01T18:27:20Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6db05721e08a1754.png" alt=""><p>Article · vLLM. [KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b12916</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12916</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12916</guid>
-<pubDate>2026-12-01T17:38:28Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/efb043316c030d13.png" alt=""><p>Article · llama.cpp. Vulkan: one thread per row for soft_max and sum_rows on short rows (#…</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12900</title>
@@ -698,13 +712,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/80bad1dbf3d9d1d8.png" alt=""><p>Article · LiteLLM. Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \ --certificate-identity</p>]]></description>
 </item>
 <item>
-<title>Ollama v0.40.20</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</guid>
-<pubDate>2026-11-28T23:06:39Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0aaac66dce9dd676.png" alt=""><p>Article · Ollama. What&#x27;s Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b12843</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12843</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12843</guid>
@@ -899,6 +906,13 @@
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.19</guid>
 <pubDate>2026-11-27T21:47:32Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5e7004317a04e455.png" alt=""><p>Article · Ollama. What&#x27;s Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.20-rc0</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</guid>
+<pubDate>2026-11-27T21:06:59Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0aaac66dce9dd676.png" alt=""><p>Article · Ollama. bump llama-server ( #19953 )</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12818</title>
