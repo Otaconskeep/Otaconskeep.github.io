@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: feat(config): give Jetson Thor the raised physical batch",
-      "summary": "The physical batch default of 2048 applied to sm_12x only (GB10, RTX 50). On a Jetson Thor (sm_110), prompt processing of gpt-oss-20b MXFP4 with a 4096-token prompt measured 2118 tokens/s at a batch of 2048 against 1714 at 512 (+23.6%); a dense Qwen3-8B Q4_K_M went from 1230 to 1",
+      "title": "dev-master: test(addons): list the chat output delivery specs in the suite inventory",
+      "summary": "The chat output delivery specs were added without an entry in suites.json, so the inventory check fails. Regenerated with scripts/addons/inventory.py --write. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T05:36:10Z",
+      "published": "2026-12-02T07:01:15Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -101300,12 +101300,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12921",
-      "title": "b12921: llama : refactor decision model api (#33305)",
-      "summary": "non-overlap version wip drop ggml_prec_set",
+      "title": "llama.cpp b12921",
+      "summary": "llama : refactor decision model api ( #33305 ) non-overlap version wip drop ggml_prec_set Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T00:53:54Z",
+      "published": "2026-12-02T07:09:27Z",
       "added_at": "2026-12-02T04:32:08Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/1667da564ee76659.png",
@@ -101380,6 +101380,23 @@
       "categories": [
         "local-models",
         "homelab"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12922",
+      "title": "b12922: CUDA: few-row MMQ for NVFP4 (#32610)",
+      "summary": "CUDA: few-row MMQ for NVFP4 CUDA: few-row NVFP4 review fixes and faster W4A8 scale conversion CUDA: few-row NVFP4 env precision override and test fixes CUDA: few-row NVFP4 strided src1 tests, docs and threshold cleanup CUDA: few-row NVFP4 8-bit src1 by default CUDA: few-row NVFP4",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T05:03:35Z",
+      "added_at": "2026-12-02T07:32:10Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/b1660d8b6a7289d3.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
