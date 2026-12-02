@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
-<title>dev-master: test(studio): wait for the reminder message of the watch spec</title>
+<title>llama.cpp b12928</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12928</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12928</guid>
+<pubDate>2026-12-02T17:52:02Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/36f69d0a8996fad4.png" alt=""><p>Article · llama.cpp. CUDA: do not use restrict in FA vec helpers with PDL ( #33384 ) ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take restrict pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_</p>]]></description>
+</item>
+<item>
+<title>dev-master: feat(ui): adopt all, name the entry inline and dismiss unknown models</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T16:33:12Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The spec waited for the run of the fired reminder to end and then read the owner&#x27;s messages at once. The run ends just before its message is delivered, so a slow runner read the list too early and the spec failed with only the set and move lines. Wait for the message, up to five</p>]]></description>
+<pubDate>2026-12-02T17:27:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The Updates page listed models with no recorded gallery origin and offered one Adopt button each. Three things were missing. Adopt all adopts every such model, three at a time, then runs one check. It does not stop at a failure and sums up the models adopted, the ones that need a</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12927</title>
@@ -117,6 +124,13 @@
 <description><![CDATA[Lemmy · Lemmy selfhosted. submitted by attackscout to selfhosted -7 points | 5 comments]]></description>
 </item>
 <item>
+<title>b12930: vulkan: update topk_moe to handle bias rather than clamp (#32957)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12930</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12930</guid>
+<pubDate>2026-12-02T07:19:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9e177fcde2a2bfbe.png" alt=""><p>Article · llama.cpp. vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12929</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12929</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12929</guid>
@@ -129,13 +143,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12921</guid>
 <pubDate>2026-12-02T07:09:27Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1667da564ee76659.png" alt=""><p>Article · llama.cpp. llama : refactor decision model api ( #33305 ) non-overlap version wip drop ggml_prec_set Website:</p>]]></description>
-</item>
-<item>
-<title>b12928: CUDA: do not use __restrict__ in FA vec helpers with PDL (#33384)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12928</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12928</guid>
-<pubDate>2026-12-02T07:06:26Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/36f69d0a8996fad4.png" alt=""><p>Article · llama.cpp. ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take restrict pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_pdl_sync() (griddepcontrol.wait). With PDL the vec kernel calls</p>]]></description>
 </item>
 <item>
 <title>n8n@2.50.5</title>
