@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T04:04:39Z</lastBuildDate>
 <item>
+<title>llama.cpp b12924</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12924</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12924</guid>
+<pubDate>2026-12-02T11:52:18Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/13f7bfaabae2b3cf.png" alt=""><p>Article · llama.cpp. sycl: extend K-type validation to V-types for flash attention ( #32703 ) sycl: extend K-type validation to V-types for flash attention Same fix as the one done for CUDA in #24403 Assisted-by: Claude Opus 5.5 sycl: moved KV-type support check before MKL path. Website:</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12923</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12923</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12923</guid>
@@ -12,11 +19,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/79a87cf9fac41ddd.png" alt=""><p>Article · llama.cpp. app : set distinct PDB_NAME for llama-app ( #33156 ) Overview On Windows shared builds ( BUILD_SHARED_LIBS=ON and LLAMA_BUILD_APP=ON ), both llama ( llama.dll ) and llama-app ( OUTPUT_NAME llama , producing llama.exe ) write to CMAKE_RUNTIME_OUTPUT_DIRECTORY ( bin/ ) with the def</p>]]></description>
 </item>
 <item>
-<title>dev-master: test(worker): wait for the gate to drop a detached split worker</title>
+<title>dev-master</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T09:57:16Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. After the last worker is detached, the spec asserted at once that the node no longer admits it. The gate is cleared just after the worker list empties, so the check failed on a slow Windows runner. Wait for it, up to five seconds. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-</p>]]></description>
+<pubDate>2026-12-02T11:00:21Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. feat(llama-cpp): stream MoE models through the MoE cache tiers in fit…</p>]]></description>
 </item>
 <item>
 <title>n8n@1.123.103</title>
@@ -103,18 +110,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/36994a9a0cace445.png" alt=""><p>Article · n8n. 2.50.5 (2026-11-30) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45685 ) ( 045bbca ) Features core: Enable workflow suggestions and self-healing by default ( #45796 ) ( f978d7c )</p>]]></description>
 </item>
 <item>
+<title>b12925: hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (#33497)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12925</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12925</guid>
+<pubDate>2026-12-02T06:29:25Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a6cf8a7bdf33793b.png" alt=""><p>Article · llama.cpp. Move F8_E4M3 HMX-FP16 scaling from weight dequant to the F32 epilogue, add hvx_vec_mul_f32_f32_ieee for pre-v79 to properly handle INF in scales. Also move shared qf32 vector helpers into hvx-base.h.</p>]]></description>
+</item>
+<item>
 <title>Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding</title>
 <link>https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</link>
 <guid isPermaLink="true">https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</guid>
 <pubDate>Wed, 02 Dec 2026 06:25:46 +0000</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d49c8ef36294d59f.png" alt=""><p>Article · MarkTechPost. Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. The post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for A</p>]]></description>
-</item>
-<item>
-<title>b12924: sycl: extend K-type validation to V-types for flash attention (#32703)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12924</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12924</guid>
-<pubDate>2026-12-02T05:55:14Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/13f7bfaabae2b3cf.png" alt=""><p>Article · llama.cpp. sycl: extend K-type validation to V-types for flash attention Same fix as the one done for CUDA in #24403 Assisted-by: Claude Opus 5.5 sycl: moved KV-type support check before MKL path.</p>]]></description>
 </item>
 <item>
 <title>b12922: CUDA: few-row MMQ for NVFP4 (#32610)</title>
@@ -39436,6 +39443,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11.png" alt=""><p>Article · ComfyUI. ComfyUI v0.37.2</p>]]></description>
 </item>
 <item>
+<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
+<link>https://chatoss.ai</link>
+<guid isPermaLink="true">https://chatoss.ai</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
+</item>
+<item>
 <title>Compare 12 self-hosted Deep Research systems: GPT Researcher, Onyx, Open WebUI, Khoj, Vane and more. Architectures, local LLM, RAG, licenses.</title>
 <link>https://techhub.social/@ros/117325481287155039</link>
 <guid isPermaLink="true">https://techhub.social/@ros/117325481287155039</guid>
@@ -39476,6 +39490,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b11157</guid>
 <pubDate>2026-09-24T07:26:37-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
@@ -39588,6 +39609,13 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
+</item>
+<item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>2026-09-23T11:17:55-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -39919,13 +39947,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -39952,13 +39973,6 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
-</item>
-<item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -40281,13 +40295,6 @@
 <guid isPermaLink="true">https://www.reddit.com/r/comfyui/comments/1vs93gd/call_for_additional_mods/</guid>
 <pubDate>2026-08-19T02:03:06+00:00</pubDate>
 <description><![CDATA[Reddit · r/comfyui. I&#x27;ve come to the realization that my life is busy enough that we could use at least one more moderator on this subreddit. Please consider this a formal request for nominations. Rather than just picking someone myself, I’d like input from the community. If there’s someone here who]]></description>
-</item>
-<item>
-<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
-<link>https://chatoss.ai</link>
-<guid isPermaLink="true">https://chatoss.ai</guid>
-<pubDate>Tue, 18 Aug 2026 20:42:19 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
 </item>
 <item>
 <title>Self hosted email continues to steeply decline</title>
