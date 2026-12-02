@@ -19,6 +19,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ed4bb53bbd763532.jpg" alt=""><p>Video · NetworkChuck. Video from NetworkChuck.</p>]]></description>
 </item>
 <item>
+<title>dev-master: docs(llama-cpp): record the GB10 MTP adaptive and lean MTP rechecks</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-02T18:19:26Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Adaptive draft length with an MTP head on GB10 is mixed (14% slower to 27% faster by prompts and streams), so it stays off. Also complete the GB10 n-gram rows, and record that lean MTP prefill is 1.7% to 1.9% faster to the first token there, under the 2% bar. Assisted-by: Claude:</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12929</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12929</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12929</guid>
@@ -31,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12928</guid>
 <pubDate>2026-12-02T17:52:02Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/36f69d0a8996fad4.png" alt=""><p>Article · llama.cpp. CUDA: do not use restrict in FA vec helpers with PDL ( #33384 ) ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take restrict pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_</p>]]></description>
-</item>
-<item>
-<title>dev-master: feat(ui): adopt all, name the entry inline and dismiss unknown models</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T17:27:19Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The Updates page listed models with no recorded gallery origin and offered one Adopt button each. Three things were missing. Adopt all adopts every such model, three at a time, then runs one check. It does not stop at a failure and sums up the models adopted, the ones that need a</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12927</title>
@@ -283,6 +283,13 @@
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.22</guid>
 <pubDate>2026-12-02T00:23:46Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ffcebc93807bd7a9.png" alt=""><p>Article · LiteLLM. Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
+<title>2026.12: Under cover 🪟</title>
+<link>https://www.home-assistant.io/blog/2026/12/02/release-202612/</link>
+<guid isPermaLink="true">https://www.home-assistant.io/blog/2026/12/02/release-202612/</guid>
+<pubDate>2026-12-02T00:00:00+00:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3364a871bd969af3.png" alt=""><p>Article · Home Assistant. Article from Home Assistant.</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0</title>
