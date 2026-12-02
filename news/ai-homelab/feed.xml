@@ -5,11 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
+<title>llama.cpp b12931</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12931</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12931</guid>
+<pubDate>2026-12-02T21:26:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c983fdadbf4eac2f.png" alt=""><p>Article · llama.cpp. rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama&#x27;s fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_</p>]]></description>
+</item>
+<item>
+<title>v1.112.1: Merge pull request #55785 from BerriAI/litellm_chore_b237b1</title>
+<link>https://github.com/BerriAI/litellm/releases/tag/v1.112.1</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.112.1</guid>
+<pubDate>2026-12-02T20:00:15Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7ae811e00a89037.png" alt=""><p>Article · LiteLLM. chore: bump versions on stable/1.112.x and lock dependency fixes</p>]]></description>
+</item>
+<item>
 <title>1.108.23 (LTS)</title>
 <link>https://github.com/BerriAI/litellm/releases/tag/v1.108.23</link>
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.23</guid>
 <pubDate>2026-12-02T19:46:10Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/701c4e9612f9b4b8.png" alt=""><p>Article · LiteLLM. Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
+<title>dev-master: feat(llama-cpp): start few-row MMQ at the measured column count per GPU</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-02T18:43:50Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. With 2 to 8 tokens in a step, a quantized matmul runs the mat-vec kernel (MMVQ) or, from a per-type column count up, the few-row MMQ kernel. Upstream tuned that start on an RTX 5090 and on GB10. Patch 0015 moves it where LocalAI&#x27;s own measurements say it is faster: GB10: MUL_MAT</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12930</title>
@@ -24,13 +45,6 @@
 <guid isPermaLink="true">https://www.youtube.com/shorts/s4Fh_ETx6wE</guid>
 <pubDate>2026-12-02T18:30:23+00:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ed4bb53bbd763532.jpg" alt=""><p>Video · NetworkChuck. Video from NetworkChuck.</p>]]></description>
-</item>
-<item>
-<title>dev-master: docs(llama-cpp): record the GB10 MTP adaptive and lean MTP rechecks</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T18:19:26Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Adaptive draft length with an MTP head on GB10 is mixed (14% slower to 27% faster by prompts and streams), so it stays off. Also complete the GB10 n-gram rows, and record that lean MTP prefill is 1.7% to 1.9% faster to the first token there, under the 2% bar. Assisted-by: Claude:</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12929</title>
@@ -82,6 +96,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/79a87cf9fac41ddd.png" alt=""><p>Article · llama.cpp. app : set distinct PDB_NAME for llama-app ( #33156 ) Overview On Windows shared builds ( BUILD_SHARED_LIBS=ON and LLAMA_BUILD_APP=ON ), both llama ( llama.dll ) and llama-app ( OUTPUT_NAME llama , producing llama.exe ) write to CMAKE_RUNTIME_OUTPUT_DIRECTORY ( bin/ ) with the def</p>]]></description>
 </item>
 <item>
+<title>b12932: ggml : rename the mul_mat scale arguments after their operands (#33431)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12932</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12932</guid>
+<pubDate>2026-12-02T08:55:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/279ce1209985e154.png" alt=""><p>Article · llama.cpp. ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they scale instead: scale_a and scale_b, scale_as and scale_b. This matches the</p>]]></description>
+</item>
+<item>
 <title>n8n@1.123.103</title>
 <link>https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.103</link>
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.103</guid>
@@ -101,13 +122,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2</guid>
 <pubDate>2026-12-02T08:22:47Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/afb0a052d748c18a.png" alt=""><p>Article · n8n. 3.4.2 (2026-12-02) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45961 ) ( 70e7c69 )</p>]]></description>
-</item>
-<item>
-<title>b12931: rpc : add SUPPORTS_OP command (#32532)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12931</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12931</guid>
-<pubDate>2026-12-02T08:22:35Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c983fdadbf4eac2f.png" alt=""><p>Article · llama.cpp. rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama&#x27;s fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized gra</p>]]></description>
 </item>
 <item>
 <title>n8n@2.50.6</title>

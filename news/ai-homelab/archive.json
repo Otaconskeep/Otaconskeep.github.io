@@ -88970,12 +88970,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: docs(llama-cpp): record the GB10 MTP adaptive and lean MTP rechecks",
-      "summary": "Adaptive draft length with an MTP head on GB10 is mixed (14% slower to 27% faster by prompts and streams), so it stays off. Also complete the GB10 n-gram rows, and record that lean MTP prefill is 1.7% to 1.9% faster to the first token there, under the 2% bar. Assisted-by: Claude:",
+      "title": "dev-master: feat(llama-cpp): start few-row MMQ at the measured column count per GPU",
+      "summary": "With 2 to 8 tokens in a step, a quantized matmul runs the mat-vec kernel (MMVQ) or, from a per-type column count up, the few-row MMQ kernel. Upstream tuned that start on an RTX 5090 and on GB10. Patch 0015 moves it where LocalAI's own measurements say it is faster: GB10: MUL_MAT ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T18:19:26Z",
+      "published": "2026-12-02T18:43:50Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -101641,12 +101641,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
-      "title": "b12931: rpc : add SUPPORTS_OP command (#32532)",
-      "summary": "rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama's fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized gra",
+      "title": "llama.cpp b12931",
+      "summary": "rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama's fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T08:22:35Z",
+      "published": "2026-12-02T21:26:40Z",
       "added_at": "2026-12-02T18:32:21Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/c983fdadbf4eac2f.png",
@@ -101701,6 +101701,40 @@
       "added_at": "2026-12-02T20:02:24Z",
       "image": "https://opengraph.githubassets.com/cade3d2bfaf06cc3a6060704799806113daa51dfc0065418322ef69838fc378b/BerriAI/litellm/releases/tag/v1.108.23",
       "file": "media/701c4e9612f9b4b8.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12932",
+      "title": "b12932: ggml : rename the mul_mat scale arguments after their operands (#33431)",
+      "summary": "ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they scale instead: scale_a and scale_b, scale_as and scale_b. This matches the",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T08:55:34Z",
+      "added_at": "2026-12-02T21:32:19Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/279ce1209985e154.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.1",
+      "title": "v1.112.1: Merge pull request #55785 from BerriAI/litellm_chore_b237b1",
+      "summary": "chore: bump versions on stable/1.112.x and lock dependency fixes",
+      "source": "LiteLLM",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T20:00:15Z",
+      "added_at": "2026-12-02T21:32:47Z",
+      "image": "https://opengraph.githubassets.com/1af86a23d68212e36b13ef2f6cf2cb81b83cb108a7487a67410bc4d24ba5f507/BerriAI/litellm",
+      "file": "media/e7ae811e00a89037.png",
       "video": "",
       "categories": [
         "local-models",
