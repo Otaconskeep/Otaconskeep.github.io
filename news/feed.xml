@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T01:47:11Z</lastBuildDate>
 <item>
+<title>llama.cpp b12913</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12913</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12913</guid>
+<pubDate>2026-12-02T03:00:44Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b1ebcf8ae6ee2fde.png" alt=""><p>Article · llama.cpp. ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC 0 ( #33313 ) FlushVA encodes numlines - 1 in 4 bits (max 16 lines), so the 32-line Q4_0 panel flush in mul_mat_Q4_0_matrix_engine silently dropped lines 16..31. Add flush_to_l2_multi() in platform.h to chunk fl</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.20-rc1</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</guid>
+<pubDate>2026-12-02T02:51:56Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1516c44e0e85458b.png" alt=""><p>Article · Ollama. MLX: version bump ( #20088 )</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12912</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12912</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12912</guid>
+<pubDate>2026-12-02T02:45:42Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/dac95c2437459b9f.png" alt=""><p>Article · llama.cpp. metal : detect Neural Accelerators without hardcoding chips ( #33272 ) So that applications built with today&#x27;s version of llama.cpp will properly use the tensor API on chips released in the future without requiring a llama.cpp update. Website:</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12911</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12911</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12911</guid>
@@ -131,11 +152,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6db05721e08a1754.png" alt=""><p>Article · vLLM. [KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…</p>]]></description>
 </item>
 <item>
-<title>b12912: metal : detect Neural Accelerators without hardcoding chips (#33272)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12912</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12912</guid>
-<pubDate>2026-12-01T14:48:04Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/dac95c2437459b9f.png" alt=""><p>Article · llama.cpp. So that applications built with today&#x27;s version of llama.cpp will properly use the tensor API on chips released in the future without requiring a llama.cpp update.</p>]]></description>
+<title>b12914: opencl: add log and non-contig scale (#33237)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12914</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12914</guid>
+<pubDate>2026-12-01T17:14:33Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/39736aaa7e2b2c91.png" alt=""><p>Article · llama.cpp. opencl: refactor scale Assisted-by: Codex opencl: add log Assisted-by: Codex docs: update OpenCL operation support</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12900</title>

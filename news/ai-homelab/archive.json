@@ -101181,15 +101181,66 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12912",
-      "title": "b12912: metal : detect Neural Accelerators without hardcoding chips (#33272)",
-      "summary": "So that applications built with today's version of llama.cpp will properly use the tensor API on chips released in the future without requiring a llama.cpp update.",
+      "title": "llama.cpp b12912",
+      "summary": "metal : detect Neural Accelerators without hardcoding chips ( #33272 ) So that applications built with today's version of llama.cpp will properly use the tensor API on chips released in the future without requiring a llama.cpp update. Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-01T14:48:04Z",
+      "published": "2026-12-02T02:45:42Z",
       "added_at": "2026-12-02T02:32:06Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/dac95c2437459b9f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "title": "Ollama v0.40.20-rc1",
+      "summary": "MLX: version bump ( #20088 )",
+      "source": "Ollama",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T02:51:56Z",
+      "added_at": "2026-12-02T03:02:05Z",
+      "image": "https://opengraph.githubassets.com/12afa2bcb4f9335ac379caca010bea95b0adc3f6ef33d93ec81de35c29e9f485/ollama/ollama",
+      "file": "media/1516c44e0e85458b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12914",
+      "title": "b12914: opencl: add log and non-contig scale (#33237)",
+      "summary": "opencl: refactor scale Assisted-by: Codex opencl: add log Assisted-by: Codex docs: update OpenCL operation support",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-01T17:14:33Z",
+      "added_at": "2026-12-02T03:02:06Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/39736aaa7e2b2c91.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12913",
+      "title": "llama.cpp b12913",
+      "summary": "ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC 0 ( #33313 ) FlushVA encodes numlines - 1 in 4 bits (max 16 lines), so the 32-line Q4_0 panel flush in mul_mat_Q4_0_matrix_engine silently dropped lines 16..31. Add flush_to_l2_multi() in platform.h to chunk fl",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T03:00:44Z",
+      "added_at": "2026-12-02T03:02:06Z",
+      "image": "https://opengraph.githubassets.com/a2d051a3822401c93217ff66ba73396b94bdc5009e6de9009a5470051eef6b2b/ggml-org/llama.cpp/releases/tag/b12913",
+      "file": "media/b1ebcf8ae6ee2fde.png",
       "video": "",
       "categories": [
         "local-models",
