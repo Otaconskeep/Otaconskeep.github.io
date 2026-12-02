@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
+<title>llama.cpp b12930</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12930</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12930</guid>
+<pubDate>2026-12-02T18:32:20Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9e177fcde2a2bfbe.png" alt=""><p>Article · llama.cpp. vulkan: update topk_moe to handle bias rather than clamp ( #32957 ) vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12929</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12929</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12929</guid>
+<pubDate>2026-12-02T18:14:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/af51dda841ae9a75.png" alt=""><p>Article · llama.cpp. CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op ( #33383 ) ggml_cuda_op_xielu and ggml_cuda_op_leaky_relu assert a contiguous src0, but supports_op accepted strided views and the process aborted instead of falling back to another backend. Add test-backend-ops</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12928</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12928</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12928</guid>
@@ -75,6 +89,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/afb0a052d748c18a.png" alt=""><p>Article · n8n. 3.4.2 (2026-12-02) Bug Fixes core: Raise a pulled workflow redaction policy to the instance floor ( #45961 ) ( 70e7c69 )</p>]]></description>
 </item>
 <item>
+<title>b12931: rpc : add SUPPORTS_OP command (#32532)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12931</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12931</guid>
+<pubDate>2026-12-02T08:22:35Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c983fdadbf4eac2f.png" alt=""><p>Article · llama.cpp. rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama&#x27;s fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized gra</p>]]></description>
+</item>
+<item>
 <title>n8n@2.50.6</title>
 <link>https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.6</link>
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.6</guid>
@@ -122,20 +143,6 @@
 <guid isPermaLink="true">https://lemmy.world/post/55109681</guid>
 <pubDate>Wed, 2 Dec 2026 08:11:39 +0000</pubDate>
 <description><![CDATA[Lemmy · Lemmy selfhosted. submitted by attackscout to selfhosted -7 points | 5 comments]]></description>
-</item>
-<item>
-<title>b12930: vulkan: update topk_moe to handle bias rather than clamp (#32957)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12930</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12930</guid>
-<pubDate>2026-12-02T07:19:34Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9e177fcde2a2bfbe.png" alt=""><p>Article · llama.cpp. vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b12929</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12929</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12929</guid>
-<pubDate>2026-12-02T07:15:58Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/af51dda841ae9a75.png" alt=""><p>Article · llama.cpp. CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op (…</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12921</title>
