@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News · homelab",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
+      "published": "2026-09-26T07:01:03-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
+      "published": "2026-09-23T11:17:55-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -101968,7 +101968,7 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T09:32:19Z",
+      "published": "2026-12-03T09:33:02Z",
       "added_at": "2026-12-03T09:02:19Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/2d1bc9d6e9c8614e.png",
@@ -101992,6 +101992,40 @@
       "video": "",
       "categories": [
         "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12946",
+      "title": "b12946: vulkan: add support for kv rows to Flash Attention (#33172)",
+      "summary": "vulkan: Support flash attention rows reduce prefill regression fix rdna4 prefill store row indices in shmem use separate shader instance for cm2 kv rows to avoid Nvidia slowdown add support for Xe FA shaders fixes after review zero softmax weights for inactive columns, reject op ",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-02T15:19:51Z",
+      "added_at": "2026-12-03T10:02:21Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/8cff6b940c8eabfa.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12945",
+      "title": "llama.cpp b12945",
+      "summary": "ggml-cpu(arm): SVE Implementation of gemv q6 k 8x8 q8 k ( #29256 ) gemv_q6_K_8x8_q8_K SVE 128 implementation - compile successful added debug logs, accuracy issue is fixed, benchmarks run SVE 256 impl - in progress SVE 256 working - needs perf optimization 8 lane svmla Expanded 1",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-03T09:59:57Z",
+      "added_at": "2026-12-03T10:02:21Z",
+      "image": "https://opengraph.githubassets.com/fd83b2597fe98911e83e14a8e82986647d6175e47d9fd05b35dd74275356b440/ggml-org/llama.cpp/releases/tag/b12945",
+      "file": "media/53e408f49b9107d5.png",
+      "video": "",
+      "categories": [
+        "local-models",
         "releases"
       ]
     }
