@@ -54,11 +54,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/279ce1209985e154.png" alt=""><p>Article · llama.cpp. ggml : rename the mul_mat scale arguments after their operands ( #33431 ) ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they</p>]]></description>
 </item>
 <item>
-<title>dev-master: fix(llama-cpp): limit two CUDA prompt backports to GB10 by default</title>
+<title>dev-master: fix(addons): keep the punctuation of a refusal reason</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T22:02:39Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Patches 0010 ( ggml-org/llama.cpp#32921 , MMQ stream-k column order) and 0012 ( ggml-org/llama.cpp#31641 , flash attention ncols2) ran on every NVIDIA GPU with no way to turn them off. Reports on both pull requests show some cases slower on discrete cards: down to 0.65x for 0010</p>]]></description>
+<pubDate>2026-12-03T00:18:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. When an add-on answers 400 or 422, the model reads the answer as the reason and corrects its call. The host kept only letters, digits, space and &quot;_ - .&quot;, up to 64 bytes. &quot;one {0000} number&quot; arrived as &quot;one 0000 number&quot;, and a longer sentence stopped in the middle. The reason now</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.1</title>
@@ -23193,7 +23193,7 @@
 <link>https://lemmy.world/post/53285873</link>
 <guid isPermaLink="true">https://lemmy.world/post/53285873</guid>
 <pubDate>Sun, 18 Oct 2026 12:14:20 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by curbstickle to selfhosted 418 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by curbstickle to selfhosted 419 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round]]></description>
 </item>
 <item>
 <title>Mellum2 model from JetBrains</title>
