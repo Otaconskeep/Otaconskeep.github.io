@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
 <item>
+<title>dev-master: fix(llama-cpp): limit two CUDA prompt backports to GB10 by default</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-02T22:02:39Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Patches 0010 ( ggml-org/llama.cpp#32921 , MMQ stream-k column order) and 0012 ( ggml-org/llama.cpp#31641 , flash attention ncols2) ran on every NVIDIA GPU with no way to turn them off. Reports on both pull requests show some cases slower on discrete cards: down to 0.65x for 0010</p>]]></description>
+</item>
+<item>
 <title>LiteLLM v1.112.1</title>
 <link>https://github.com/BerriAI/litellm/releases/tag/v1.112.1</link>
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.112.1</guid>
@@ -17,13 +24,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12931</guid>
 <pubDate>2026-12-02T21:26:40Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c983fdadbf4eac2f.png" alt=""><p>Article · llama.cpp. rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama&#x27;s fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_</p>]]></description>
-</item>
-<item>
-<title>dev-master: test(ui): sort the expected llama.cpp switches of the profile spec</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-02T21:10:50Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The spec sorts the saved options and compared them with a list typed by hand. localai_moe_group_small stood before localai_mmq_few_start in that list, so the comparison failed once the few-row MMQ switch was added. Sort the expected list too. Assisted-by: Claude:claude-sonnet-5-5</p>]]></description>
 </item>
 <item>
 <title>1.108.23 (LTS)</title>
