@@ -19,11 +19,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.5.2 (2026-12-03) Bug Fixes core: Validate the resolved request target before dispatch ( #46077 ) ( fc63a08 )</p>]]></description>
 </item>
 <item>
-<title>dev-master: fix(llama-cpp): copy the MoE stream and draft vocab tests for CMake</title>
+<title>dev-master: fix(ui): tighten the wording of the llama.cpp speed patch switches</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-03T07:54:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. A build with -DLLAMA_GRPC_BUILD_TESTS=ON stopped at the CMake step: &quot;Cannot find source file: moe_stream_io_test.cpp&quot;. CMakeLists.txt builds moe_stream_io_test, moe_stream_policy_test and draft_vocab_policy_test from tools/grpc-server, but prepare.sh copied their headers only to</p>]]></description>
+<pubDate>2026-12-03T08:16:02Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Nine switch descriptions ended with the same sentence, &quot;Turn it off only to compare speeds or to track down a problem&quot;. It now appears once, in the group&#x27;s introduction and in the docs. The description of the mixture-of-experts switch now says what the user gets and why to keep i</p>]]></description>
 </item>
 <item>
 <title>Show HN: Self-hosted Docker image registry. One container, two simple accounts</title>
@@ -157,6 +157,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12949</guid>
 <pubDate>2026-12-02T17:46:17Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8dedd25c3e8aff9b.png" alt=""><p>Article · llama.cpp. jinja: use bitfield as marking value_mark_input</p>]]></description>
+</item>
+<item>
+<title>b12942: CUDA: allow the short conv fusion when past is the state cell (#33504)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12942</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12942</guid>
+<pubDate>2026-12-02T14:14:05Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2d1bc9d6e9c8614e.png" alt=""><p>Article · llama.cpp. Since #30139 the recurrent states are read in place from the cache, so the conv past of Inkling 2 is a view of the same state rows the store writes. The overlap check rejected that, and the fusion never matched in decode. A thread reads the K - 1 past values of its channel into r</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12927</title>
