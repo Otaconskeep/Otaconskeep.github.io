@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-03T13:35:08Z</lastBuildDate>
 <item>
+<title>Ollama v0.40.20-rc2</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2</guid>
+<pubDate>2026-12-03T16:46:00Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/77f96247763bceeb.png" alt=""><p>Article · Ollama. Add molmo3 model to MLX ( #20126 )</p>]]></description>
+</item>
+<item>
+<title>b12966: hexagon: conv2d_dw 5x5 performance improvement (#32979)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12966</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12966</guid>
+<pubDate>2026-12-03T16:40:21Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/89c1551cab4503fd.png" alt=""><p>Article · llama.cpp. hexagon: conv2d-dw 5x5 kernel dbl buf DMA Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com Co-authored-by: Max Krasn</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12963</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12963</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12963</guid>
+<pubDate>2026-12-03T16:37:39Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/422c034b5b2a8755.png" alt=""><p>Article · llama.cpp. ui: answer a list of CORS origins with the origin that asked ( #33602 ) server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The reques</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12962</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12962</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12962</guid>
@@ -52,13 +73,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12950</guid>
 <pubDate>2026-12-03T13:43:52Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0f60ecf5d12e47e6.png" alt=""><p>Article · llama.cpp. ggml : add internal ops ( #33000 ) A custom op without a function (fun == NULL) is an internal op: userdata points to a null-terminated string that identifies an op implemented in the backends. Such an op has no ggml_ function and is not part of the API. the CPU backend finds the</p>]]></description>
-</item>
-<item>
-<title>b12963: ui: answer a list of CORS origins with the origin that asked (#33602)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12963</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12963</guid>
-<pubDate>2026-12-03T13:36:16Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/422c034b5b2a8755.png" alt=""><p>Article · llama.cpp. server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The request&#x27;s own origin is now sent back when it is in the list, with Vary: Origi</p>]]></description>
 </item>
 <item>
 <title>Lesson from running LLMs on one 11 GB GPU: there is no OOM killer for VRAM. In August, while benchmarking local models, two llama-server processes</title>

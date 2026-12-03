@@ -102167,15 +102167,49 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12963",
-      "title": "b12963: ui: answer a list of CORS origins with the origin that asked (#33602)",
-      "summary": "server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The request's own origin is now sent back when it is in the list, with Vary: Origi",
+      "title": "llama.cpp b12963",
+      "summary": "ui: answer a list of CORS origins with the origin that asked ( #33602 ) server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The reques",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T13:36:16Z",
+      "published": "2026-12-03T16:37:39Z",
       "added_at": "2026-12-03T16:32:25Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/422c034b5b2a8755.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+      "title": "Ollama v0.40.20-rc2",
+      "summary": "Add molmo3 model to MLX ( #20126 )",
+      "source": "Ollama",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-03T16:46:00Z",
+      "added_at": "2026-12-03T17:02:26Z",
+      "image": "https://opengraph.githubassets.com/5cdfcca9e56c08073d9e63c26188158866c06e8e1d4ee925e7169899c2496c8f/ollama/ollama",
+      "file": "media/77f96247763bceeb.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+      "title": "b12966: hexagon: conv2d_dw 5x5 performance improvement (#32979)",
+      "summary": "hexagon: conv2d-dw 5x5 kernel dbl buf DMA Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline Co-authored-by: Todor Boinovski todorb@qti.qualcomm.com Co-authored-by: Max Krasn",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-03T16:40:21Z",
+      "added_at": "2026-12-03T17:02:26Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/89c1551cab4503fd.png",
       "video": "",
       "categories": [
         "local-models",
