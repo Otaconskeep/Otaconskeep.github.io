@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
+      "published": "2026-09-23T11:17:55-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -102269,11 +102269,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
       "title": "llama.cpp b12971",
-      "summary": "rpc : fix stale alloc_size cache entry reused for larger src tensor (…",
+      "summary": "rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T19:08:03Z",
+      "published": "2026-12-03T23:12:15Z",
       "added_at": "2026-12-03T20:32:16Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/7759d03c585cff38.png",
@@ -102332,6 +102332,40 @@
       "categories": [
         "local-models",
         "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+      "title": "b12973: hexagon: move conv2d_dw kernels to a separate file (#32982)",
+      "summary": "hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-03T21:43:35Z",
+      "added_at": "2026-12-03T23:32:17Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/a5b812172b84ac53.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+      "title": "llama.cpp b12972",
+      "summary": "vulkan: add subgroup shader for pool1d ( #33221 ) vulkan: add subgroup shader for pool1d Assisted-by: Google AI Search Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-03T23:29:00Z",
+      "added_at": "2026-12-03T23:32:17Z",
+      "image": "https://opengraph.githubassets.com/29933547fc00bc055da95f555601fd2d8cbe9524755d32776bf16c5a949b942d/ggml-org/llama.cpp/releases/tag/b12972",
+      "file": "media/5af480ccb921d06c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
