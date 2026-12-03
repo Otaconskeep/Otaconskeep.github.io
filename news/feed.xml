@@ -3,7 +3,14 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-02T13:32:42Z</lastBuildDate>
+<lastBuildDate>2026-12-03T03:49:41Z</lastBuildDate>
+<item>
+<title>dev-master: test(addons): list the refusal punctuation specs in the suite inventory</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-03T03:01:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The refusal reason fix added specs without entries in suites.json, so the inventory check and the runtime, gateway, artifacts and apps suites fail on it. Regenerated with scripts/addons/inventory.py --write. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto</p>]]></description>
+</item>
 <item>
 <title>llama.cpp b12939</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12939</link>
@@ -54,11 +61,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/279ce1209985e154.png" alt=""><p>Article · llama.cpp. ggml : rename the mul_mat scale arguments after their operands ( #33431 ) ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they</p>]]></description>
 </item>
 <item>
-<title>dev-master: fix(addons): keep the punctuation of a refusal reason</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-03T00:18:43Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. When an add-on answers 400 or 422, the model reads the answer as the reason and corrects its call. The host kept only letters, digits, space and &quot;_ - .&quot;, up to 64 bytes. &quot;one {0000} number&quot; arrived as &quot;one 0000 number&quot;, and a longer sentence stopped in the middle. The reason now</p>]]></description>
+<title>Big Bunny</title>
+<link>https://lemmy.zip/post/76079896</link>
+<guid isPermaLink="true">https://lemmy.zip/post/76079896</guid>
+<pubDate>Thu, 03 Dec 2026 00:38:49 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.1</title>
@@ -75,11 +82,25 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c983fdadbf4eac2f.png" alt=""><p>Article · llama.cpp. rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama&#x27;s fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_</p>]]></description>
 </item>
 <item>
+<title>Hardware priorities for running models locally</title>
+<link>https://sh.itjust.works/post/70835393</link>
+<guid isPermaLink="true">https://sh.itjust.works/post/70835393</guid>
+<pubDate>Wed, 02 Dec 2026 20:21:04 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
+</item>
+<item>
 <title>1.108.23 (LTS)</title>
 <link>https://github.com/BerriAI/litellm/releases/tag/v1.108.23</link>
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.23</guid>
 <pubDate>2026-12-02T19:46:10Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/701c4e9612f9b4b8.png" alt=""><p>Article · LiteLLM. Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
+<title>Advent of AI Slop 2026</title>
+<link>https://discuss.tchncs.de/post/71809449</link>
+<guid isPermaLink="true">https://discuss.tchncs.de/post/71809449</guid>
+<pubDate>Wed, 02 Dec 2026 19:35:30 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>llama.cpp b12930</title>
@@ -926,7 +947,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -38967,6 +38988,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -40514,13 +40542,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
-</item>
-<item>
 <title>LocalAI v4.8.2</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/v4.8.2</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/v4.8.2</guid>
@@ -40798,7 +40819,7 @@
 <link>https://blawg.pages.dev/ollama-vs-llama-server</link>
 <guid isPermaLink="true">https://blawg.pages.dev/ollama-vs-llama-server</guid>
 <pubDate>Sun, 12 Jul 2026 12:22:17 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>Rebuilding My Homelab with Compose, Ruby, IPv6, and No Kubernetes</title>

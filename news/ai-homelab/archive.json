@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News · homelab",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
+      "published": "2026-09-26T07:01:03-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -2114,7 +2114,7 @@
       "url": "https://blawg.pages.dev/ollama-vs-llama-server",
       "title": "Ollama vs. Llama.cpp – Quick Benchmark",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 12 Jul 2026 12:22:17 +0000",
@@ -88970,12 +88970,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(addons): keep the punctuation of a refusal reason",
-      "summary": "When an add-on answers 400 or 422, the model reads the answer as the reason and corrects its call. The host kept only letters, digits, space and \"_ - .\", up to 64 bytes. \"one {0000} number\" arrived as \"one 0000 number\", and a longer sentence stopped in the middle. The reason now ",
+      "title": "dev-master: test(addons): list the refusal punctuation specs in the suite inventory",
+      "summary": "The refusal reason fix added specs without entries in suites.json, so the inventory check and the runtime, gateway, artifacts and apps suites fail on it. Regenerated with scripts/addons/inventory.py --write. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T00:18:43Z",
+      "published": "2026-12-03T03:01:13Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99083,7 +99083,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -101858,6 +101858,57 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://lemmy.zip/post/76079896",
+      "title": "Big Bunny",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Thu, 03 Dec 2026 00:38:49 +0000",
+      "added_at": "2026-12-03T04:02:18Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://sh.itjust.works/post/70835393",
+      "title": "Hardware priorities for running models locally",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Wed, 02 Dec 2026 20:21:04 +0000",
+      "added_at": "2026-12-03T04:02:18Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://discuss.tchncs.de/post/71809449",
+      "title": "Advent of AI Slop 2026",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Wed, 02 Dec 2026 19:35:30 +0000",
+      "added_at": "2026-12-03T04:02:18Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
       ]
     }
   ]
