@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-04T13:34:03Z</lastBuildDate>
 <item>
+<title>llama.cpp b12997</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12997</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12997</guid>
+<pubDate>2026-12-04T21:26:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d3a98f48ee3a34bb.png" alt=""><p>Article · llama.cpp. hexagon: optimize fused GLU and rescale W8A8 matmul ( #33581 ) hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32-&gt;Vhf pack. SW-pipeline 1-vec FP16 GLU</p>]]></description>
+</item>
+<item>
 <title>Share your thoughts on how to completely block LLM scrapers</title>
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 10 points | 4 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders trying]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 13 points | 7 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders trying]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>
@@ -33,11 +40,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Assisted-by: Codex:gpt-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
 </item>
 <item>
-<title>b12997: hexagon: optimize fused GLU and rescale W8A8 matmul (#33581)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12997</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12997</guid>
-<pubDate>2026-12-04T19:14:22Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d3a98f48ee3a34bb.png" alt=""><p>Article · llama.cpp. hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32-&gt;Vhf pack. SW-pipeline 1-vec FP16 GLU strips (2-loop scratch split for GEGLU). hexagon : move GLU st</p>]]></description>
+<title>b12999: chat : apply named tool_choice in the qwen3-coder parser (#33701)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12999</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12999</guid>
+<pubDate>2026-12-04T19:34:07Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/39e846e57779fe91.png" alt=""><p>Article · llama.cpp. chat : apply named tool_choice in the qwen3-coder parser Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon chat : drop the qwen3-coder named tool_choice test Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12994</title>

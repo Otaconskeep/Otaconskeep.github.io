@@ -102911,12 +102911,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
-      "title": "b12997: hexagon: optimize fused GLU and rescale W8A8 matmul (#33581)",
-      "summary": "hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32->Vhf pack. SW-pipeline 1-vec FP16 GLU strips (2-loop scratch split for GEGLU). hexagon : move GLU st",
+      "title": "llama.cpp b12997",
+      "summary": "hexagon: optimize fused GLU and rescale W8A8 matmul ( #33581 ) hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32->Vhf pack. SW-pipeline 1-vec FP16 GLU",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T19:14:22Z",
+      "published": "2026-12-04T21:26:14Z",
       "added_at": "2026-12-04T20:32:17Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/d3a98f48ee3a34bb.png",
@@ -102929,7 +102929,7 @@
     {
       "url": "https://lemmy.world/post/55217163",
       "title": "Share your thoughts on how to completely block LLM scrapers",
-      "summary": "submitted by beckermatic to selfhosted 10 points | 4 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders trying",
+      "summary": "submitted by beckermatic to selfhosted 13 points | 7 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders trying",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -102941,6 +102941,23 @@
       "categories": [
         "homelab",
         "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+      "title": "b12999: chat : apply named tool_choice in the qwen3-coder parser (#33701)",
+      "summary": "chat : apply named tool_choice in the qwen3-coder parser Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon chat : drop the qwen3-coder named tool_choice test Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T19:34:07Z",
+      "added_at": "2026-12-04T21:32:18Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/39e846e57779fe91.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
