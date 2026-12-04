@@ -5,6 +5,34 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-04T13:34:03Z</lastBuildDate>
 <item>
+<title>llama.cpp b12991</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12991</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12991</guid>
+<pubDate>2026-12-04T16:26:00Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5d402b3fb47b3a69.png" alt=""><p>Article · llama.cpp. server: remove legacy mmproj_model loading event ( #33676 ) Website:</p>]]></description>
+</item>
+<item>
+<title>koboldcpp-1.126</title>
+<link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</link>
+<guid isPermaLink="true">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</guid>
+<pubDate>2026-12-04T16:14:02Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e701a721be88e664.png" alt=""><p>Article · KoboldCpp. NEW: Added support from upstream for various new textgen models, including Qwen4-35B-A3B and Ergo and more Merged upstream fixes and speed improvements for Inking2 mini, allow dspark and smartcache to be used, and drafting to be used with vision. Thanks @askmyteapot for highlight</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b12988</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12988</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12988</guid>
+<pubDate>2026-12-04T16:10:50Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bbed4490fa78c577.png" alt=""><p>Article · llama.cpp. ggml-cpu(s390x): use optimized kernels ( #33260 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website:</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(addons): distinguish unavailable tool policy from denied access</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-04T15:45:48Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Use the credential-aware account check for feature grants. Discard the whole apps answer when the owner cannot establish tool policy, including when a frontend forwards the read. Keep confirmed denials out of the positive list. Assisted-by: ChatGPT:OpenAI [shell]</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12987</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12987</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12987</guid>
@@ -12,11 +40,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fee89b625c39aa5f.png" alt=""><p>Article · llama.cpp. common : recognize Q4_K in the -hf default quant preference ( #33686 ) Repos shipping a bare Q4_K quant next to Q8_0 fell through to Q8_0 by default, since only Q4_K_M and Q8_0 were in the preference list. Try Q4_K between the two; the tag still matches as a full token, so Q4_K n</p>]]></description>
 </item>
 <item>
-<title>dev-master: test(triggers): clear the event cursors before each PostgreSQL spec</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-04T15:21:28Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The PostgreSQL store factory empties the trigger tables before each spec, but not studio_event_cursors. CI runs the suite twice against one database: first in the coverage run, then in make test-postgres. The second run found the cursor that the first run left and failed. Assiste</p>]]></description>
+<title>b12992: openvino: CI fixes, new models, improve NPU, Q2_0 support (#33652)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12992</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12992</guid>
+<pubDate>2026-12-04T15:30:31Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/55d304878d8d152d.png" alt=""><p>Article · llama.cpp. ggml-openvino : add Q2_0 and Bonsai 2 support openvino: enable text inference for Nemotron Lightning and LFM3 Assisted-by: Codex openvino: enable NPU host gather by default docs : host gather is on by default openvino: compute ELU with an accurate expm1 ggml-openvino: compute NPU</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12986</title>
@@ -31,13 +59,6 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</guid>
 <pubDate>2026-12-04T14:01:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e04eeddcc8f5d952.png" alt=""><p>Article · vLLM. [Bugfix][Frontend] Fix Responses input imports on older Python 3.11 (…</p>]]></description>
-</item>
-<item>
-<title>b12988: ggml-cpu(s390x): use optimized kernels (#33260)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12988</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12988</guid>
-<pubDate>2026-12-04T13:43:55Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bbed4490fa78c577.png" alt=""><p>Article · llama.cpp. Signed-off-by: Aaron Teo aaron.teo1@ibm.com</p>]]></description>
 </item>
 <item>
 <title>Self-Host Weekly (4 December 2026)</title>
