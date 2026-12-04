@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: chore(llama-cpp): bump llama.cpp to a4e5552dbb and re-adapt the patches",
-      "summary": "Move the pin from 75bfc7de2e to a4e5552dbb and regenerate the patch series on it. Drop 0009: ggml-org/llama.cpp#33427 is merged. 0015: follow the new ggml_cuda_should_use_mmq_few() signature ( ggml-org/llama.cpp#32610 ). NVFP4 keeps the upstream start. 0022: let the new output_em",
+      "title": "dev-master: perf(llama-cpp): warm up with a prompt-sized batch",
+      "summary": "The warmup after a model load decodes only two tokens. The first real prompt then paid a one-time cost that the second one did not. On a DGX Spark (GB10) with a 35B MoE model, the first 128-token prompt took 528 ms and later ones 163 ms. A warmup of 3 or 16 tokens did not remove ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T09:30:57Z",
+      "published": "2026-12-04T12:19:11Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -102737,6 +102737,40 @@
       "video": "",
       "categories": [
         "homelab"
+      ]
+    },
+    {
+      "url": "https://lemmus.org/post/27380121",
+      "title": "llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support, MiniCPM5 MoE, and more!",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Fri, 04 Dec 2026 09:19:56 +0000",
+      "added_at": "2026-12-04T14:02:18Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+      "title": "vLLM v0.35.0rc1",
+      "summary": "[Bugfix][Frontend] Fix Responses input imports on older Python 3.11 (…",
+      "source": "vLLM",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T14:01:05Z",
+      "added_at": "2026-12-04T14:02:25Z",
+      "image": "https://opengraph.githubassets.com/42fd4fd39e176cbeb07a9111ded74c78cfc4ed13589a0b547119764597cc25fe/vllm-project/vllm",
+      "file": "media/e04eeddcc8f5d952.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]

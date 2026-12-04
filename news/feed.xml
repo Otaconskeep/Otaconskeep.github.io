@@ -3,7 +3,14 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-04T04:21:38Z</lastBuildDate>
+<lastBuildDate>2026-12-04T13:34:03Z</lastBuildDate>
+<item>
+<title>vLLM v0.35.0rc1</title>
+<link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</link>
+<guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</guid>
+<pubDate>2026-12-04T14:01:05Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e04eeddcc8f5d952.png" alt=""><p>Article · vLLM. [Bugfix][Frontend] Fix Responses input imports on older Python 3.11 (…</p>]]></description>
+</item>
 <item>
 <title>Self-Host Weekly (4 December 2026)</title>
 <link>https://selfh.st/weekly/2026-12-04/</link>
@@ -17,6 +24,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12986</guid>
 <pubDate>2026-12-04T13:16:18Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/55e84edd094e8922.png" alt=""><p>Article · llama.cpp. opencl : fix build ( #33691 )</p>]]></description>
+</item>
+<item>
+<title>dev-master: perf(llama-cpp): warm up with a prompt-sized batch</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-04T12:19:11Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The warmup after a model load decodes only two tokens. The first real prompt then paid a one-time cost that the second one did not. On a DGX Spark (GB10) with a 35B MoE model, the first 128-token prompt took 528 ms and later ones 163 ms. A warmup of 3 or 16 tokens did not remove</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12981</title>
@@ -40,11 +54,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/224b4a49a7b73de9.png" alt=""><p>Article · MarkTechPost. Alibaba&#x27;s Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M</p>]]></description>
 </item>
 <item>
-<title>dev-master: chore(llama-cpp): bump llama.cpp to a4e5552dbb and re-adapt the patches</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-04T09:30:57Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Move the pin from 75bfc7de2e to a4e5552dbb and regenerate the patch series on it. Drop 0009: ggml-org/llama.cpp#33427 is merged. 0015: follow the new ggml_cuda_should_use_mmq_few() signature ( ggml-org/llama.cpp#32610 ). NVFP4 keeps the upstream start. 0022: let the new output_em</p>]]></description>
+<title>llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support, MiniCPM5 MoE, and more!</title>
+<link>https://lemmus.org/post/27380121</link>
+<guid isPermaLink="true">https://lemmus.org/post/27380121</guid>
+<pubDate>Fri, 04 Dec 2026 09:19:56 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>b12980: metal : support bf16 K/V and fix the FA kv_rows partial chunks (#33608)</title>
