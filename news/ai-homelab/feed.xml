@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-04T13:34:03Z</lastBuildDate>
 <item>
+<title>llama.cpp b12987</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12987</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12987</guid>
+<pubDate>2026-12-04T15:38:33Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fee89b625c39aa5f.png" alt=""><p>Article · llama.cpp. common : recognize Q4_K in the -hf default quant preference ( #33686 ) Repos shipping a bare Q4_K quant next to Q8_0 fell through to Q8_0 by default, since only Q4_K_M and Q8_0 were in the preference list. Try Q4_K between the two; the tag still matches as a full token, so Q4_K n</p>]]></description>
+</item>
+<item>
+<title>dev-master: test(triggers): clear the event cursors before each PostgreSQL spec</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-04T15:21:28Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The PostgreSQL store factory empties the trigger tables before each spec, but not studio_event_cursors. CI runs the suite twice against one database: first in the coverage run, then in make test-postgres. The second run found the cursor that the first run left and failed. Assiste</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12986</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12986</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12986</guid>
@@ -19,11 +33,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e04eeddcc8f5d952.png" alt=""><p>Article · vLLM. [Bugfix][Frontend] Fix Responses input imports on older Python 3.11 (…</p>]]></description>
 </item>
 <item>
-<title>b12987: common : recognize Q4_K in the -hf default quant preference (#33686)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12987</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12987</guid>
-<pubDate>2026-12-04T13:41:23Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fee89b625c39aa5f.png" alt=""><p>Article · llama.cpp. Repos shipping a bare Q4_K quant next to Q8_0 fell through to Q8_0 by default, since only Q4_K_M and Q8_0 were in the preference list. Try Q4_K between the two; the tag still matches as a full token, so Q4_K never picks a Q4_K_M file and vice versa. Assisted-by: dsh:llama.cpp/ggm</p>]]></description>
+<title>b12988: ggml-cpu(s390x): use optimized kernels (#33260)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12988</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12988</guid>
+<pubDate>2026-12-04T13:43:55Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bbed4490fa78c577.png" alt=""><p>Article · llama.cpp. Signed-off-by: Aaron Teo aaron.teo1@ibm.com</p>]]></description>
 </item>
 <item>
 <title>Self-Host Weekly (4 December 2026)</title>
@@ -31,13 +45,6 @@
 <guid isPermaLink="true">https://selfh.st/weekly/2026-12-04/</guid>
 <pubDate>Fri, 04 Dec 2026 08:16:50 -0500</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/157418c8e2cfbf7c.png" alt=""><p>Article · selfh.st. You had me at &quot;opt-out&quot;</p>]]></description>
-</item>
-<item>
-<title>dev-master: test(addons): add the delegation specs to the Ginkgo inventory</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-04T12:42:32Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12981</title>
@@ -1311,7 +1318,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
