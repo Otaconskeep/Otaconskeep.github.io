@@ -5,11 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-04T04:21:38Z</lastBuildDate>
 <item>
+<title>Self-Hosting Wrapped: Year-in-Review Tools</title>
+<link>https://selfh.st/post/wrapped-year-in-review/</link>
+<guid isPermaLink="true">https://selfh.st/post/wrapped-year-in-review/</guid>
+<pubDate>Fri, 04 Dec 2026 06:22:00 -0500</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3cd1c3b6bd3f4ff9.png" alt=""><p>Article · selfh.st. Year-in-review tools for your self-hosted services and stack</p>]]></description>
+</item>
+<item>
 <title>Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context</title>
 <link>https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</link>
 <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</guid>
 <pubDate>Fri, 04 Dec 2026 10:50:28 +0000</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/224b4a49a7b73de9.png" alt=""><p>Article · MarkTechPost. Alibaba&#x27;s Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M</p>]]></description>
+</item>
+<item>
+<title>dev-master: chore(llama-cpp): bump llama.cpp to a4e5552dbb and re-adapt the patches</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-04T09:30:57Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Move the pin from 75bfc7de2e to a4e5552dbb and regenerate the patch series on it. Drop 0009: ggml-org/llama.cpp#33427 is merged. 0015: follow the new ggml_cuda_should_use_mmq_few() signature ( ggml-org/llama.cpp#32610 ). NVFP4 keeps the upstream start. 0022: let the new output_em</p>]]></description>
+</item>
+<item>
+<title>b12980: metal : support bf16 K/V and fix the FA kv_rows partial chunks (#33608)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12980</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12980</guid>
+<pubDate>2026-12-04T09:18:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1b56cdecb384b4af.png" alt=""><p>Article · llama.cpp. metal : accumulate the bf16 flash attention O in bfloat The bf16 prefill kernel kept the O accumulator in half while Q/K/V are bfloat, which mixed the accumulator type with the operands. Accumulate in bfloat and rescale the O matrix in float, since Metal does not allow bfloat4 *=</p>]]></description>
 </item>
 <item>
 <title>b12979: cuda : batch contiguous concat slices in one launch (#33463)</title>
@@ -73,13 +94,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/stable</guid>
 <pubDate>2026-12-04T08:20:49Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · n8n. 3.4.4 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46058 ) ( cf1dbbc ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46127 ) ( 35f4fb2 ) Azure Cosmos DB Nod</p>]]></description>
-</item>
-<item>
-<title>dev-master</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-04T08:11:07Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. chore: ⬆️ Update JustVugg/colibri to `v2.3.0 (2a89b1db88c2dac…</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b12977</title>
@@ -1255,7 +1269,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>

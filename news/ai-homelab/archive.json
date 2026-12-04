@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master",
-      "summary": "chore: ⬆️ Update JustVugg/colibri to `v2.3.0 (2a89b1db88c2dac…",
+      "title": "dev-master: chore(llama-cpp): bump llama.cpp to a4e5552dbb and re-adapt the patches",
+      "summary": "Move the pin from 75bfc7de2e to a4e5552dbb and regenerate the patch series on it. Drop 0009: ggml-org/llama.cpp#33427 is merged. 0015: follow the new ggml_cuda_should_use_mmq_few() signature ( ggml-org/llama.cpp#32610 ). NVFP4 keeps the upstream start. 0022: let the new output_em",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T08:11:07Z",
+      "published": "2026-12-04T09:30:57Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -102654,6 +102654,39 @@
       "video": "",
       "categories": [
         "local-models"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12980",
+      "title": "b12980: metal : support bf16 K/V and fix the FA kv_rows partial chunks (#33608)",
+      "summary": "metal : accumulate the bf16 flash attention O in bfloat The bf16 prefill kernel kept the O accumulator in half while Q/K/V are bfloat, which mixed the accumulator type with the operands. Accumulate in bfloat and rescale the O matrix in float, since Metal does not allow bfloat4 *=",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T09:18:34Z",
+      "added_at": "2026-12-04T11:32:17Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/1b56cdecb384b4af.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://selfh.st/post/wrapped-year-in-review/",
+      "title": "Self-Hosting Wrapped: Year-in-Review Tools",
+      "summary": "Year-in-review tools for your self-hosted services and stack",
+      "source": "selfh.st",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Fri, 04 Dec 2026 06:22:00 -0500",
+      "added_at": "2026-12-04T11:32:17Z",
+      "image": "https://selfh.st/content/images/size/w1200/2026/12/2026-12-04-featured-image.png",
+      "file": "media/3cd1c3b6bd3f4ff9.png",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]
