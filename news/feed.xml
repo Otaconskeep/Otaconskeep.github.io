@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-03T13:35:08Z</lastBuildDate>
 <item>
+<title>llama.cpp b12973</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12973</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12973</guid>
+<pubDate>2026-12-03T23:50:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a5b812172b84ac53.png" alt=""><p>Article · llama.cpp. hexagon: move conv2d_dw kernels to a separate file ( #32982 ) hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com Website:</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b12972</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12972</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12972</guid>
@@ -17,13 +24,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12971</guid>
 <pubDate>2026-12-03T23:12:15Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7759d03c585cff38.png" alt=""><p>Article · llama.cpp. rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client&#x27;s alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a</p>]]></description>
-</item>
-<item>
-<title>b12973: hexagon: move conv2d_dw kernels to a separate file (#32982)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b12973</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b12973</guid>
-<pubDate>2026-12-03T21:43:35Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a5b812172b84ac53.png" alt=""><p>Article · llama.cpp. hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com</p>]]></description>
 </item>
 <item>
 <title>Ollama v0.40.20</title>
