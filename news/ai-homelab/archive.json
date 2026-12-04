@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.4.3 (2026-12-03) Bug Fixes core: Validate the resolved request target before dispatch ( #46079 ) ( fe33a1f )",
+      "summary": "3.4.4 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46058 ) ( cf1dbbc ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46127 ) ( 35f4fb2 ) Azure Cosmos DB Nod",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T09:06:24Z",
+      "published": "2026-12-04T08:20:49Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News · homelab",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
+      "published": "2026-09-26T07:01:03-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.5.2 (2026-12-03) Bug Fixes core: Validate the resolved request target before dispatch ( #46077 ) ( fc63a08 )",
+      "summary": "3.5.3 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46057 ) ( 785e85a ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46128 ) ( 27242e3 ) ai-builder: Stop de",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-03T08:21:44Z",
+      "published": "2026-12-04T08:21:07Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: feat(ui): let each user pick a theme palette",
-      "summary": "Account > Appearance shows a preview of each palette above the dark, light or system mode. The choice is the new palette key of ui.json, with a copy per account in the browser that index.html applies before the first paint. The header toggle changes only dark and light. Without t",
+      "title": "dev-master: feat(ui): show the prefill budget as a plain choice in the model editor",
+      "summary": "The serving section showed \"Prefill budget\" with Default, Auto, Off and Fixed. The name said nothing to most people, and Default did not say what it would do. The control is now \"Keep other chats responsive while long prompts are read\", with three choices: Default, shown as what ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T01:07:03Z",
+      "published": "2026-12-04T03:37:18Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.6 (2026-12-02) Bug Fixes core: Check display value types when resolving active credentials ( #45873 ) ( 4cc14f1 ) core: Default NODE_ENV to production in the CLI ( #45867 ) ( 8e80c7d ) Features core: Add npm deprecation notice to the 2.x release line ( #45887 ) ( cddd4f2 )",
+      "summary": "2.50.7 (2026-12-04) Bug Fixes core: Catch throwing non-enumerable cause getters in Error transfer ( #46218 ) ( 3ea614a ) core: Only clear leader key on shutdown if this instance still holds it ( #46044 ) ( e5cf8a1 ) core: Validate the resolved request target before dispatch ( #46",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-02T08:21:41Z",
+      "published": "2026-12-04T08:22:03Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -102535,6 +102535,74 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "title": "llama.cpp v1.1.1",
+      "summary": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in llama-server toge",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T08:27:51Z",
+      "added_at": "2026-12-04T08:32:17Z",
+      "image": "https://opengraph.githubassets.com/633d9abbb98e5f94a6ccdee0b1eb12f658bfb1184e73634ddd7f6a2c425c7754/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "file": "media/b77bc2ea7047be64.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.3",
+      "title": "n8n@3.5.3",
+      "summary": "3.5.3 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46057 ) ( 785e85a ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46128 ) ( 27242e3 ) ai-builder: Stop de",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T08:22:48Z",
+      "added_at": "2026-12-04T08:32:42Z",
+      "image": "https://opengraph.githubassets.com/0d8e52480ecc0f0cf7e6de538bc39c89c6a61a7e3b0e7d4e0365ad00183f62b2/n8n-io/n8n/releases/tag/n8n%403.5.3",
+      "file": "media/13396bdb84e7de79.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
+      "title": "n8n@3.4.4",
+      "summary": "3.4.4 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46058 ) ( cf1dbbc ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46127 ) ( 35f4fb2 ) Azure Cosmos DB Nod",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T08:22:24Z",
+      "added_at": "2026-12-04T08:32:42Z",
+      "image": "https://opengraph.githubassets.com/6b8c9648f1774c0fdfadbc1ff70f66563050e6edb62d98a36c87bf171605f5a7/n8n-io/n8n/releases/tag/n8n%403.4.4",
+      "file": "media/9668d51299f6b1d1.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7",
+      "title": "n8n@2.50.7",
+      "summary": "2.50.7 (2026-12-04) Bug Fixes core: Catch throwing non-enumerable cause getters in Error transfer ( #46218 ) ( 3ea614a ) core: Only clear leader key on shutdown if this instance still holds it ( #46044 ) ( e5cf8a1 ) core: Validate the resolved request target before dispatch ( #46",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-04T08:21:57Z",
+      "added_at": "2026-12-04T08:32:42Z",
+      "image": "https://opengraph.githubassets.com/f4429ee2a806e55d68fddd12f54ed68487c2696a3729c464b1dac632637f4d7b/n8n-io/n8n/releases/tag/n8n%402.50.7",
+      "file": "media/1af59190dc551f50.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
