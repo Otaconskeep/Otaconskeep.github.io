@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master",
-      "summary": "fix(react-ui): save a new setup with the model in use, not a missing …",
+      "title": "dev-master: test(ui): keep browser checks within CI budgets",
+      "summary": "Split independent navigation and chat policy checks so they do not share one deadline. Keep the mock chat turn active while queuing a file and check that the attachment survives delivery. Merge V8 ranges in batches to bound worker memory and teardown time. Keep the same coverage ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-05T11:37:08Z",
+      "published": "2026-12-05T13:41:32Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -102929,7 +102929,7 @@
     {
       "url": "https://lemmy.world/post/55217163",
       "title": "Share your thoughts on how to completely block LLM scrapers",
-      "summary": "submitted by beckermatic to selfhosted 104 points | 54 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
+      "summary": "submitted by beckermatic to selfhosted 105 points | 54 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -103345,6 +103345,23 @@
       "added_at": "2026-12-05T14:02:20Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/6404fee88f90b991.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013",
+      "title": "b13013: mtmd: enforce no_realloc (#33377)",
+      "summary": "no relloc init mtmd: enforce no_realloc lift TAG_MTMD_NO_REALLOC show warn if default is less than max supported by model fix ci better default value (better ux) mtmd: build zero padding and the img_break rows without uninitialized tensors A ggml_new_tensor scaled by 0 is not zer",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-05T13:06:40Z",
+      "added_at": "2026-12-05T14:32:21Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/0f8435f7de3facdf.png",
       "video": "",
       "categories": [
         "local-models",

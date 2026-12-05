@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-05T13:34:59Z</lastBuildDate>
 <item>
+<title>dev-master: test(ui): keep browser checks within CI budgets</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-05T13:41:32Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Split independent navigation and chat policy checks so they do not share one deadline. Keep the mock chat turn active while queuing a file and check that the attachment survives delivery. Merge V8 ranges in batches to bound worker memory and teardown time. Keep the same coverage</p>]]></description>
+</item>
+<item>
 <title>LocalAI v5.2.0</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/v5.2.0</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/v5.2.0</guid>
 <pubDate>2026-12-05T13:31:43Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ca7f5123286d524b.png" alt=""><p>Article · LocalAI. LocalAI 5.2.0 brings faster llama.cpp inference and multi-step agent automations. llama.cpp can adjust drafting as requests pile up and stream model experts when GPU memory is tight. In Agents → Automations , a file arriving can start a workflow that reads it, passes it to an age</p>]]></description>
+</item>
+<item>
+<title>b13013: mtmd: enforce no_realloc (#33377)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13013</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13013</guid>
+<pubDate>2026-12-05T13:06:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0f8435f7de3facdf.png" alt=""><p>Article · llama.cpp. no relloc init mtmd: enforce no_realloc lift TAG_MTMD_NO_REALLOC show warn if default is less than max supported by model fix ci better default value (better ux) mtmd: build zero padding and the img_break rows without uninitialized tensors A ggml_new_tensor scaled by 0 is not zer</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13007</title>
@@ -31,13 +45,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13006</guid>
 <pubDate>2026-12-05T12:02:51Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b57e64628791ddea.png" alt=""><p>Article · llama.cpp. vulkan: clamp rms_norm_mul_rope read to avoid OOB ( #33705 ) vulkan: clamp rms_norm_mul_rope read to avoid OOB add comments to mark as workaround Website:</p>]]></description>
-</item>
-<item>
-<title>dev-master</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-05T11:37:08Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. fix(react-ui): save a new setup with the model in use, not a missing …</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13012</title>
@@ -198,7 +205,7 @@
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 104 points | 54 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 105 points | 54 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>
