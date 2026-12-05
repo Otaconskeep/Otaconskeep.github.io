@@ -102929,7 +102929,7 @@
     {
       "url": "https://lemmy.world/post/55217163",
       "title": "Share your thoughts on how to completely block LLM scrapers",
-      "summary": "submitted by beckermatic to selfhosted 113 points | 56 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
+      "summary": "submitted by beckermatic to selfhosted 114 points | 57 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -103455,15 +103455,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
-      "title": "b13018: ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)",
-      "summary": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch already requires i8mm); other vector lengths fall through to the existi",
+      "title": "llama.cpp b13018",
+      "summary": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K ( #31736 ) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch ",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-05T17:02:45Z",
+      "published": "2026-12-05T18:12:52Z",
       "added_at": "2026-12-05T18:02:22Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/d60f509ad1e9ac0f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+      "title": "llama.cpp b13019",
+      "summary": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-05T18:31:01Z",
+      "added_at": "2026-12-05T18:32:18Z",
+      "image": "https://opengraph.githubassets.com/f39ce116cc38f5f62c025a97c63af54b168e76b3e385259a6ba4ece38507d55a/ggml-org/llama.cpp/releases/tag/b13019",
+      "file": "media/bd4eb2bab6d38593.png",
       "video": "",
       "categories": [
         "local-models",

@@ -5,18 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-05T13:34:59Z</lastBuildDate>
 <item>
+<title>llama.cpp b13019</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13019</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13019</guid>
+<pubDate>2026-12-05T18:31:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bd4eb2bab6d38593.png" alt=""><p>Article · llama.cpp. ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13018</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13018</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13018</guid>
+<pubDate>2026-12-05T18:12:52Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d60f509ad1e9ac0f.png" alt=""><p>Article · llama.cpp. ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K ( #31736 ) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13017</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13017</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13017</guid>
 <pubDate>2026-12-05T17:46:40Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fb9be9c5a2d892fa.png" alt=""><p>Article · llama.cpp. vulkan: optimize vision encoder performance on AMD RDNA3/4 ( #33800 ) vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles optimize fp16 matmul for vision decoder shapes Website:</p>]]></description>
-</item>
-<item>
-<title>b13018: ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13018</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13018</guid>
-<pubDate>2026-12-05T17:02:45Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d60f509ad1e9ac0f.png" alt=""><p>Article · llama.cpp. ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch already requires i8mm); other vector lengths fall through to the existi</p>]]></description>
 </item>
 <item>
 <title>Ollama v0.40.22</title>
@@ -240,7 +247,7 @@
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 113 points | 56 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 114 points | 57 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>
