@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-06T13:35:20Z</lastBuildDate>
 <item>
+<title>llama.cpp b13035</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13035</guid>
+<pubDate>2026-12-06T22:19:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d0a74edfa420a9ac.png" alt=""><p>Article · llama.cpp. HIP: implement a dpp path for warp_prefix_inclusive_sum ( #32867 ) ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/co</p>]]></description>
+</item>
+<item>
 <title>v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
 <pubDate>2026-12-06T19:43:58Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4e8a58118389265.png" alt=""><p>Article · vLLM. Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )</p>]]></description>
+</item>
+<item>
+<title>b13036: cuda : fuse 3-op SIGMOID -&gt; SCALE -&gt; DSV4_HC_POST for qwen4exp (#33707)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13036</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13036</guid>
+<pubDate>2026-12-06T19:32:15Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4dcd4f792f96d82e.png" alt=""><p>Article · llama.cpp. Assisted-by: Antigravity</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13034</title>
@@ -24,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13033</guid>
 <pubDate>2026-12-06T18:56:22Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/98f24aada1df6f72.png" alt=""><p>Article · llama.cpp. CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops</p>]]></description>
-</item>
-<item>
-<title>b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13035</guid>
-<pubDate>2026-12-06T17:30:23Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d0a74edfa420a9ac.png" alt=""><p>Article · llama.cpp. ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml</p>]]></description>
 </item>
 <item>
 <title>dev-master: fix(addons): honor reviewed sources from scoped publishers</title>
