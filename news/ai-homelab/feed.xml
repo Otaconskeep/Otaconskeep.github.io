@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-06T13:35:20Z</lastBuildDate>
 <item>
+<title>llama.cpp b13037</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13037</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13037</guid>
+<pubDate>2026-12-06T22:51:47Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5c236233b6a1d0b3.png" alt=""><p>Article · llama.cpp. CUDA: speed up im2col when IC KH KW is small ( #33791 ) Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13036</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13036</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13036</guid>
+<pubDate>2026-12-06T22:38:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4dcd4f792f96d82e.png" alt=""><p>Article · llama.cpp. cuda : fuse 3-op SIGMOID -&gt; SCALE -&gt; DSV4_HC_POST for qwen4exp ( #33707 ) Assisted-by: Antigravity Website:</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(addons): ignore formatting in source approvals</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-06T22:29:17Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The journal and the sealed receipt can serialize the same declarations with different indentation. Ignore insignificant JSON whitespace at publication while preserving every source value and its order. Assisted-by: OpenAI:ChatGPT Signed-off-by: Ettore Di Giacinto mudler@localai.i</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13035</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13035</guid>
@@ -12,18 +33,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d0a74edfa420a9ac.png" alt=""><p>Article · llama.cpp. HIP: implement a dpp path for warp_prefix_inclusive_sum ( #32867 ) ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/co</p>]]></description>
 </item>
 <item>
+<title>b13039: sycl: XMX enablement 1/4 - XMX Compat layer (#32728)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13039</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13039</guid>
+<pubDate>2026-12-06T20:05:05Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e59fcb699ad5d080.png" alt=""><p>Article · llama.cpp. Co-authored-by: cwriter cwriter@localhost</p>]]></description>
+</item>
+<item>
 <title>v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
 <pubDate>2026-12-06T19:43:58Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4e8a58118389265.png" alt=""><p>Article · vLLM. Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )</p>]]></description>
-</item>
-<item>
-<title>b13036: cuda : fuse 3-op SIGMOID -&gt; SCALE -&gt; DSV4_HC_POST for qwen4exp (#33707)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13036</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13036</guid>
-<pubDate>2026-12-06T19:32:15Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4dcd4f792f96d82e.png" alt=""><p>Article · llama.cpp. Assisted-by: Antigravity</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13034</title>
@@ -38,13 +59,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13033</guid>
 <pubDate>2026-12-06T18:56:22Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/98f24aada1df6f72.png" alt=""><p>Article · llama.cpp. CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(addons): honor reviewed sources from scoped publishers</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-06T17:24:54Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Accept fixed sources from repository-verified files only when the admin approved the declarations for that exact file. Keep publisher and catalog checks in force through publication, and refresh the live libraries after releasing the catalog lock. Assisted-by: OpenAI:ChatGPT Sign</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13032</title>
@@ -86,7 +100,7 @@
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13026</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13026</guid>
 <pubDate>2026-12-06T11:19:00Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5ccde5a7cdaaf427.png" alt=""><p>Article · llama.cpp. vulkan : support strided F32 inputs for OUT_PROD ( #33538 ) vulkan : support strided F32 inputs for OUT_PROD vulkan : simplify OUT_PROD support check sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex Website:</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5ccde5a7cdaaf427.png" alt=""><p>Article · llama.cpp. vulkan : support strided F32 inputs for OUT_PROD (</p>]]></description>
 </item>
 <item>
 <title>Anyone using maki agent?</title>
@@ -380,7 +394,7 @@
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 156 points | 83 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 157 points | 84 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>
@@ -1731,7 +1745,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
