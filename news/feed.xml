@@ -117,6 +117,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>b13048: metal : add a direct mul_mm tensor path for F16/BF16 src0 (#33917)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13048</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13048</guid>
+<pubDate>2026-12-07T06:57:48Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e47b15ed7e46c62f.png" alt=""><p>Article · llama.cpp. The tensor-API MUL_MAT kernel stages the src0 tile into threadgroup memory before each matmul2d call. When src0 is already stored in the operand type (F16/BF16) that staging is a pure copy, so add kernel_mul_mm_tensor_direct, which wraps src0 in a device tensor and runs the full</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13043</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13043</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13043</guid>
