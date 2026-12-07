@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-07T13:34:33Z</lastBuildDate>
 <item>
-<title>dev-master: chore(website): refresh the counters (#13714)</title>
+<title>dev-master: fix(ui): fetch enough chats to fill the home recent list (#13723)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-07T12:45:55Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Co-authored-by: mudler 2420543+mudler@users.noreply.github.com</p>]]></description>
+<pubDate>2026-12-07T15:18:33Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The home page asked the server for one conversation (GET /api/chats?limit=1) but the chats widget shows five rows and the resume list shows eight before Show more, so only one chat ever appeared. Ask for twenty and update the e2e routes to match. Co-authored-by: control-room code</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13045</title>
@@ -534,7 +534,7 @@
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 160 points | 85 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 161 points | 85 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>
