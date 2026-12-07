@@ -103,6 +103,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>b13047: cuda : add F8_E4M3 support for the lightning indexer (#33913)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13047</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13047</guid>
+<pubDate>2026-12-07T06:57:10Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4260cdd9dab78a3f.png" alt=""><p>Article · llama.cpp. The lightning indexer kernels dequantize K through get_dequantize_V, which already routes GGML_TYPE_F8_E4M3 to dequantize_V_f8_e4m3 (shared with flash-attention). Accept an F8_E4M3 K tensor in supports_op and add the matching F8 dispatch cases for the mma, vec, and tile kernels a</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13043</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13043</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13043</guid>
@@ -1857,7 +1864,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
