@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-07T04:06:20Z</lastBuildDate>
 <item>
+<title>llama.cpp b13045</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13045</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13045</guid>
+<pubDate>2026-12-07T12:02:24Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f9479157f2a810f6.png" alt=""><p>Article · llama.cpp. metal : remove unused FA_TYPES macros ( #33895 ) Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13044</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13044</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13044</guid>
@@ -73,13 +80,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
 <pubDate>2026-12-07T08:20:10Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4</p>]]></description>
-</item>
-<item>
-<title>b13045: metal : remove unused FA_TYPES macros (#33895)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13045</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13045</guid>
-<pubDate>2026-12-07T06:56:18Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f9479157f2a810f6.png" alt=""><p>Article · llama.cpp. Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal, fa_vec_q{4_0,4_1,5_0,5_1,8_0}.metal : d</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13043</title>
