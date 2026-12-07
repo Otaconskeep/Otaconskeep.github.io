@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.4.4 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46058 ) ( cf1dbbc ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46127 ) ( 35f4fb2 ) Azure Cosmos DB Nod",
+      "summary": "3.4.5 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46362 ) ( c1f8127 ) core: Point the Docker deployment notices to the one-line Docker install ( #46475 ) ( 1cd6e40 ) Features core: Export a migration rule's affected workflows and owners as C",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T08:20:49Z",
+      "published": "2026-12-07T08:20:29Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.5.3 (2026-12-04) Bug Fixes ai-builder, core: Use the default node version, not the latest, in AI builders ( #46057 ) ( 785e85a ) ai-builder: Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ( #46128 ) ( 27242e3 ) ai-builder: Stop de",
+      "summary": "3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T08:21:07Z",
+      "published": "2026-12-07T08:20:10Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.7 (2026-12-04) Bug Fixes core: Catch throwing non-enumerable cause getters in Error transfer ( #46218 ) ( 3ea614a ) core: Only clear leader key on shutdown if this instance still holds it ( #46044 ) ( e5cf8a1 ) core: Validate the resolved request target before dispatch ( #46",
+      "summary": "2.50.8 (2026-12-07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ( #46364 ) ( 0f655e8 ) core: Point the Docker deployment notices to the one-line Docker install ( #46476 ) ( e406fd1 ) Features core: Export a migration rule's affected wor",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-04T08:22:03Z",
+      "published": "2026-12-07T08:23:42Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -103977,6 +103977,57 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4",
+      "title": "n8n@3.5.4",
+      "summary": "3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T08:22:12Z",
+      "added_at": "2026-12-07T08:32:34Z",
+      "image": "https://opengraph.githubassets.com/df1ebdb8380b5cec5ce9511cbf40e2df33deaf128bc31135b2ae779a24ea77d5/n8n-io/n8n/releases/tag/n8n%403.5.4",
+      "file": "media/de1083b610dee479.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
+      "title": "n8n@3.4.5",
+      "summary": "3.4.5 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46362 ) ( c1f8127 ) core: Point the Docker deployment notices to the one-line Docker install ( #46475 ) ( 1cd6e40 ) Features core: Export a migration rule's affected workflows and owners as C",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T08:22:12Z",
+      "added_at": "2026-12-07T08:32:34Z",
+      "image": "https://opengraph.githubassets.com/df1ebdb8380b5cec5ce9511cbf40e2df33deaf128bc31135b2ae779a24ea77d5/n8n-io/n8n/releases/tag/n8n%403.4.5",
+      "file": "media/27de41b84cd32e65.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8",
+      "title": "n8n@2.50.8",
+      "summary": "2.50.8 (2026-12-07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ( #46364 ) ( 0f655e8 ) core: Point the Docker deployment notices to the one-line Docker install ( #46476 ) ( e406fd1 ) Features core: Export a migration rule's affected wor",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T08:23:41Z",
+      "added_at": "2026-12-07T08:32:34Z",
+      "image": "https://opengraph.githubassets.com/a3aa6b6183e0a3d583f0225a8402328692b37cc42f6541cc8b443c2f6ba78b3b/n8n-io/n8n/releases/tag/n8n%402.50.8",
+      "file": "media/a46f5eb9cba27ed8.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
