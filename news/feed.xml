@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
+<title>llama.cpp b13083</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13083</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13083</guid>
+<pubDate>2026-12-08T21:10:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/80164733e6bcbb64.png" alt=""><p>Article · llama.cpp. ggml-alloc: reuse view parents in place ( #34030 ) The view parent branch of ggml_gallocr_allocate_node has been dead since the allocator assigns addresses lazily: the ownership check ran on the view itself, which is never allocated, so every view parent was treated as external.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13082</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13082</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13082</guid>
@@ -19,6 +26,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5e318987739bcf92.png" alt=""><p>Article · llama.cpp. metal : support kv_rows for F8_E4M3 FLASH_ATTN_EXT ( #34025 ) Assisted-by: Antigravity Website:</p>]]></description>
 </item>
 <item>
+<title>dev-master: chore(swagger): regenerate the API specification</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-08T20:14:56Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The scheduled generation failed for a week, so the committed files did not follow the annotations. No path or definition is removed. Two specs depended on the old files. The apps documentation spec now sets the fields that are newly documented, and the Sound schema spec no longer</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13079</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13079</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13079</guid>
@@ -31,13 +45,6 @@
 <guid isPermaLink="true">https://fossfeed.com/noted/arkeep</guid>
 <pubDate>Tue, 08 Dec 2026 18:52:25 GMT</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fa3e7008aecb8a5f.jpg" alt=""><p>Article · noted.lol. I tested Arkeep’s self-hosted backup workflow with a local restore, a deliberate failure, and a check of its Prometheus metrics.</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(swagger): escape an apostrophe in swagger.yaml</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T18:44:59Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The delegation description is a single-quoted YAML scalar, so an apostrophe in it must be doubled. The inbox.post sentence added to it was not, and swagger.yaml stopped parsing. The UI E2E spec that reads the published schemas failed on it. Assisted-by: Claude:claude-sonnet-5-5 S</p>]]></description>
 </item>
 <item>
 <title>ComfyUI v0.47.5</title>
@@ -208,11 +215,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c17b74e3777b9dfd.png" alt=""><p>Article · LiteLLM. Verify this release cosign verify \ --certificate-identity</p>]]></description>
 </item>
 <item>
-<title>b13083: ggml-alloc: reuse view parents in place (#34030)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13083</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13083</guid>
-<pubDate>2026-12-07T21:36:14Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/80164733e6bcbb64.png" alt=""><p>Article · llama.cpp. The view parent branch of ggml_gallocr_allocate_node has been dead since the allocator assigns addresses lazily: the ownership check ran on the view itself, which is never allocated, so every view parent was treated as external. Check the ownership on the view source, require a z</p>]]></description>
+<title>b13084: server: notify download progress for router clients (#33835)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13084</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13084</guid>
+<pubDate>2026-12-07T21:40:41Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/80a0587e11304020.png" alt=""><p>Article · llama.cpp. server: notify download progress for router clients In router mode, a model instance that downloads files while loading (e.g. a draft-mtp model) reported no progress, so from the outside it looks like nothing happens. Relay the download progress and result to the router so client</p>]]></description>
 </item>
 <item>
 <title>ComfyUI v0.47.4</title>
@@ -2130,7 +2137,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -40773,13 +40780,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11.png" alt=""><p>Article · ComfyUI. ComfyUI v0.37.2</p>]]></description>
 </item>
 <item>
-<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
-<link>https://chatoss.ai</link>
-<guid isPermaLink="true">https://chatoss.ai</guid>
-<pubDate>2026-09-24T07:26:37-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
-</item>
-<item>
 <title>Compare 12 self-hosted Deep Research systems: GPT Researcher, Onyx, Open WebUI, Khoj, Vane and more. Architectures, local LLM, RAG, licenses.</title>
 <link>https://techhub.social/@ros/117325481287155039</link>
 <guid isPermaLink="true">https://techhub.social/@ros/117325481287155039</guid>
@@ -40820,13 +40820,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b11157</guid>
 <pubDate>2026-09-24T07:26:37-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
-</item>
-<item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>2026-09-24T07:26:37-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
@@ -40939,13 +40932,6 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
-</item>
-<item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>2026-09-23T11:17:55-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -41277,6 +41263,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -41303,6 +41296,13 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -41625,6 +41625,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/comfyui/comments/1vs93gd/call_for_additional_mods/</guid>
 <pubDate>2026-08-19T02:03:06+00:00</pubDate>
 <description><![CDATA[Reddit · r/comfyui. I&#x27;ve come to the realization that my life is busy enough that we could use at least one more moderator on this subreddit. Please consider this a formal request for nominations. Rather than just picking someone myself, I’d like input from the community. If there’s someone here who]]></description>
+</item>
+<item>
+<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
+<link>https://chatoss.ai</link>
+<guid isPermaLink="true">https://chatoss.ai</guid>
+<pubDate>Tue, 18 Aug 2026 20:42:19 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
 </item>
 <item>
 <title>Self hosted email continues to steeply decline</title>
