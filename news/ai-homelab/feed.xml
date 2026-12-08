@@ -12,18 +12,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9f74103e7e847439.png" alt=""><p>Article · llama.cpp. model, convert : support untied lm_head for command-r and cohere2 ( #33896 ) Co-authored-by: Parrotools parrotools@users.noreply.github.com Website:</p>]]></description>
 </item>
 <item>
+<title>dev-master: fix(llama-cpp): split chat prompts on the session media marker</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-08T05:39:54Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Upstream llama.cpp renders chat templates with a media marker that is new for each request, so a user cannot type it into the message text. The chat session keeps that marker. The gRPC server took the rendered prompt as a plain string and gave it to process_mtmd_prompt(), which l</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13059</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13059</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13059</guid>
 <pubDate>2026-12-08T05:03:19Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which</p>]]></description>
-</item>
-<item>
-<title>dev-master: chore(llama-cpp): bump llama.cpp to aa16847d7c and re-adapt the patches</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T04:17:12Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Move the pin from 0c8a9726cb to aa16847d7c and re-adapt the series. Upstream now has its own MoE cache with a reader that uses direct I/O ( ggml-org/llama.cpp#29887 , #33698), and a q8_0 K/V cache takes the sparse flash attention decode kernel ( ggml-org/llama.cpp#33682 ). 0082:</p>]]></description>
 </item>
 <item>
 <title>Open WebUI v0.14.0</title>
@@ -136,6 +136,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13046</guid>
 <pubDate>2026-12-07T16:11:00Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/470f36623c69ea46.png" alt=""><p>Article · llama.cpp. metal : add F8_E4M3 support for the lightning indexer ( #33911 ) Instantiate kernel_lightning_indexer by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for t</p>]]></description>
+</item>
+<item>
+<title>b13067: model : fix grovemoe adjugate experts input and routing weights (#33071)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13067</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13067</guid>
+<pubDate>2026-12-07T12:13:08Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/549fad74b759535c.png" alt=""><p>Article · llama.cpp. grovemoe : fix adjugate experts input and routing weights Assisted-by: Claude Code grovemoe : validate groups and preserve adjugate top-k Assisted-by: Codex</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13045</title>
@@ -2004,7 +2011,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>

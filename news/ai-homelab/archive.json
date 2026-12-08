@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: chore(llama-cpp): bump llama.cpp to aa16847d7c and re-adapt the patches",
-      "summary": "Move the pin from 0c8a9726cb to aa16847d7c and re-adapt the series. Upstream now has its own MoE cache with a reader that uses direct I/O ( ggml-org/llama.cpp#29887 , #33698), and a q8_0 K/V cache takes the sparse flash attention decode kernel ( ggml-org/llama.cpp#33682 ). 0082: ",
+      "title": "dev-master: fix(llama-cpp): split chat prompts on the session media marker",
+      "summary": "Upstream llama.cpp renders chat templates with a media marker that is new for each request, so a user cannot type it into the message text. The chat session keeps that marker. The gRPC server took the rendered prompt as a plain string and gave it to process_mtmd_prompt(), which l",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T04:17:12Z",
+      "published": "2026-12-08T05:39:54Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -104467,6 +104467,23 @@
       "added_at": "2026-12-08T06:02:29Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/6fb2942659fe5295.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067",
+      "title": "b13067: model : fix grovemoe adjugate experts input and routing weights (#33071)",
+      "summary": "grovemoe : fix adjugate experts input and routing weights Assisted-by: Claude Code grovemoe : validate groups and preserve adjugate top-k Assisted-by: Codex",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T12:13:08Z",
+      "added_at": "2026-12-08T06:32:25Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/549fad74b759535c.png",
       "video": "",
       "categories": [
         "local-models",
