@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · homelab",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-26T07:01:03-07:00",
+      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-23T11:17:55-07:00",
+      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(mcpconns): scrub plugin secrets from prompts and resources",
-      "summary": "Tool results and descriptions already lose the secret values of a plugin's settings. The prompts and resources of the same server did not, so a server that echoes a header could put the secret into a chat. Assisted-by: Claude:claude-sonnet-5-5 golangci-lint Signed-off-by: Ettore ",
+      "title": "dev-master: fix(swagger): escape an apostrophe in swagger.yaml",
+      "summary": "The delegation description is a single-quoted YAML scalar, so an apostrophe in it must be doubled. The inbox.post sentence added to it was not, and swagger.yaml stopped parsing. The UI E2E spec that reads the published schemas failed on it. Assisted-by: Claude:claude-sonnet-5-5 S",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T17:32:46Z",
+      "published": "2026-12-08T18:44:59Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · llama.cpp",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -104708,6 +104708,23 @@
       "video": "",
       "categories": [
         "homelab"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13079",
+      "title": "b13079: ggml : skip zero-size reads in ggml_backend_tensor_get_async (#33709)",
+      "summary": "A zero-byte async read with a null destination on an RPC backend was sent as a command without a reply, but the server still replies. The next command with a reply then read the stale header and aborted. Return early on size 0, like ggml_backend_tensor_get() already does. Assiste",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T18:12:09Z",
+      "added_at": "2026-12-08T19:32:26Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/4296b3c82eeaabbb.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
