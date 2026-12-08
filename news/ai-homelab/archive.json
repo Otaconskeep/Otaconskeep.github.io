@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.4.5 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46362 ) ( c1f8127 ) core: Point the Docker deployment notices to the one-line Docker install ( #46475 ) ( 1cd6e40 ) Features core: Export a migration rule's affected workflows and owners as C",
+      "summary": "3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-07T08:20:29Z",
+      "published": "2026-12-08T10:29:07Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on ",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-07T08:20:10Z",
+      "published": "2026-12-08T10:18:03Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: docs(llama-cpp): match the MoE streaming docs to the code",
-      "summary": "The MoE streaming page described the cache sizes as \"set by fit_stream\". Say what the code does: the automatic device cache: a quarter of the host weights, at most 4 GiB, in steps of 256 MiB, only when gpu_layers is on auto, experts stay in host memory and moe_cache_mib is unset.",
+      "title": "dev-master",
+      "summary": "fix(llama-cpp): do not stream a model that fits an iGPU with its own …",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T08:51:36Z",
+      "published": "2026-12-08T09:05:52Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -103987,7 +103987,7 @@
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-07T08:22:12Z",
+      "published": "2026-12-08T10:29:04Z",
       "added_at": "2026-12-07T08:32:34Z",
       "image": "https://opengraph.githubassets.com/df1ebdb8380b5cec5ce9511cbf40e2df33deaf128bc31135b2ae779a24ea77d5/n8n-io/n8n/releases/tag/n8n%403.5.4",
       "file": "media/de1083b610dee479.png",
@@ -104555,6 +104555,23 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "title": "n8n@3.6.0",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on ",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-08T10:20:07Z",
+      "added_at": "2026-12-08T10:32:51Z",
+      "image": "https://opengraph.githubassets.com/5548a0d4c63bbc2204f9d0e426468533f076a59aa7599716edc3c95f103791ff/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "file": "media/d9621e0978278785.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
