@@ -8,7 +8,7 @@
 <title>llama.cpp b13059</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13059</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13059</guid>
-<pubDate>2026-12-08T05:02:25Z</pubDate>
+<pubDate>2026-12-08T05:03:19Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which</p>]]></description>
 </item>
 <item>
@@ -143,6 +143,13 @@
 <guid isPermaLink="true">https://mastodon.sayzard.org/@sayzard/117744863451490391</guid>
 <pubDate>Mon, 07 Dec 2026 11:47:14 +0000</pubDate>
 <description><![CDATA[Social · Fosstodon #selfhosting. 단일 HTTP API와 Claude Code Stop Hook 예시를 제공한다. 멱등성 키, 재시도·방지중복, 수신자별 분당 제한, access_token 직렬 갱신, AES-256-GCM 자격증명 암호화 및 오류별 해결 안내를 구현했다. 기업위챗 앱 설정과 신뢰 IP 등록이 필요하다.]]></description>
+</item>
+<item>
+<title>llama.cpp b13065</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13065</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13065</guid>
+<pubDate>2026-12-07T11:31:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9f74103e7e847439.png" alt=""><p>Article · llama.cpp. model, convert : support untied lm_head for command-r and cohere2 ( #3 …</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13044</title>
@@ -1990,7 +1997,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
