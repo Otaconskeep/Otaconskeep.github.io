@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
+<title>dev-master: test(http): treat the add-on action route as human only</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-08T15:47:08Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. POST /api/chats/:id/addon-actions records the person&#x27;s choice and accepts only their own browser session, so it refuses an API key by design. The auth mode matrix did not know that and failed. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13077</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13077</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13077</guid>
 <pubDate>2026-12-08T15:30:31Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a17d264dbceeec75.png" alt=""><p>Article · llama.cpp. CUDA: sparse flash attention decode for a q8_0 K/V cache ( #33682 ) qwen4exp : attend to the selected cells as K/V rows at decode At decode QSA keeps ~2k cells, but the mask path still runs attention over the whole cache. With a quantized cache this is the dense vec kernel, so de</p>]]></description>
-</item>
-<item>
-<title>dev-master: test(studio): restart the workflow host between two looks at a step</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T13:35:09Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The spec stops the host while an agent step waits for an approval. The end of the agent&#x27;s turn signals the step, and when that signal arrived before the last pass, the pass started a new look at the step. Close dropped its result, the next host counted the step as interrupted and</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13075</title>
