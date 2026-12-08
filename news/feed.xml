@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T04:02:02Z</lastBuildDate>
 <item>
-<title>dev-master: perf(llama-cpp): use the page cache for streamed MoE reads</title>
+<title>llama.cpp b13059</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13059</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13059</guid>
+<pubDate>2026-12-08T05:02:25Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which</p>]]></description>
+</item>
+<item>
+<title>dev-master: chore(llama-cpp): bump llama.cpp to aa16847d7c and re-adapt the patches</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T03:35:52Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. When fit_stream streams a MoE model, the prompt reader of patch 0082 used direct I/O in auto mode. The memory budget of the fit counts only memory the kernel cannot take back, so on a machine with free memory beyond the budget, direct I/O threw away a page cache that makes the ne</p>]]></description>
+<pubDate>2026-12-08T04:17:12Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Move the pin from 0c8a9726cb to aa16847d7c and re-adapt the series. Upstream now has its own MoE cache with a reader that uses direct I/O ( ggml-org/llama.cpp#29887 , #33698), and a q8_0 K/V cache takes the sparse flash attention decode kernel ( ggml-org/llama.cpp#33682 ). 0082:</p>]]></description>
 </item>
 <item>
 <title>Open WebUI v0.14.0</title>
@@ -150,13 +157,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104</guid>
 <pubDate>2026-12-07T08:48:07Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/356700554641880a.png" alt=""><p>Article · n8n. 1.123.104 (2026-12-07)</p>]]></description>
-</item>
-<item>
-<title>b13059: vocab: fix the int32 overflow of the detokenized length (#33802)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13059</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13059</guid>
-<pubDate>2026-12-07T08:36:02Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which passes the text_len_max check, and clean_spaces then rewinds the t</p>]]></description>
 </item>
 <item>
 <title>v1: :rocket: Release 1.123.104 (#46547)</title>
