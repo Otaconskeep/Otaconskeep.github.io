@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(ui): translate the new sandbox host messages",
-      "summary": "The sandbox host change added two error messages for the always-allowed hosts list (address range and metadata address) and reworded the list hint, the empty text and the \"allowed hosts when off\" text in English only. The i18n check failed because the ten other locales had two mi",
+      "title": "dev-master: docs(llama-cpp): match the MoE streaming docs to the code",
+      "summary": "The MoE streaming page described the cache sizes as \"set by fit_stream\". Say what the code does: the automatic device cache: a quarter of the host weights, at most 4 GiB, in steps of 256 MiB, only when gpu_layers is on auto, experts stay in host memory and moe_cache_mib is unset.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T08:25:01Z",
+      "published": "2026-12-08T08:51:36Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -104535,6 +104535,23 @@
       "added_at": "2026-12-08T07:32:29Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/a2f61f686c0829de.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13071",
+      "title": "b13071: sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)",
+      "summary": "Follow-up to #28898 . Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weight scale. Assisted-by: Antigravity",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-07T14:00:51Z",
+      "added_at": "2026-12-08T09:32:32Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/a12d7a5a375e55b4.png",
       "video": "",
       "categories": [
         "local-models",

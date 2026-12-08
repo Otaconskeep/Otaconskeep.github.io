@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T04:02:02Z</lastBuildDate>
 <item>
+<title>dev-master: docs(llama-cpp): match the MoE streaming docs to the code</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-08T08:51:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The MoE streaming page described the cache sizes as &quot;set by fit_stream&quot;. Say what the code does: the automatic device cache: a quarter of the host weights, at most 4 GiB, in steps of 256 MiB, only when gpu_layers is on auto, experts stay in host memory and moe_cache_mib is unset.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13070</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13070</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13070</guid>
 <pubDate>2026-12-08T08:34:15Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a2f61f686c0829de.png" alt=""><p>Article · llama.cpp. server : clear the prompt of slots aborted by a failed decode ( #33777 ) Website:</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(ui): translate the new sandbox host messages</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T08:25:01Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The sandbox host change added two error messages for the always-allowed hosts list (address range and metadata address) and reworded the list hint, the empty text and the &quot;allowed hosts when off&quot; text in English only. The i18n check failed because the ten other locales had two mi</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13069</title>
@@ -164,6 +164,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13046</guid>
 <pubDate>2026-12-07T16:11:00Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/470f36623c69ea46.png" alt=""><p>Article · llama.cpp. metal : add F8_E4M3 support for the lightning indexer ( #33911 ) Instantiate kernel_lightning_indexer by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for t</p>]]></description>
+</item>
+<item>
+<title>b13071: sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13071</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13071</guid>
+<pubDate>2026-12-07T14:00:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a12d7a5a375e55b4.png" alt=""><p>Article · llama.cpp. Follow-up to #28898 . Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weight scale. Assisted-by: Antigravity</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13045</title>
@@ -2032,7 +2039,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
