@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
+<title>Arkeep Review: Self-Hosted Backups Put to the Restore Test</title>
+<link>https://fossfeed.com/noted/arkeep</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/arkeep</guid>
+<pubDate>Tue, 08 Dec 2026 18:52:25 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fa3e7008aecb8a5f.jpg" alt=""><p>Article · noted.lol. I tested Arkeep’s self-hosted backup workflow with a local restore, a deliberate failure, and a check of its Prometheus metrics.</p>]]></description>
+</item>
+<item>
 <title>ComfyUI v0.47.5</title>
 <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5</link>
 <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5</guid>
@@ -19,11 +26,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
 </item>
 <item>
-<title>dev-master: fix(gallery): mark the new Qwen4 entry as a vision model</title>
+<title>dev-master: fix(mcpconns): scrub plugin secrets from prompts and resources</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T16:26:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. qwen4-35b-a3b ships a vision projector but listed only the chat use case. Add the vision use case and tag. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
+<pubDate>2026-12-08T17:32:46Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Tool results and descriptions already lose the secret values of a plugin&#x27;s settings. The prompts and resources of the same server did not, so a server that echoes a header could put the secret into a chat. Assisted-by: Claude:claude-sonnet-5-5 golangci-lint Signed-off-by: Ettore</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13077</title>
@@ -772,7 +779,7 @@
 <link>https://lemmy.world/post/55217163</link>
 <guid isPermaLink="true">https://lemmy.world/post/55217163</guid>
 <pubDate>Fri, 4 Dec 2026 20:23:12 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 162 points | 85 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by beckermatic to selfhosted 162 points | 86 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi]]></description>
 </item>
 <item>
 <title>llama.cpp b12995</title>

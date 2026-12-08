@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(gallery): mark the new Qwen4 entry as a vision model",
-      "summary": "qwen4-35b-a3b ships a vision projector but listed only the chat use case. Add the vision use case and tag. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io",
+      "title": "dev-master: fix(mcpconns): scrub plugin secrets from prompts and resources",
+      "summary": "Tool results and descriptions already lose the secret values of a plugin's settings. The prompts and resources of the same server did not, so a server that echoes a header could put the secret into a chat. Assisted-by: Claude:claude-sonnet-5-5 golangci-lint Signed-off-by: Ettore ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T16:26:36Z",
+      "published": "2026-12-08T17:32:46Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -102929,7 +102929,7 @@
     {
       "url": "https://lemmy.world/post/55217163",
       "title": "Share your thoughts on how to completely block LLM scrapers",
-      "summary": "submitted by beckermatic to selfhosted 162 points | 85 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
+      "summary": "submitted by beckermatic to selfhosted 162 points | 86 comments I personally use nginx-ultimate-bad-bot-blocker but also custom IP ranges (the entirety of Israel plus GAFAM), and fail2ban. I saw a dramatic drop in scraper-related traffic, although I still have some offenders tryi",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -104692,6 +104692,22 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/arkeep",
+      "title": "Arkeep Review: Self-Hosted Backups Put to the Restore Test",
+      "summary": "I tested Arkeep’s self-hosted backup workflow with a local restore, a deliberate failure, and a check of its Prometheus metrics.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Tue, 08 Dec 2026 18:52:25 GMT",
+      "added_at": "2026-12-08T19:02:43Z",
+      "image": "https://fossfeed.com/blog/cover/531?v=1796755945",
+      "file": "media/fa3e7008aecb8a5f.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]
