@@ -104659,6 +104659,23 @@
         "local-models",
         "releases"
       ]
+    },
+    {
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "title": "v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
+      "summary": "openai: keep assistant text in responses with tool calls /v1/responses left out the text of any turn with tool calls. ToResponse built a message item only when there were no tool calls, and the stream converter handled text only until the first tool call, and never from a chunk t",
+      "source": "Ollama",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-08T04:56:11Z",
+      "added_at": "2026-12-08T17:32:26Z",
+      "image": "https://opengraph.githubassets.com/f9a208da7a40ee0f6246b1b5c4fc6348b5505c2ff82377fb32869913c0e5f50e/ollama/ollama",
+      "file": "media/2989f3702bcda9b3.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }

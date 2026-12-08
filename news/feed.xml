@@ -124,6 +124,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which</p>]]></description>
 </item>
 <item>
+<title>v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
+<pubDate>2026-12-08T04:56:11Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. openai: keep assistant text in responses with tool calls /v1/responses left out the text of any turn with tool calls. ToResponse built a message item only when there were no tool calls, and the stream converter handled text only until the first tool call, and never from a chunk t</p>]]></description>
+</item>
+<item>
 <title>Open WebUI v0.14.0</title>
 <link>https://github.com/open-webui/open-webui/releases/tag/v0.14.0</link>
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.14.0</guid>
