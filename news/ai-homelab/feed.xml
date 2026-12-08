@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
-<title>dev-master: fix(notify): list the add-on rows without hiding LocalAI&#x27;s own</title>
+<title>ComfyUI v0.47.5</title>
+<link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5</link>
+<guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5</guid>
+<pubDate>2026-12-08T18:29:54Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ffa2c035af3cda56.png" alt=""><p>Article · ComfyUI. Article from ComfyUI.</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.22</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
+<pubDate>2026-12-08T18:24:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(gallery): mark the new Qwen4 entry as a vision model</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-08T16:20:19Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The rows of add-ons are kept on top of the 500 of a person, but one list request still returned at most 500. A full inbox then hid the oldest rows of LocalAI, with no way to read them. Raise the most that a list returns to 1500. Assisted-by: Claude:claude-sonnet-5-5 golangci-lint</p>]]></description>
+<pubDate>2026-12-08T16:26:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. qwen4-35b-a3b ships a vision projector but listed only the chat use case. Add the vision use case and tag. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13077</title>
@@ -122,13 +136,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13059</guid>
 <pubDate>2026-12-08T05:03:19Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7efa146c1fbbb886.png" alt=""><p>Article · llama.cpp. vocab: fix the int32 overflow of the detokenized length ( #33802 ) vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which</p>]]></description>
-</item>
-<item>
-<title>v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
-<pubDate>2026-12-08T04:56:11Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. openai: keep assistant text in responses with tool calls /v1/responses left out the text of any turn with tool calls. ToResponse built a message item only when there were no tool calls, and the stream converter handled text only until the first tool call, and never from a chunk t</p>]]></description>
 </item>
 <item>
 <title>Open WebUI v0.14.0</title>
@@ -544,13 +551,6 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>Ollama v0.40.22</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
-<pubDate>2026-12-05T16:41:42Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8ea3c512a360d4e7.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13016</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13016</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13016</guid>
@@ -731,6 +731,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13002</guid>
 <pubDate>2026-12-04T23:39:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/62fe5973a4adfc0f.png" alt=""><p>Article · llama.cpp. hexagon: add support for DSV4_HC_COMB ( #33565 ) hexagon: add DSV4_HC_COMB op hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills hexagon: convert new DSV4 ops to use dma_pipeline hexagon: dsv4 s</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.22-rc0</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
+<pubDate>2026-12-04T23:15:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8ea3c512a360d4e7.png" alt=""><p>Article · Ollama. llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13001</title>
