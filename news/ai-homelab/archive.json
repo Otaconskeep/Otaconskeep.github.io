@@ -105018,11 +105018,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
       "title": "llama.cpp b13099",
-      "summary": "argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (…",
+      "summary": "argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) ( #33974 ) metal : fix argmax returning -1 on all-neg-inf rows Allow each thread with larg visits, so non-empty rows that contain only -INFINITY values return a valid index instead of -1. Tie-breaking on finite v",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T13:24:54Z",
+      "published": "2026-12-09T14:10:26Z",
       "added_at": "2026-12-09T08:32:28Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/23b08addf51567ae.png",
@@ -105093,6 +105093,23 @@
       "added_at": "2026-12-09T14:02:56Z",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8231-1024x768.png",
       "file": "media/fae8aa4751e74d7a.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13101",
+      "title": "llama.cpp b13101",
+      "summary": "server: thin out old context checkpoints by the min-step spacing ( #34 …",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-08T13:41:20Z",
+      "added_at": "2026-12-09T14:32:32Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/eb164ffff4d2fe17.png",
       "video": "",
       "categories": [
         "local-models",
