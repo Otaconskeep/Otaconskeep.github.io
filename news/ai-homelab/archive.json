@@ -104967,14 +104967,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
       "title": "llama.cpp b13095",
-      "summary": "rpc : forget cached graph uids on the client when a buffer is freed (…",
+      "summary": "rpc : forget cached graph uids on the client when a buffer is freed ( #34054 ) rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next comput",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T11:54:35Z",
+      "published": "2026-12-09T05:19:32Z",
       "added_at": "2026-12-09T04:32:28Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/33fbc13aa07d03e5.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
+      "title": "b13097: vulkan: add initial support for PowerVR GPUs (#32400)",
+      "summary": "Introducing experimental Vulkan backend support for PowerVR GPUs Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR Enabling CONCAT t",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-08T13:12:06Z",
+      "added_at": "2026-12-09T05:32:37Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/6558d47a622316ab.png",
       "video": "",
       "categories": [
         "local-models",

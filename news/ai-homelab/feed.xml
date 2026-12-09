@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T04:04:39Z</lastBuildDate>
 <item>
+<title>llama.cpp b13095</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13095</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13095</guid>
+<pubDate>2026-12-09T05:19:32Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/33fbc13aa07d03e5.png" alt=""><p>Article · llama.cpp. rpc : forget cached graph uids on the client when a buffer is freed ( #34054 ) rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next comput</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13093</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13093</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13093</guid>
@@ -152,6 +159,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
 </item>
 <item>
+<title>b13097: vulkan: add initial support for PowerVR GPUs (#32400)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13097</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13097</guid>
+<pubDate>2026-12-08T13:12:06Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6558d47a622316ab.png" alt=""><p>Article · llama.cpp. Introducing experimental Vulkan backend support for PowerVR GPUs Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR Enabling CONCAT t</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13075</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13075</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13075</guid>
@@ -171,13 +185,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13072</guid>
 <pubDate>2026-12-08T12:03:26Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b0d881ef36cf0b78.png" alt=""><p>Article · llama.cpp. jinja : write floats as Python&#x27;s str() in {{ x }} ( #33820 ) Assisted-by: Claude Opus 5.5 Website:</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b13095</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13095</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13095</guid>
-<pubDate>2026-12-08T11:54:35Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/33fbc13aa07d03e5.png" alt=""><p>Article · llama.cpp. rpc : forget cached graph uids on the client when a buffer is freed (…</p>]]></description>
 </item>
 <item>
 <title>vLLM v0.35.0</title>
