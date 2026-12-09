@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T13:32:50Z</lastBuildDate>
 <item>
+<title>llama.cpp b13105</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13105</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13105</guid>
+<pubDate>2026-12-09T19:02:27Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e173b468104ec917.png" alt=""><p>Article · llama.cpp. common: return freed state blobs to the system on Apple platforms ( #34106 ) libmalloc keeps freed large blocks in the process footprint for reuse. With the prompt cache and the context checkpoints this adds about 3 GB on a long agent load, so the server goes well past --cache-ra</p>]]></description>
+</item>
+<item>
+<title>dev-master</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-09T18:27:25Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. chore: ⬆️ Update antirez/ds4 to `807d81acad0eef16bf07fd2b15bc…</p>]]></description>
+</item>
+<item>
 <title>Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop</title>
 <link>https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/</link>
 <guid isPermaLink="true">https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/</guid>
@@ -24,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13104</guid>
 <pubDate>2026-12-09T17:53:52Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5a5fbeac259142ce.png" alt=""><p>Article · llama.cpp. vulkan: handle misaligned tensors in rope and rope fusion ( #33234 ) vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg</p>]]></description>
-</item>
-<item>
-<title>dev-master: docs(api): regenerate swagger for the storage reclaim answers</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T17:48:46Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The plan answer gained the skipped list, the totals of the capped lists and the disk_total limit kind. Assisted-by: Claude:claude-sonnet-5-5 go test Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13101</title>
@@ -250,11 +257,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13105</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13105</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13105</guid>
-<pubDate>2026-12-08T14:51:46Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e173b468104ec917.png" alt=""><p>Article · llama.cpp. common: return freed state blobs to the system on Apple platforms ( #3 …</p>]]></description>
+<title>llama.cpp b13107</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13107</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13107</guid>
+<pubDate>2026-12-08T15:15:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c12a1afeecdd19cd.png" alt=""><p>Article · llama.cpp. vulkan: dequantize once per row in mul_mat_vec; prefer dequant path o…</p>]]></description>
 </item>
 <item>
 <title>b13102: CUDA: walk MMQ stream-k column tiles outermost (#32921)</title>

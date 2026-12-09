@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: docs(api): regenerate swagger for the storage reclaim answers",
-      "summary": "The plan answer gained the skipped list, the totals of the capped lists and the disk_total limit kind. Assisted-by: Claude:claude-sonnet-5-5 go test Signed-off-by: Ettore Di Giacinto mudler@localai.io",
+      "title": "dev-master",
+      "summary": "chore: ⬆️ Update antirez/ds4 to `807d81acad0eef16bf07fd2b15bc…",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-09T17:48:46Z",
+      "published": "2026-12-09T18:27:25Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -105153,11 +105153,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13105",
       "title": "llama.cpp b13105",
-      "summary": "common: return freed state blobs to the system on Apple platforms ( #3 …",
+      "summary": "common: return freed state blobs to the system on Apple platforms ( #34106 ) libmalloc keeps freed large blocks in the process footprint for reuse. With the prompt cache and the context checkpoints this adds about 3 GB on a long agent load, so the server goes well past --cache-ra",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T14:51:46Z",
+      "published": "2026-12-09T19:02:27Z",
       "added_at": "2026-12-09T18:32:28Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/e173b468104ec917.png",
@@ -105198,6 +105198,23 @@
       "video": "",
       "categories": [
         "homelab"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13107",
+      "title": "llama.cpp b13107",
+      "summary": "vulkan: dequantize once per row in mul_mat_vec; prefer dequant path o…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-08T15:15:43Z",
+      "added_at": "2026-12-09T19:02:29Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/c12a1afeecdd19cd.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
