@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4",
+      "summary": "3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default ( #46704 ) ( b8b1d2b ) editor: Leave hidden archived workflows out of migration rule quick filter counts ( #46554 ) ( 315e9bc ) editor: Show resolved rules in their own section of the ",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-08T10:29:07Z",
+      "published": "2026-12-09T08:34:34Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News · homelab",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
+      "published": "2026-09-26T07:01:03-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -3459,12 +3459,12 @@
     },
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v1",
-      "title": "v1: :rocket: Release 1.123.104 (#46547)",
+      "title": "v1: :rocket: Release 1.123.105 (#46814)",
       "summary": "Co-authored-by: n8n-release-helper[bot]",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-07T08:25:43Z",
+      "published": "2026-12-09T08:18:16Z",
       "added_at": "2026-09-26T14:30:49Z",
       "image": "https://repository-images.githubusercontent.com/193215554/df34b36d-279c-496c-91c2-959dd9c9f13d",
       "file": "media/0629b65414ef9337.png",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: test(studio): stop two specs from reading state at one instant",
-      "summary": "The log spec \"logs without secrets\" used the allow entry \"123\" as the secret it must not see. The log lines carry a timestamp with milliseconds, so a line stamped at .123 failed the spec about once in a thousand runs. Use an entry that cannot be part of a time. The spec \"ends the",
+      "title": "dev-master: fix(functions): say why a tool call was dropped",
+      "summary": "The drop warning named the tool and a fixed reason, such as \"arguments are not a JSON object\". It did not say what the arguments were, so a truncated call, a JSON string and XML-style text looked the same. The line now also carries facts that hold no argument value: the model, wh",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-09T06:54:07Z",
+      "published": "2026-12-09T08:36:32Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -105029,6 +105029,40 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "title": "n8n@3.5.5",
+      "summary": "3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default ( #46704 ) ( b8b1d2b ) editor: Leave hidden archived workflows out of migration rule quick filter counts ( #46554 ) ( 315e9bc ) editor: Show resolved rules in their own section of the ",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-09T08:36:54Z",
+      "added_at": "2026-12-09T09:02:57Z",
+      "image": "https://opengraph.githubassets.com/c6ec9fae22a898dc26d2c7ff1a401d8a2c133f90291699d99a5ebac0eb430fec/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "file": "media/10185babfb75b7fa.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105",
+      "title": "n8n@1.123.105",
+      "summary": "1.123.105 (2026-12-09) Bug Fixes Bump mysql2, alasql, brace-expansion, domutils and markdown-it ( #46678 ) ( 2deff5b )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-09T08:40:18Z",
+      "added_at": "2026-12-09T09:02:57Z",
+      "image": "https://opengraph.githubassets.com/cf165d029fa50b6f37e9f43cb009cd31495e81c91e2a49026deb73a8b0d48be3/n8n-io/n8n/releases/tag/n8n%401.123.105",
+      "file": "media/84e6d7719d91c541.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }

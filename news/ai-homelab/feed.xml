@@ -5,18 +5,46 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T04:04:39Z</lastBuildDate>
 <item>
+<title>n8n@1.123.105</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105</guid>
+<pubDate>2026-12-09T08:40:18Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/84e6d7719d91c541.png" alt=""><p>Article · n8n. 1.123.105 (2026-12-09) Bug Fixes Bump mysql2, alasql, brace-expansion, domutils and markdown-it ( #46678 ) ( 2deff5b )</p>]]></description>
+</item>
+<item>
+<title>n8n@3.5.5</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5</guid>
+<pubDate>2026-12-09T08:36:54Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/10185babfb75b7fa.png" alt=""><p>Article · n8n. 3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default ( #46704 ) ( b8b1d2b ) editor: Leave hidden archived workflows out of migration rule quick filter counts ( #46554 ) ( 315e9bc ) editor: Show resolved rules in their own section of the</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(functions): say why a tool call was dropped</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-09T08:36:32Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The drop warning named the tool and a fixed reason, such as &quot;arguments are not a JSON object&quot;. It did not say what the arguments were, so a truncated call, a JSON string and XML-style text looked the same. The line now also carries facts that hold no argument value: the model, wh</p>]]></description>
+</item>
+<item>
+<title>stable</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/stable</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/stable</guid>
+<pubDate>2026-12-09T08:34:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · n8n. 3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default ( #46704 ) ( b8b1d2b ) editor: Leave hidden archived workflows out of migration rule quick filter counts ( #46554 ) ( 315e9bc ) editor: Show resolved rules in their own section of the</p>]]></description>
+</item>
+<item>
+<title>v1: :rocket: Release 1.123.105 (#46814)</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/v1</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/v1</guid>
+<pubDate>2026-12-09T08:18:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0629b65414ef9337.png" alt=""><p>Article · n8n. Co-authored-by: n8n-release-helper[bot]</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13098</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13098</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13098</guid>
 <pubDate>2026-12-09T07:36:57Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4c14748d72f24769.png" alt=""><p>Article · llama.cpp. CUDA: accept fully read sources in fusion overlap checks ( #34089 ) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down.</p>]]></description>
-</item>
-<item>
-<title>dev-master: test(studio): stop two specs from reading state at one instant</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T06:54:07Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The log spec &quot;logs without secrets&quot; used the allow entry &quot;123&quot; as the secret it must not see. The log lines carry a timestamp with milliseconds, so a line stamped at .123 failed the spec about once in a thousand runs. Use an entry that cannot be part of a time. The spec &quot;ends the</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13097</title>
@@ -213,13 +241,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13071</guid>
 <pubDate>2026-12-08T10:56:07Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a12d7a5a375e55b4.png" alt=""><p>Article · llama.cpp. sycl : support weight scales in MUL_MAT and MUL_MAT_ID ( #33385 ) Follow-up to #28898 . Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weig</p>]]></description>
-</item>
-<item>
-<title>stable</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/stable</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/stable</guid>
-<pubDate>2026-12-08T10:29:07Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · n8n. 3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #4</p>]]></description>
 </item>
 <item>
 <title>n8n@3.5.4</title>
@@ -437,13 +458,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104</guid>
 <pubDate>2026-12-07T08:48:07Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/356700554641880a.png" alt=""><p>Article · n8n. 1.123.104 (2026-12-07)</p>]]></description>
-</item>
-<item>
-<title>v1: :rocket: Release 1.123.104 (#46547)</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/v1</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/v1</guid>
-<pubDate>2026-12-07T08:25:43Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0629b65414ef9337.png" alt=""><p>Article · n8n. Co-authored-by: n8n-release-helper[bot]</p>]]></description>
 </item>
 <item>
 <title>n8n v2</title>
@@ -40276,6 +40290,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -41821,13 +41842,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
