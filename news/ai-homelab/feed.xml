@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T04:04:39Z</lastBuildDate>
 <item>
+<title>llama.cpp b13098</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13098</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13098</guid>
+<pubDate>2026-12-09T07:32:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4c14748d72f24769.png" alt=""><p>Article · llama.cpp. CUDA: accept fully read sources in fusion overlap checks ( #34089 ) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down.</p>]]></description>
+</item>
+<item>
+<title>dev-master: test(studio): stop two specs from reading state at one instant</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-09T06:54:07Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The log spec &quot;logs without secrets&quot; used the allow entry &quot;123&quot; as the secret it must not see. The log lines carry a timestamp with milliseconds, so a line stamped at .123 failed the spec about once in a thousand runs. Use an entry that cannot be part of a time. The spec &quot;ends the</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13097</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13097</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13097</guid>
@@ -17,13 +31,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13095</guid>
 <pubDate>2026-12-09T05:19:32Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/33fbc13aa07d03e5.png" alt=""><p>Article · llama.cpp. rpc : forget cached graph uids on the client when a buffer is freed ( #34054 ) rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next comput</p>]]></description>
-</item>
-<item>
-<title>dev-master</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T04:45:06Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. test(studio): wait for the chat of the step and stop the host before …</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13093</title>
@@ -164,13 +171,6 @@
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
 <pubDate>2026-12-08T18:24:16Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
-</item>
-<item>
-<title>b13098: CUDA: accept fully read sources in fusion overlap checks (#34089)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13098</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13098</guid>
-<pubDate>2026-12-08T13:17:02Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4c14748d72f24769.png" alt=""><p>Article · llama.cpp. Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down. Replace the topk-moe flag of ggml_cuda_check_fusion_memory_ranges wi</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13075</title>
@@ -2235,7 +2235,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -33973,7 +33973,7 @@
 <link>https://www.youtube.com/watch?v=qxfNTcPl70w</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=qxfNTcPl70w</guid>
 <pubDate>2026-10-05T17:21:32+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ecaa56d996166879.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ecaa56d996166879.jpg" alt=""><p>Video · Techno Tim. I wanted my local AI to choose the right model automatically instead of making me pick between speed and capability for every request. I test NVIDIA Switchyard for local AI model routing with Nemotron 3.5 Lightning on an RTX 3090 and DeepSeek V4 Flash across two GX10s. I cover St</p>]]></description>
 </item>
 <item>
 <title>How is it possible that qwen 27b is so good? When GPT 4o had a trillion parameters and was worse?</title>
@@ -40269,6 +40269,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -41088,6 +41095,20 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/04.png" alt=""><p>Article · Open WebUI. Added 📉 Far smaller slim image. A slim build now comes down at around 175 MB, near enough 89% smaller than the last release, the local models, the packages around them and the tools that installed them all gone from it; what that changes about the way an instance behaves is set o</p>]]></description>
 </item>
 <item>
+<title>Are Local Models Finally Good Enough?</title>
+<link>https://www.youtube.com/watch?v=K2IGHj7KQoM</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=K2IGHj7KQoM</guid>
+<pubDate>2026-09-23T10:55:29-07:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/01.jpg" alt=""><p>Video · Techno Tim. I have been covering local and self-hosted AI for a few years now - from running models privately at home to what is still running in my homelab today. But to run the larger, more capable models, you need something more specialized than a general-purpose home server with a video</p>]]></description>
+</item>
+<item>
+<title>What Is an NPU Actually Good For?</title>
+<link>https://www.youtube.com/watch?v=8NFV6duMKQA</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=8NFV6duMKQA</guid>
+<pubDate>2026-09-23T10:55:29-07:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/322193c3ccae5516.jpg" alt=""><p>Video · Techno Tim. What is an NPU actually useful for? Is it faster than a GPU, more efficient, or meant for a completely different kind of AI workload? I tested the Intel NPU in the MINISFORUM MS-03 using Frigate and OpenVINO, comparing the same workload across the CPU, GPU, and NPU. MINISFORUM se</p>]]></description>
+</item>
+<item>
 <title>Transformers now runs llama.cpp quants</title>
 <link>https://huggingface.co/blog/transformers-llama-cpp-quants</link>
 <guid isPermaLink="true">https://huggingface.co/blog/transformers-llama-cpp-quants</guid>
@@ -41676,13 +41697,6 @@
 <description><![CDATA[Hacker News · Hacker News · self-hosted. Article URL:]]></description>
 </item>
 <item>
-<title>What Is an NPU Actually Good For?</title>
-<link>https://www.youtube.com/watch?v=8NFV6duMKQA</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=8NFV6duMKQA</guid>
-<pubDate>2026-08-22T16:12:28+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/322193c3ccae5516.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
-</item>
-<item>
 <title>Building an (almost) fully self-hosted, sandboxed, agentic software factory</title>
 <link>https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/</link>
 <guid isPermaLink="true">https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/</guid>
@@ -41814,13 +41828,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
@@ -42549,13 +42556,6 @@
 <guid isPermaLink="true">https://github.com/oobabooga/textgen/releases/tag/v4.8</guid>
 <pubDate>2026-05-18T16:53:51Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/12.png" alt=""><p>Article · text-generation-webui. Changes Redesigned chat composer : Taller input area with the paperclip and message-action buttons pinned to the bottom, similar to Gemini and DeepSeek. Smooth scroll animation when sending a new message : Inspired by Gemini&#x27;s chat UI. Electron improvements : Persist window bound</p>]]></description>
-</item>
-<item>
-<title>Are Local Models Finally Good Enough?</title>
-<link>https://www.youtube.com/watch?v=K2IGHj7KQoM</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=K2IGHj7KQoM</guid>
-<pubDate>2026-05-18T15:00:34+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/01.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
 </item>
 <item>
 <title>Self-Host Weekly (15 May 2026)</title>
