@@ -5,11 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
+<title>llama.cpp b13089</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13089</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13089</guid>
+<pubDate>2026-12-09T03:24:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fcf04668b6290a84.png" alt=""><p>Article · llama.cpp. CUDA: read the Inkling 2 loop-controller inputs in place ( #33925 ) CUDA: read the Inkling 2 loop-controller inputs in place CUDA: prefetch from the token 0 blocks only, check the 7-node CONCAT explicitly Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Webs</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13088</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13088</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13088</guid>
+<pubDate>2026-12-09T03:08:39Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a65689e104707718.png" alt=""><p>Article · llama.cpp. CUDA: fuse the GDN conv state and prologue chains ( #33868 ) CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): conv state: the CONCAT of the conv state and the input, the store of t</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13086</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13086</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13086</guid>
 <pubDate>2026-12-09T02:47:20Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fcfda11b37df1c73.png" alt=""><p>Article · llama.cpp. webgpu : use row strides in CUMSUM and index rows past one dispatch dimension ( #34005 ) webgpu : use row strides in CUMSUM and index rows past one dispatch dimension Assisted-by: Claude Code webgpu : drop the dst strides from CUMSUM Assisted-by: Claude Code Website:</p>]]></description>
+</item>
+<item>
+<title>dev-master: test(addons): record Clone in the SDK API surface</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-09T02:45:55Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. DelegationCapability got an exported Clone method, and the SDK reaches that contract type, so TestAPISurface failed on the recorded API. The change is an addition and needs no new manifest api version. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13085</title>
@@ -31,13 +52,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13084</guid>
 <pubDate>2026-12-09T01:00:03Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/80a0587e11304020.png" alt=""><p>Article · llama.cpp. server: notify download progress for router clients ( #33835 ) server: notify download progress for router clients In router mode, a model instance that downloads files while loading (e.g. a draft-mtp model) reported no progress, so from the outside it looks like nothing happens.</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(addons): do not tick other add-ons&#x27; reading tools by default</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T00:32:50Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. When a person delegated an agent to an add-on, every tool that only reads started ticked, except the file, document and collection tools. That included the reading tools of other add-ons, so a run, or tool.call, could show one add-on the data that another holds without a choice o</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.113.0</title>
@@ -110,13 +124,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13077</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13077</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13077</guid>
-<pubDate>2026-12-08T15:30:31Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a17d264dbceeec75.png" alt=""><p>Article · llama.cpp. CUDA: sparse flash attention decode for a q8_0 K/V cache ( #33682 ) qwen4exp : attend to the selected cells as K/V rows at decode At decode QSA keeps ~2k cells, but the mask path still runs attention over the whole cache. With a quantized cache this is the dense vec kernel, so de</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13075</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13075</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13075</guid>
@@ -187,11 +194,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a2f61f686c0829de.png" alt=""><p>Article · llama.cpp. server : clear the prompt of slots aborted by a failed decode ( #33777 ) Website:</p>]]></description>
 </item>
 <item>
-<title>b13088: CUDA: fuse the GDN conv state and prologue chains (#33868)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13088</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13088</guid>
-<pubDate>2026-12-08T07:35:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a65689e104707718.png" alt=""><p>Article · llama.cpp. CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): conv state: the CONCAT of the conv state and the input, the store of the last columns (CPY of build_conv_state, or the rollback his</p>]]></description>
+<title>llama.cpp b13090</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13090</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13090</guid>
+<pubDate>2026-12-08T08:25:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/eb2323ac6668ae57.png" alt=""><p>Article · llama.cpp. ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc…</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13069</title>
@@ -325,6 +332,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13078</guid>
 <pubDate>2026-12-07T17:59:24Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e84314a84aaf6e44.png" alt=""><p>Article · llama.cpp. Assisted-by: Mercury CLI</p>]]></description>
+</item>
+<item>
+<title>b13077: CUDA: sparse flash attention decode for a q8_0 K/V cache (#33682)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13077</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13077</guid>
+<pubDate>2026-12-07T17:48:37Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a17d264dbceeec75.png" alt=""><p>Article · llama.cpp. qwen4exp : attend to the selected cells as K/V rows at decode At decode QSA keeps ~2k cells, but the mask path still runs attention over the whole cache. With a quantized cache this is the dense vec kernel, so decode slows down with depth. List the selected cells as K/V rows (ggm</p>]]></description>
 </item>
 <item>
 <title>Qwen 4 MTP updated to improve acceptance rate/speed</title>
@@ -40815,13 +40829,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11.png" alt=""><p>Article · ComfyUI. ComfyUI v0.37.2</p>]]></description>
 </item>
 <item>
-<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
-<link>https://chatoss.ai</link>
-<guid isPermaLink="true">https://chatoss.ai</guid>
-<pubDate>2026-09-24T07:26:37-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
-</item>
-<item>
 <title>Compare 12 self-hosted Deep Research systems: GPT Researcher, Onyx, Open WebUI, Khoj, Vane and more. Architectures, local LLM, RAG, licenses.</title>
 <link>https://techhub.social/@ros/117325481287155039</link>
 <guid isPermaLink="true">https://techhub.social/@ros/117325481287155039</guid>
@@ -40862,13 +40869,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b11157</guid>
 <pubDate>2026-09-24T07:26:37-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
-</item>
-<item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>2026-09-24T07:26:37-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
@@ -40981,13 +40981,6 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
-</item>
-<item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>2026-09-23T11:17:55-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -41319,6 +41312,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -41345,6 +41345,13 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -41667,6 +41674,13 @@
 <guid isPermaLink="true">https://www.reddit.com/r/comfyui/comments/1vs93gd/call_for_additional_mods/</guid>
 <pubDate>2026-08-19T02:03:06+00:00</pubDate>
 <description><![CDATA[Reddit · r/comfyui. I&#x27;ve come to the realization that my life is busy enough that we could use at least one more moderator on this subreddit. Please consider this a formal request for nominations. Rather than just picking someone myself, I’d like input from the community. If there’s someone here who]]></description>
+</item>
+<item>
+<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
+<link>https://chatoss.ai</link>
+<guid isPermaLink="true">https://chatoss.ai</guid>
+<pubDate>Tue, 18 Aug 2026 20:42:19 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
 </item>
 <item>
 <title>Self hosted email continues to steeply decline</title>
