@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T13:32:50Z</lastBuildDate>
 <item>
-<title>dev-master: fix(ui): clear the sidebar busy mark when a background chat ends</title>
+<title>llama.cpp b13104</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13104</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13104</guid>
+<pubDate>2026-12-09T17:53:52Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5a5fbeac259142ce.png" alt=""><p>Article · llama.cpp. vulkan: handle misaligned tensors in rope and rope fusion ( #33234 ) vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(ui): keep the Models title on one line on a phone</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T16:41:57Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The sidebar read the chat list when the route changed and when the open chat announced a new list. A chat that ran in the background sent no event to the sidebar when its turn ended, so its busy mark stayed until the person opened that chat and the route changed. Read the list ag</p>]]></description>
+<pubDate>2026-12-09T17:18:39Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. On a phone the Models header put the title, the memory chip and the add button in one row. The chip does not shrink, so the title got the rest of the row and broke inside the word (&quot;Model&quot; and &quot;s&quot;). The title now has its own line, with the chip and the button under it. Assisted-b</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13101</title>
@@ -227,13 +234,6 @@
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
 <pubDate>2026-12-08T18:24:16Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2989f3702bcda9b3.png" alt=""><p>Article · Ollama. What&#x27;s Changed renderers: advertise only Qwen4&#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference</p>]]></description>
-</item>
-<item>
-<title>b13104: vulkan: handle misaligned tensors in rope and rope fusion (#33234)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13104</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13104</guid>
-<pubDate>2026-12-08T14:49:42Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5a5fbeac259142ce.png" alt=""><p>Article · llama.cpp. vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6%, Qwen3.5-35B-A3B +0.5% (10</p>]]></description>
 </item>
 <item>
 <title>b13102: CUDA: walk MMQ stream-k column tiles outermost (#32921)</title>
