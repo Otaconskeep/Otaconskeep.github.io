@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-08T13:35:05Z</lastBuildDate>
 <item>
+<title>llama.cpp b13091</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13091</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13091</guid>
+<pubDate>2026-12-09T04:01:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/532ab03f5ba10a7e.png" alt=""><p>Article · llama.cpp. server : keep a stop request made while the model loads ( #33901 ) Assisted-by: Claude Opus 5.5 Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13090</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13090</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13090</guid>
+<pubDate>2026-12-09T03:39:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/eb2323ac6668ae57.png" alt=""><p>Article · llama.cpp. ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc=2 ( #33541 ) When mul_mat falls back to one chunk per thread (NUMA, or fewer than 4 chunks per thread), dr0/dr1 can be odd. Every chunk then fails the even-range check and the whole matmul runs with num_rows_pe</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13089</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13089</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13089</guid>
@@ -187,18 +201,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on</p>]]></description>
 </item>
 <item>
+<title>b13093: sycl: XMX enablement 2/4 - Complete type support (#32730)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13093</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13093</guid>
+<pubDate>2026-12-08T10:10:34Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fab637aa4654b2fe.png" alt=""><p>Article · llama.cpp. Co-authored-by: Titaniumtown titaniumtown@proton.me Co-authored-by: cwriter cwriter@localhost</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13070</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13070</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13070</guid>
 <pubDate>2026-12-08T08:34:15Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a2f61f686c0829de.png" alt=""><p>Article · llama.cpp. server : clear the prompt of slots aborted by a failed decode ( #33777 ) Website:</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b13090</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13090</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13090</guid>
-<pubDate>2026-12-08T08:25:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/eb2323ac6668ae57.png" alt=""><p>Article · llama.cpp. ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc…</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13069</title>
@@ -2193,7 +2207,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -40227,13 +40241,6 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>2026-09-26T07:01:03-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -41779,6 +41786,13 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
+</item>
+<item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
