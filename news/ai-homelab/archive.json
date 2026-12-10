@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
+      "published": "2026-09-23T11:17:55-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
+      "published": "2026-09-24T07:26:37-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(telegram): pass the quoted text of a reply to the model (#13783)",
-      "summary": "The add-on read only the message_id of reply_to_message, so the model never saw what the person answered. Decode the quoted message (text or caption, sender, kind of file) and put it in front of the text as a \"> \" quote, capped at 1000 characters. A quote with no content (deleted",
+      "title": "dev-master",
+      "summary": "fix(ui): style owner add-on settings like other settings; add-ons get…",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-10T15:29:13Z",
+      "published": "2026-12-10T15:57:24Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -105726,7 +105726,7 @@
     {
       "url": "https://lemmy.world/post/55465399",
       "title": "MINING CRYPTO ON BOTS IN MY DIGITAL TAR PIT; how I made $160 by mining crypto using AI scrapers:",
-      "summary": "submitted by tofu to selfhosted 132 points | 11 comments",
+      "summary": "submitted by tofu to selfhosted 138 points | 12 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -105810,11 +105810,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
       "title": "llama.cpp b13146",
-      "summary": "moe-cache : look up and fill the cache within the graph ( #33963 )",
+      "summary": "moe-cache : look up and fill the cache within the graph ( #33963 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-09T17:11:22Z",
+      "published": "2026-12-10T16:25:47Z",
       "added_at": "2026-12-10T13:02:30Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/17374fe56ecf91b3.png",
@@ -105872,6 +105872,23 @@
       "video": "",
       "categories": [
         "home-automation"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13150",
+      "title": "b13150: hip: tune Q4_K and Q5_K MMVQ-to-MMQ crossover on RDNA2 (#34209)",
+      "summary": "Use MMQ from seven token columns for Q4_K and Q5_K. Keep the existing cutoff for all other types. Assisted-by: Claude Code (Claude Opus 5.5)",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-09T23:14:33Z",
+      "added_at": "2026-12-10T16:32:31Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/c15557a487854abf.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
