@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-10T04:01:58Z</lastBuildDate>
 <item>
-<title>dev-master: test(addons): list five new specs in the suite inventory (#13774)</title>
+<title>dev-master: feat(llama-cpp): draft from the text by default, with a self-off rule</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-10T07:08:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. test(addons): list five new specs in the suite inventory (t40517d) The inventory check of the add-on tests fails on master 435dde8 . Five specs are in the code but not in scripts/addons/suites.json: contracts: two specs of &#x27;agent runs that wait&#x27; in pkg/addons/contract/delegated_t</p>]]></description>
+<pubDate>2026-12-10T07:43:33Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. With automatic drafting on and no draft model or MTP, the server had no drafter, so it decoded one token per step. Add patch 0093: the server drafts with ngram-simple (upstream limits) and a rule in ngram_gate.h stops drafting where it does not pay. A drafter that reads only the</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.4</title>
