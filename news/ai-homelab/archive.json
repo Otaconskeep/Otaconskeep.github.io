@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(ui): rename addonTable.js so it does not clash with AddonTable.jsx",
-      "summary": "On a case-insensitive filesystem \"./AddonTable\" resolved to addonTable.js, which has no default export, and the Windows UI build failed with MISSING_EXPORT. Name the helper addonTableModel.js. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.",
+      "title": "dev-master: test(ui): cover worker telemetry with full, no and partial readings",
+      "summary": "Fixtures give some workers telemetry and others none. The specs cover the strip, rows, inspector, worker page, thresholds, graph gaps, history polling that stops while the tab is hidden, the phone layout and This machine. Assisted-by: Claude:claude-sonnet-5-5 playwright Signed-of",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-09T23:25:47Z",
+      "published": "2026-12-09T23:58:47Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -105418,6 +105418,22 @@
       "video": "",
       "categories": [
         "homelab"
+      ]
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "summary": "datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A",
+      "source": "Simon Willison",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-09T23:56:27+00:00",
+      "added_at": "2026-12-10T01:02:41Z",
+      "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
+      "file": "media/1ebd717a72ddc04b.jpg",
+      "video": "",
+      "categories": [
+        "local-models"
       ]
     }
   ]

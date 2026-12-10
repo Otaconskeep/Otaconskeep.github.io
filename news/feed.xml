@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-09T13:32:50Z</lastBuildDate>
 <item>
+<title>dev-master: test(ui): cover worker telemetry with full, no and partial readings</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-09T23:58:47Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Fixtures give some workers telemetry and others none. The specs cover the strip, rows, inspector, worker page, thresholds, graph gaps, history polling that stops while the tab is hidden, the phone layout and This machine. Assisted-by: Claude:claude-sonnet-5-5 playwright Signed-of</p>]]></description>
+</item>
+<item>
+<title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
+<link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+<pubDate>2026-12-09T23:56:27+00:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1ebd717a72ddc04b.jpg" alt=""><p>Article · Simon Willison. datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A</p>]]></description>
+</item>
+<item>
 <title>1.108.29 (LTS)</title>
 <link>https://github.com/BerriAI/litellm/releases/tag/v1.108.29</link>
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.29</guid>
@@ -24,13 +38,6 @@
 <guid isPermaLink="true">https://fossfeed.com/noted/immich-500k-photos</guid>
 <pubDate>Wed, 09 Dec 2026 23:34:19 GMT</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c3d8b11d2494452c.jpg" alt=""><p>Article · noted.lol. Immich indexed 500,000 test photos, but the count only tells part of the story. Here’s how long processing took, what it cost in disk space and memory, and what the test can tell us about browsing a large library.</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(ui): rename addonTable.js so it does not clash with AddonTable.jsx</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-09T23:25:47Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. On a case-insensitive filesystem &quot;./AddonTable&quot; resolved to addonTable.js, which has no default export, and the Windows UI build failed with MISSING_EXPORT. Name the helper addonTableModel.js. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@localai.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13132</title>
