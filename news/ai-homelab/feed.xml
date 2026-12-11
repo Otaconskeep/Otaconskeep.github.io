@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T02:24:07Z</lastBuildDate>
 <item>
-<title>dev-master: test(studio): stop a race in the unreadable token file spec</title>
+<title>dev-master: fix(addons): keep one chat, add-on or error from spoiling reminders</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-11T03:01:38Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The spec stored a token that cannot be read, then expected the queued file to be answered with a note. The poll loop of the connection reads the same binding and switches it off when its token cannot be read. A queued file of a binding that is off is dropped without a note, so th</p>]]></description>
+<pubDate>2026-12-11T03:26:48Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Give each send to a connection 15 seconds. A call that ignores the end of its context is left behind, and its connection gets nothing else until it returns. Read the name of a resource from the add-on only before a text is written. A pass with nothing due no longer calls into the</p>]]></description>
 </item>
 <item>
 <title>1.108.30 (LTS)</title>
