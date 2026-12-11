@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T04:03:56Z</lastBuildDate>
 <item>
-<title>dev-master: fix(llama-cpp): share prompt prefixes with n-gram drafting on</title>
+<title>dev-master: fix(addons): back up SQLite data without cgo</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-11T09:12:12Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The default n-gram drafter (patch 0093) made can_speculate() true for every slot, so the paged serving hooks treated it as a draft model: prefix sharing between live slots was off, also with spec_type:none. An n-gram drafter keeps no draft state and reads the slot&#x27;s tokens, which</p>]]></description>
+<pubDate>2026-12-11T09:50:58Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The recovery package opened add-on databases with github.com/mattn/go-sqlite3 only. That driver is a stub when CGO_ENABLED=0, which is how the release and development server binaries are built. On those binaries every backup of an add-on with a SQLite file failed, so an upgrade o</p>]]></description>
 </item>
 <item>
 <title>Dify v1.21.0</title>
@@ -135,7 +135,7 @@
 <link>https://lemmy.world/post/55487617</link>
 <guid isPermaLink="true">https://lemmy.world/post/55487617</guid>
 <pubDate>Thu, 10 Dec 2026 19:11:47 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tinfoilsocks to selfhosted -3 points | 26 comments I recently switched back to Android after being on iOS for a few years and I’ve been trying to catch up on all the new apps and updates. I’d like to run my own AI agent to replace Gemini and was just curious what And]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tinfoilsocks to selfhosted -4 points | 26 comments I recently switched back to Android after being on iOS for a few years and I’ve been trying to catch up on all the new apps and updates. I’d like to run my own AI agent to replace Gemini and was just curious what And]]></description>
 </item>
 <item>
 <title>How to Back Up and Restore a Live Database With Backrest</title>
@@ -143,6 +143,13 @@
 <guid isPermaLink="true">https://fossfeed.com/noted/backrest-backup-restore</guid>
 <pubDate>Thu, 10 Dec 2026 18:14:26 GMT</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/86e7ffeac232657f.jpg" alt=""><p>Article · noted.lol. I tested SQLite and PostgreSQL during writes. See why a raw file backup lost committed rows and how to back up an export you can restore.</p>]]></description>
+</item>
+<item>
+<title>b13178: model: add Dspark Spark2.5 support (#34316)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13178</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13178</guid>
+<pubDate>2026-12-10T17:23:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/85ff1af3f688dd95.png" alt=""><p>Article · llama.cpp. update for #32016 Signed-off-by: Septend-fun 916953947@qq.com fix in Spark2.5 draft support Signed-off-by: Septend-fun 916953947@qq.com convert rope params name simplify spark2.5 judgement add spark draft convert refactor &amp; fix for Spark DSpark rebase &amp; fix fix formating issue Si</p>]]></description>
 </item>
 <item>
 <title>b13177: server: add service mode, control endpoint via .sock (#31489)</title>
@@ -233,7 +240,7 @@
 <link>https://lemmy.world/post/55465399</link>
 <guid isPermaLink="true">https://lemmy.world/post/55465399</guid>
 <pubDate>Thu, 10 Dec 2026 09:03:53 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 216 points | 19 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 217 points | 19 comments]]></description>
 </item>
 <item>
 <title>b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)</title>
