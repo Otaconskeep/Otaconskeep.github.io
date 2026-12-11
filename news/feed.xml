@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T04:03:56Z</lastBuildDate>
 <item>
+<title>llama.cpp b13170</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13170</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13170</guid>
+<pubDate>2026-12-11T06:02:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4f6a79df20768532.png" alt=""><p>Article · llama.cpp. rpc : do not run custom ops on the server ( #34302 ) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k</p>]]></description>
+</item>
+<item>
 <title>Ollama v0.40.22</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
@@ -138,13 +145,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/120c00c665e61361.png" alt=""><p>Article · llama.cpp. deepseek41: prompt processing optimization ( #33578 ) deepseek41: prompt processing optimization deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity deepseek41: added support for the DSpark model deepseek41: bug fix for the stale KV for DSpark m</p>]]></description>
 </item>
 <item>
-<title>b13170: rpc : do not run custom ops on the server (#34302)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13170</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13170</guid>
-<pubDate>2026-12-10T12:48:04Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4f6a79df20768532.png" alt=""><p>Article · llama.cpp. The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server cras</p>]]></description>
-</item>
-<item>
 <title>🎉 Jambula OS 2026.12.0 &quot;Continuum&quot; is here! Jambula OS is a lightweight, local-first Linux platform for building reliable smart home and self-hoste</title>
 <link>https://mastodon.social/@jzik/117762066955892174</link>
 <guid isPermaLink="true">https://mastodon.social/@jzik/117762066955892174</guid>
@@ -177,7 +177,7 @@
 <link>https://lemmy.world/post/55465399</link>
 <guid isPermaLink="true">https://lemmy.world/post/55465399</guid>
 <pubDate>Thu, 10 Dec 2026 09:03:53 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 204 points | 17 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 203 points | 17 comments]]></description>
 </item>
 <item>
 <title>b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)</title>
