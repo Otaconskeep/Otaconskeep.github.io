@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T04:03:56Z</lastBuildDate>
 <item>
+<title>dev-master: fix(reclaim): say why an install cannot fit</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-11T11:37:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. &quot;Space needed 19 GB, size limit 20 GB&quot; reads as if the download fits. The plan and the storage limit error now carry what stays when all that may be removed is gone, and whether the download alone is above the limit. The pages state that reason instead of the bare limit. Assisted</p>]]></description>
+</item>
+<item>
 <title>b13190: release : remove macos-cpu x64 job (#34402)</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13190</guid>
 <pubDate>2026-12-11T11:33:09Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0cfb18cf51befbd1.png" alt=""><p>Article · llama.cpp. The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(tools): keep the field order of echoed Responses tools</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-11T10:52:06Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The custom encoder moved &quot;parameters&quot; after &quot;strict&quot;. Keep it in place and record the golden stream again: the echo now has the schema keys in the order the client sent them, with no other difference. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@</p>]]></description>
 </item>
 <item>
 <title>Dify v1.21.0</title>
@@ -108,6 +108,13 @@
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.113.2</guid>
 <pubDate>2026-12-11T00:27:50Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/723b13fe5d321be3.png" alt=""><p>Article · LiteLLM. Verify this release cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
+<title>Critical security update in Home Assistant 2026.12.2</title>
+<link>https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</link>
+<guid isPermaLink="true">https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</guid>
+<pubDate>2026-12-11T00:00:01+00:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/72d5967fd8bb511b.webp" alt=""><p>Article · Home Assistant. Please update your Home Assistant to 2026.12.2 now to fix critical security vulnerabilities. There is no evidence the vulnerabilities were exploited in any Home Assistant instance. As with all threats of this severity, we took action immediately, and will continuously monitor and</p>]]></description>
 </item>
 <item>
 <title>v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</title>
@@ -247,7 +254,7 @@
 <link>https://lemmy.world/post/55465399</link>
 <guid isPermaLink="true">https://lemmy.world/post/55465399</guid>
 <pubDate>Thu, 10 Dec 2026 09:03:53 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 219 points | 19 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 220 points | 19 comments]]></description>
 </item>
 <item>
 <title>b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)</title>
