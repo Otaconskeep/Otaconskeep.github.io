@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T13:32:14Z</lastBuildDate>
 <item>
+<title>dev-master: fix(react-ui): do not render the shell on every add-on list read</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-11T14:24:54Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. App read the add-on registry to hand it the toasts, so the whole shell and every reader of the outlet context rendered again whenever the apps list or an add-on instance changed. A component that draws nothing now holds that subscription. Assisted-by: Claude:claude-sonnet-5-5 Sig</p>]]></description>
+</item>
+<item>
 <title>Self-Host Weekly (11 December 2026)</title>
 <link>https://selfh.st/weekly/2026-12-11/</link>
 <guid isPermaLink="true">https://selfh.st/weekly/2026-12-11/</guid>
 <pubDate>Fri, 11 Dec 2026 08:18:26 -0500</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/59881f5fbe0ad02d.png" alt=""><p>Article · selfh.st. Hot takes, no refunds</p>]]></description>
-</item>
-<item>
-<title>dev-master: test(react-ui): follow the replay in the Activity retry spec</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-11T12:46:41Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. e3b74f7 made Retry on a failed model install ask the server to replay the stored request, and install by name only when nothing is stored. The spec still expected the old calls. Cover both paths. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di Giacinto mudler@local</p>]]></description>
 </item>
 <item>
 <title>b13190: release : remove macos-cpu x64 job (#34402)</title>
@@ -268,7 +268,7 @@
 <link>https://lemmy.world/post/55465399</link>
 <guid isPermaLink="true">https://lemmy.world/post/55465399</guid>
 <pubDate>Thu, 10 Dec 2026 09:03:53 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 230 points | 20 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by tofu to selfhosted 233 points | 20 comments]]></description>
 </item>
 <item>
 <title>b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)</title>
