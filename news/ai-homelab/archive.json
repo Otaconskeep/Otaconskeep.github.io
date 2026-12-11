@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(ui): stop tab strips from scrolling vertically",
-      "summary": "A strip with overflow-x: auto computes overflow-y: auto as well. The underline of a kit tab sits 1px below the tab (bottom: -1px), so every .dk-tabs strip was 1px taller than its box. This showed a vertical scrollbar once #13789 made the strip's scrollbar visible, for example on ",
+      "title": "dev-master: fix(llama-cpp): share prompt prefixes with n-gram drafting on",
+      "summary": "The default n-gram drafter (patch 0093) made can_speculate() true for every slot, so the paged serving hooks treated it as a draft model: prefix sharing between live slots was off, also with spec_type:none. An n-gram drafter keeps no draft state and reads the slot's tokens, which",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-11T08:57:38Z",
+      "published": "2026-12-11T09:12:12Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -105726,7 +105726,7 @@
     {
       "url": "https://lemmy.world/post/55465399",
       "title": "MINING CRYPTO ON BOTS IN MY DIGITAL TAR PIT; how I made $160 by mining crypto using AI scrapers:",
-      "summary": "submitted by tofu to selfhosted 213 points | 18 comments",
+      "summary": "submitted by tofu to selfhosted 215 points | 18 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -106326,6 +106326,23 @@
       "added_at": "2026-12-11T08:02:49Z",
       "image": "https://opengraph.githubassets.com/aedab2e37577f6641d59e3f0484b514a1a2be0acff2b8a0fbaa42230eaa9d962/langgenius/dify/releases/tag/1.21.0",
       "file": "media/862f1d9ab16cb016.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13176",
+      "title": "b13176: vulkan : fix scalar flash attention for narrow KV tiles (#33779)",
+      "summary": "Assisted-by: Codex",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-10T16:09:48Z",
+      "added_at": "2026-12-11T10:02:32Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/9aca352e4ec008d9.png",
       "video": "",
       "categories": [
         "local-models",
