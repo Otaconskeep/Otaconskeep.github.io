@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-11T13:32:14Z</lastBuildDate>
 <item>
-<title>dev-master: agents: stop the resource picker at 100 entries</title>
+<title>dev-master: fix(sandbox): read each sync into a folder of its own</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-12T01:12:02Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The server refuses a list of more than 100 resources for one add-on, but the agent form let a person tick more and failed only at save. Disable the unticked boxes at the bound, show a message, and document the bound. Assisted-by: Claude:claude-sonnet-5-5 Signed-off-by: Ettore Di</p>]]></description>
+<pubDate>2026-12-12T01:36:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. SyncLower removed the scratch folder at its end and made it empty at its start. A read of a remote host that a cancel cut short may still be writing into the folder, so the next call could overlap with it, and the first call&#x27;s removal could take files from the second. Each call n</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.114.0-rc.3</title>
