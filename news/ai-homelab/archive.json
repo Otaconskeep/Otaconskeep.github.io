@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(mcpconns): keep the text of a result that is only resources",
-      "summary": "A result with resources and no text gave the model the file names. When the files are not saved, or the model has no file tool, the document was lost. Give the model the text of the text resources, scrubbed and cut at 256 KiB. A blob stays out. Compare file names in one Unicode f",
+      "title": "dev-master: perf(llama-cpp): make fast sampling keep ties and vectorize argmax",
+      "summary": "The argmax and the top-k scan of patch 0021 were most of the host time between two decode steps, and the GPU waited for them. The argmax reads the logits row in fixed-width lanes, so the compiler vectorizes it. The top-k prefix collects only the values a heap select acts on and c",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-12T19:42:29Z",
+      "published": "2026-12-12T19:52:44Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -106649,6 +106649,22 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/noticedeck",
+      "title": "NoticeDeck Is a Self-Hosted Notice Board With Optional Phone Alerts",
+      "summary": "NoticeDeck gives groups a place to post announcements without starting another chat. Here’s what it takes to get phone alerts working.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Sat, 12 Dec 2026 20:49:50 GMT",
+      "added_at": "2026-12-12T21:03:04Z",
+      "image": "https://fossfeed.com/blog/cover/544?v=1797108590",
+      "file": "media/c344424b11cd0b01.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]
