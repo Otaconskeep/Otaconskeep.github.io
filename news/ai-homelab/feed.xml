@@ -5,18 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-13T13:32:46Z</lastBuildDate>
 <item>
+<title>dev-master</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-13T19:55:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. fix(backends): build the L4T CUDA 13 ggml Go backends with sm_110 ker…</p>]]></description>
+</item>
+<item>
 <title>b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13250</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13250</guid>
 <pubDate>2026-12-13T19:17:19Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3a08db5bba24055b.png" alt=""><p>Article · llama.cpp. CUDA: FA mask scan reads a mask shared by every sequence flash_attn_mask_to_KV_max stepped through the mask by sequence*nb[3] while the attention kernels read it at (sequence % ne33)*nb[3]. With one mask shared by several Q sequences (mask-&gt;ne[3] == 1, Q-&gt;ne[3] &gt; 1) the scan read</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(addons): keep other services responsive during upgrades</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-13T18:32:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. A backup or a slow startup held the manager lock and blocked requests to unrelated add-ons. Keep lifecycle changes in order while releasing the state lock during backup, verification and process startup. Reserve the target so standalone recovery cannot take a stale snapshot. Chec</p>]]></description>
 </item>
 <item>
 <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
