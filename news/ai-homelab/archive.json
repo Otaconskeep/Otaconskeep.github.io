@@ -106835,6 +106835,23 @@
         "local-models",
         "releases"
       ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13252",
+      "title": "b13252: opencl: check weight widths in fused norm and rms_norm (#34535)",
+      "summary": "The fused kernels assume full-width w and b (rms_norm can only repeat w by whole float4s), so narrower ones were read wrongly or out of bounds. Do not fuse them. Also reject non-F32 norms instead of asserting. This fixes wrong results with Talkie and Muse Spark, which can be repr",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-13T21:47:27Z",
+      "added_at": "2026-12-13T23:32:53Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/7a434f315a532a2b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }

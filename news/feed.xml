@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-13T13:32:46Z</lastBuildDate>
 <item>
+<title>b13252: opencl: check weight widths in fused norm and rms_norm (#34535)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13252</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13252</guid>
+<pubDate>2026-12-13T21:47:27Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7a434f315a532a2b.png" alt=""><p>Article · llama.cpp. The fused kernels assume full-width w and b (rms_norm can only repeat w by whole float4s), so narrower ones were read wrongly or out of bounds. Do not fuse them. Also reject non-F32 norms instead of asserting. This fixes wrong results with Talkie and Muse Spark, which can be repr</p>]]></description>
+</item>
+<item>
 <title>dev-master</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
