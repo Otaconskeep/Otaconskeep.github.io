@@ -387,7 +387,7 @@
     {
       "url": "https://selfhosted.show/149",
       "title": "149: Notify Thyself",
-      "summary": "A slick new CoreOS-based distro that might be your next home-lab base, easy self-hosted notifications, and Plex stumbles into controversy. Plus: ECC RAM guilt. Special Guests: Brent Gervais and Dusty Mabe .",
+      "summary": "A slick new CoreOS-based distro that might be your next home-lab base, easy self-hosted notifications, and Plex stumbles into controversy. Plus: ECC RAM guilt. Special Guests: Brent Gervais and Dusty Mabe.",
       "source": "Self-Hosted",
       "kind": "article",
       "lane": "Article",
@@ -4787,7 +4787,7 @@
     {
       "url": "https://selfhosted.show/118",
       "title": "118: How Hard Could it Be?",
-      "summary": "Alex's new Epyc server build, and Jon Seager from Canonical joins us to chat about Nix in the homelab, packaging Scrutiny, and how Nix fits with existing infrastructure management tools. Special Guest: Jon Seager .",
+      "summary": "Alex's new Epyc server build, and Jon Seager from Canonical joins us to chat about Nix in the homelab, packaging Scrutiny, and how Nix fits with existing infrastructure management tools. Special Guest: Jon Seager.",
       "source": "Self-Hosted",
       "kind": "article",
       "lane": "Article",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(llama-cpp): refresh the device expert map after preload",
-      "summary": "A short warmup can assign expert slots on the GPU. Preload then reuses some of those slots and changes the host map. The next GPU lookup can still find the old expert in a slot whose weights changed. Mark the host state as newer after a successful preload plan so the next in-grap",
+      "title": "dev-master: perf(llama-cpp): prefer resident experts to automatic MTP",
+      "summary": "LocalAI detects a draft head before the backend knows whether the experts fit. On Qwen4 Q8_0 that can rule out the device cache and leave expert weights on disk. Mark heads detected during this load. Probe the fit on a copy with plain decode output limits, and reuse it only when ",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-14T17:35:20Z",
+      "published": "2026-12-14T19:20:17Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -107340,6 +107340,23 @@
       "added_at": "2026-12-14T19:02:55Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/db5caf1ab1be273b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "title": "Ollama v0.40.23-rc0",
+      "summary": "llama.cpp: version bump b13269 ( #20489 )",
+      "source": "Ollama",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-14T19:57:38Z",
+      "added_at": "2026-12-14T20:03:01Z",
+      "image": "https://opengraph.githubassets.com/d1223b659810f2f3ac24ec23b62408030af82500c890405b83e29f1d95b1c090/ollama/ollama",
+      "file": "media/0bc13771c62be150.png",
       "video": "",
       "categories": [
         "local-models",
