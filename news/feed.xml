@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T04:06:44Z</lastBuildDate>
 <item>
+<title>dev-master: test(e2e): check chat text separately from its timestamp</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-14T04:56:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. The user message row also shows the time after the second tab loads the saved chat. Check the message content in both tabs so an unexpected change to the text still fails the test. Assisted-by: Codex:gpt-6 Signed-off-by: Ettore Di Giacinto mudler@localai.io</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13259</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13259</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13259</guid>
@@ -24,13 +31,6 @@
 <guid isPermaLink="true">https://lemmy.world/post/55646031</guid>
 <pubDate>Mon, 14 Dec 2026 01:38:31 +0000</pubDate>
 <description><![CDATA[Lemmy · Lemmy homelab. submitted by nbmany to homelab 0 points | 0 comments Small homelab problem: someone visits, needs a 2 GB video off the NAS, and I am not creating a Samba user for that. What I do now is browse to the file, mark it, and publish a read-only link with an expiry from the machine that]]></description>
-</item>
-<item>
-<title>dev-master: perf(llama-cpp): use tensor cores for Jetson GDN prefill</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-14T01:00:42Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Include compatible integrated devices in the chunked GDN kernel selection. Keep the existing size and shared memory checks. Allow a model or process to turn the kernel off for numerical comparisons. Warn that the changed accumulation order can affect greedy replies. Assisted-by:</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13258</title>
@@ -34799,7 +34799,7 @@
 <link>https://www.youtube.com/watch?v=qxfNTcPl70w</link>
 <guid isPermaLink="true">https://www.youtube.com/watch?v=qxfNTcPl70w</guid>
 <pubDate>2026-10-05T17:21:32+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ecaa56d996166879.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ecaa56d996166879.jpg" alt=""><p>Video · Techno Tim. I wanted my local AI to choose the right model automatically instead of making me pick between speed and capability for every request. I test NVIDIA Switchyard for local AI model routing with Nemotron 3.5 Lightning on an RTX 3090 and DeepSeek V4 Flash across two GX10s. I cover St</p>]]></description>
 </item>
 <item>
 <title>How is it possible that qwen 27b is so good? When GPT 4o had a trillion parameters and was worse?</title>
@@ -41095,11 +41095,11 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<title>I&#x27;m starting a homelab festival (you&#x27;re invited)</title>
+<link>https://www.youtube.com/watch?v=7I0pjHC4U7I</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=7I0pjHC4U7I</guid>
 <pubDate>2026-09-26T07:01:03-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4bfe6bb1f1622204.jpg" alt=""><p>Video · Jeff Geerling. REGISTER NOW!</p>]]></description>
 </item>
 <item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
@@ -41443,13 +41443,6 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wq2hfc/jev_vs_kev_opensource_jev_alternative_tested_side/</guid>
 <pubDate>2026-09-25T17:30:26+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. We hosted Kev 4B (Jared Palmer&#x27;s Apache-2.0 fine-tune of Qwen3.5-4B) and ran it side by side with Jev on the same endpoint to see how it compares. We built a fresh set of 362 items published after both models shipped (new arXiv papers, Stack Exchange questions, GitHub issues), wi]]></description>
-</item>
-<item>
-<title>I&#x27;m starting a homelab festival (you&#x27;re invited)</title>
-<link>https://www.youtube.com/watch?v=7I0pjHC4U7I</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=7I0pjHC4U7I</guid>
-<pubDate>2026-09-25T15:00:38+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4bfe6bb1f1622204.jpg" alt=""><p>Video · Jeff Geerling. Video from Jeff Geerling.</p>]]></description>
 </item>
 <item>
 <title>Armbian for Amlogic, Rockchip, and Allwinner devices brings Linux to a wide range of TV boxes, including models without official support. Replace A</title>
@@ -41919,6 +41912,20 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.4</guid>
 <pubDate>2026-09-23T10:55:29-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/04.png" alt=""><p>Article · Open WebUI. Added 📉 Far smaller slim image. A slim build now comes down at around 175 MB, near enough 89% smaller than the last release, the local models, the packages around them and the tools that installed them all gone from it; what that changes about the way an instance behaves is set o</p>]]></description>
+</item>
+<item>
+<title>Are Local Models Finally Good Enough?</title>
+<link>https://www.youtube.com/watch?v=K2IGHj7KQoM</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=K2IGHj7KQoM</guid>
+<pubDate>2026-09-23T10:55:29-07:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/01.jpg" alt=""><p>Video · Techno Tim. I have been covering local and self-hosted AI for a few years now - from running models privately at home to what is still running in my homelab today. But to run the larger, more capable models, you need something more specialized than a general-purpose home server with a video</p>]]></description>
+</item>
+<item>
+<title>What Is an NPU Actually Good For?</title>
+<link>https://www.youtube.com/watch?v=8NFV6duMKQA</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=8NFV6duMKQA</guid>
+<pubDate>2026-09-23T10:55:29-07:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/322193c3ccae5516.jpg" alt=""><p>Video · Techno Tim. What is an NPU actually useful for? Is it faster than a GPU, more efficient, or meant for a completely different kind of AI workload? I tested the Intel NPU in the MINISFORUM MS-03 using Frigate and OpenVINO, comparing the same workload across the CPU, GPU, and NPU. MINISFORUM se</p>]]></description>
 </item>
 <item>
 <title>Transformers now runs llama.cpp quants</title>
@@ -42509,13 +42516,6 @@
 <description><![CDATA[Hacker News · Hacker News · self-hosted. Article URL:]]></description>
 </item>
 <item>
-<title>What Is an NPU Actually Good For?</title>
-<link>https://www.youtube.com/watch?v=8NFV6duMKQA</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=8NFV6duMKQA</guid>
-<pubDate>2026-08-22T16:12:28+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/322193c3ccae5516.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
-</item>
-<item>
 <title>Building an (almost) fully self-hosted, sandboxed, agentic software factory</title>
 <link>https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/</link>
 <guid isPermaLink="true">https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/</guid>
@@ -42647,6 +42647,13 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
+</item>
+<item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
@@ -43375,13 +43382,6 @@
 <guid isPermaLink="true">https://github.com/oobabooga/textgen/releases/tag/v4.8</guid>
 <pubDate>2026-05-18T16:53:51Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/12.png" alt=""><p>Article · text-generation-webui. Changes Redesigned chat composer : Taller input area with the paperclip and message-action buttons pinned to the bottom, similar to Gemini and DeepSeek. Smooth scroll animation when sending a new message : Inspired by Gemini&#x27;s chat UI. Electron improvements : Persist window bound</p>]]></description>
-</item>
-<item>
-<title>Are Local Models Finally Good Enough?</title>
-<link>https://www.youtube.com/watch?v=K2IGHj7KQoM</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=K2IGHj7KQoM</guid>
-<pubDate>2026-05-18T15:00:34+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/01.jpg" alt=""><p>Video · Techno Tim. Video from Techno Tim.</p>]]></description>
 </item>
 <item>
 <title>Self-Host Weekly (15 May 2026)</title>
