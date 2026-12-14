@@ -5,18 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T04:06:44Z</lastBuildDate>
 <item>
+<title>llama.cpp b13264</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13264</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13264</guid>
+<pubDate>2026-12-14T12:53:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/83eb2ec469e7208d.png" alt=""><p>Article · llama.cpp. hexagon: HVX optimizations in FA and MM ( #34650 ) hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt</p>]]></description>
+</item>
+<item>
+<title>Logtide Puts Your Homelab Logs in One Place</title>
+<link>https://fossfeed.com/noted/logtide-puts-your-homelab-logs-in-one-place</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/logtide-puts-your-homelab-logs-in-one-place</guid>
+<pubDate>Mon, 14 Dec 2026 12:44:46 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2504cf7dc7869c9b.jpg" alt=""><p>Article · noted.lol. A look at Logtide’s dashboards, searchable logs, live tail, and alert rules on a self-hosted Docker install.</p>]]></description>
+</item>
+<item>
+<title>dev-master: test(addons): allowed/knownDebt split in addonrefs_test.go (#13877)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-14T12:23:59Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Task: LAI-45 Replace the flat testdata/addon-references.txt allowlist with the allowed/knownDebt split the providerguard guard already uses: allowed: literals that are not the add-on (ordinary words, third-party services, features that happen to equal an ID), each with its reason</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13263</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13263</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13263</guid>
 <pubDate>2026-12-14T11:59:44Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ee00ef047197c026.png" alt=""><p>Article · llama.cpp. vulkan: disable integer dot product on Turnip Adreno 6xx ( #33922 ) vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by:</p>]]></description>
-</item>
-<item>
-<title>dev-master: fix(ui): align fleet rates and check all requests</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-14T10:11:00Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Count each worker only if it reports the latest complete time window. Keep the registry count for all inference requests. Token counters alone cannot tell when a worker finishes other kinds of inference. Assisted-by: Codex:gpt-6</p>]]></description>
 </item>
 <item>
 <title>n8n v2</title>
@@ -68,6 +82,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d467d90da238d2c4.png" alt=""><p>Article · n8n. 1.123.108 (2026-12-14) Bug Fixes Microsoft SQL Node: Update mssql to 10.0.6 on 1.x ( #46828 ) ( 78fb3a5 )</p>]]></description>
 </item>
 <item>
+<title>b13265: vulkan: compile shaders on demand with shaderc (#33639)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13265</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13265</guid>
+<pubDate>2026-12-14T07:25:03Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4b2034640e35ea8.png" alt=""><p>Article · llama.cpp. vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex</p>]]></description>
+</item>
+<item>
 <title>v1: :rocket: Release 1.123.108 (#47431)</title>
 <link>https://github.com/n8n-io/n8n/releases/tag/v1</link>
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/v1</guid>
@@ -87,13 +108,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.7</guid>
 <pubDate>2026-12-14T07:00:32Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/74863e8224113671.png" alt=""><p>Article · n8n. 3.5.7 (2026-12-11) Bug Fixes core: Upgrade cron-parser to 5.10.7 and cap cron expression ( #47105 ) ( 1b21660 ) editor: Upgrade markdown-it to 14.3.3 ( #47072 ) ( 04395cd )</p>]]></description>
-</item>
-<item>
-<title>b13264: hexagon: HVX optimizations in FA and MM (#34650)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13264</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13264</guid>
-<pubDate>2026-12-14T06:56:40Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/83eb2ec469e7208d.png" alt=""><p>Article · llama.cpp. hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini hexa</p>]]></description>
 </item>
 <item>
 <title>n8n@3.6.2</title>

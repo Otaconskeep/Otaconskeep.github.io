@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: fix(ui): align fleet rates and check all requests",
-      "summary": "Count each worker only if it reports the latest complete time window. Keep the registry count for all inference requests. Token counters alone cannot tell when a worker finishes other kinds of inference. Assisted-by: Codex:gpt-6",
+      "title": "dev-master: test(addons): allowed/knownDebt split in addonrefs_test.go (#13877)",
+      "summary": "Task: LAI-45 Replace the flat testdata/addon-references.txt allowlist with the allowed/knownDebt split the providerguard guard already uses: allowed: literals that are not the add-on (ordinary words, third-party services, features that happen to equal an ID), each with its reason",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-14T10:11:00Z",
+      "published": "2026-12-14T12:23:59Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -107161,12 +107161,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
-      "title": "b13264: hexagon: HVX optimizations in FA and MM (#34650)",
-      "summary": "hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini hexa",
+      "title": "llama.cpp b13264",
+      "summary": "hexagon: HVX optimizations in FA and MM ( #34650 ) hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt ",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-14T06:56:40Z",
+      "published": "2026-12-14T12:53:14Z",
       "added_at": "2026-12-14T12:32:57Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/83eb2ec469e7208d.png",
@@ -107174,6 +107174,39 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "title": "b13265: vulkan: compile shaders on demand with shaderc (#33639)",
+      "summary": "vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex ",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-14T07:25:03Z",
+      "added_at": "2026-12-14T13:03:00Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/b4b2034640e35ea8.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/logtide-puts-your-homelab-logs-in-one-place",
+      "title": "Logtide Puts Your Homelab Logs in One Place",
+      "summary": "A look at Logtide’s dashboards, searchable logs, live tail, and alert rules on a self-hosted Docker install.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Mon, 14 Dec 2026 12:44:46 GMT",
+      "added_at": "2026-12-14T13:03:09Z",
+      "image": "https://fossfeed.com/blog/cover/547?v=1797252286",
+      "file": "media/2504cf7dc7869c9b.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]
