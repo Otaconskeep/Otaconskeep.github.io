@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T04:06:44Z</lastBuildDate>
 <item>
+<title>llama.cpp b13265</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13265</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13265</guid>
+<pubDate>2026-12-14T13:13:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4b2034640e35ea8.png" alt=""><p>Article · llama.cpp. vulkan: compile shaders on demand with shaderc ( #33639 ) vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consum</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13264</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13264</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13264</guid>
@@ -19,11 +26,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2504cf7dc7869c9b.jpg" alt=""><p>Article · noted.lol. A look at Logtide’s dashboards, searchable logs, live tail, and alert rules on a self-hosted Docker install.</p>]]></description>
 </item>
 <item>
-<title>dev-master: test(addons): allowed/knownDebt split in addonrefs_test.go (#13877)</title>
+<title>dev-master: feat(addons): search NostrFace model and dataset archives (#13868)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-14T12:23:59Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Task: LAI-45 Replace the flat testdata/addon-references.txt allowlist with the allowed/knownDebt split the providerguard guard already uses: allowed: literals that are not the add-on (ordinary words, third-party services, features that happen to equal an ID), each with its reason</p>]]></description>
+<pubDate>2026-12-14T12:25:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Filter the archive index locally by repository, title, format and seed count. Build magnet links from validated hashes and public trackers so each search needs one request. Preserve the upstream URL and revision through the host and register the source in the add-on catalog and r</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13263</title>
@@ -82,11 +89,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d467d90da238d2c4.png" alt=""><p>Article · n8n. 1.123.108 (2026-12-14) Bug Fixes Microsoft SQL Node: Update mssql to 10.0.6 on 1.x ( #46828 ) ( 78fb3a5 )</p>]]></description>
 </item>
 <item>
-<title>b13265: vulkan: compile shaders on demand with shaderc (#33639)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13265</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13265</guid>
-<pubDate>2026-12-14T07:25:03Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4b2034640e35ea8.png" alt=""><p>Article · llama.cpp. vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex</p>]]></description>
+<title>b13267: CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13267</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13267</guid>
+<pubDate>2026-12-14T07:44:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/040f6a7010107718.png" alt=""><p>Article · llama.cpp. CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Select the tile kernel on RDNA4 and RDNA3 for tuned GQA shap</p>]]></description>
 </item>
 <item>
 <title>v1: :rocket: Release 1.123.108 (#47431)</title>
@@ -41774,6 +41781,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11.png" alt=""><p>Article · ComfyUI. ComfyUI v0.37.2</p>]]></description>
 </item>
 <item>
+<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
+<link>https://chatoss.ai</link>
+<guid isPermaLink="true">https://chatoss.ai</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
+</item>
+<item>
 <title>Compare 12 self-hosted Deep Research systems: GPT Researcher, Onyx, Open WebUI, Khoj, Vane and more. Architectures, local LLM, RAG, licenses.</title>
 <link>https://techhub.social/@ros/117325481287155039</link>
 <guid isPermaLink="true">https://techhub.social/@ros/117325481287155039</guid>
@@ -41814,6 +41828,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b11157</guid>
 <pubDate>2026-09-24T07:26:37-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
@@ -41926,6 +41947,13 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
+</item>
+<item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>2026-09-23T11:17:55-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -42257,13 +42285,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -42290,13 +42311,6 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
-</item>
-<item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -42619,13 +42633,6 @@
 <guid isPermaLink="true">https://www.reddit.com/r/comfyui/comments/1vs93gd/call_for_additional_mods/</guid>
 <pubDate>2026-08-19T02:03:06+00:00</pubDate>
 <description><![CDATA[Reddit · r/comfyui. I&#x27;ve come to the realization that my life is busy enough that we could use at least one more moderator on this subreddit. Please consider this a formal request for nominations. Rather than just picking someone myself, I’d like input from the community. If there’s someone here who]]></description>
-</item>
-<item>
-<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
-<link>https://chatoss.ai</link>
-<guid isPermaLink="true">https://chatoss.ai</guid>
-<pubDate>Tue, 18 Aug 2026 20:42:19 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
 </item>
 <item>
 <title>Self hosted email continues to steeply decline</title>
