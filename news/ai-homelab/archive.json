@@ -106886,6 +106886,40 @@
         "local-models",
         "releases"
       ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13256",
+      "title": "b13256: opencl: reuse the xmem GEMM scratch across calls (#34509)",
+      "summary": "Allocating the packed weight and the two images on every call cost more host time than the GEMM takes on the GPU (gemma-4-E4B prefill on the X2-90).",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-13T23:43:42Z",
+      "added_at": "2026-12-14T01:32:54Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/078d7b1bad735d49.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13255",
+      "title": "llama.cpp b13255",
+      "summary": "opencl : drop the unused Adreno weight-transpose buffers ( #34312 )",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-13T23:43:09Z",
+      "added_at": "2026-12-14T01:32:54Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/acedc8915c3cfee7.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }

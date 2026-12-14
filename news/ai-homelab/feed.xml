@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-13T13:32:46Z</lastBuildDate>
 <item>
+<title>b13256: opencl: reuse the xmem GEMM scratch across calls (#34509)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13256</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13256</guid>
+<pubDate>2026-12-13T23:43:42Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/078d7b1bad735d49.png" alt=""><p>Article · llama.cpp. Allocating the packed weight and the two images on every call cost more host time than the GEMM takes on the GPU (gemma-4-E4B prefill on the X2-90).</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13255</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13255</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13255</guid>
+<pubDate>2026-12-13T23:43:09Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/acedc8915c3cfee7.png" alt=""><p>Article · llama.cpp. opencl : drop the unused Adreno weight-transpose buffers ( #34312 )</p>]]></description>
+</item>
+<item>
 <title>dev-master</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
