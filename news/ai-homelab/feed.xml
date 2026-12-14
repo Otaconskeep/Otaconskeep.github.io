@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T13:32:47Z</lastBuildDate>
 <item>
+<title>n8n@3.6.4</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</guid>
+<pubDate>2026-12-14T16:09:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/593eada73df732d1.png" alt=""><p>Article · n8n. 3.6.4 (2026-12-14) Bug Fixes ai-builder: Let the Assistant continue after the user connects an MCP server ( #47521 ) ( cea6d72 ) ai-builder: Use the agents runtime by default for new Assistant chats ( #47526 ) ( 23c1ec6 ) core: Reject HTTP 200 OAuth2 token responses containing er</p>]]></description>
+</item>
+<item>
+<title>beta</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
+<pubDate>2026-12-14T16:06:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.6.4 (2026-12-14) Bug Fixes ai-builder: Let the Assistant continue after the user connects an MCP server ( #47521 ) ( cea6d72 ) ai-builder: Use the agents runtime by default for new Assistant chats ( #47526 ) ( 23c1ec6 ) core: Reject HTTP 200 OAuth2 token responses containing er</p>]]></description>
+</item>
+<item>
+<title>dev-master: fix(addons): match embedded entries in the host reference guard (#13880)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-14T15:55:23Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Initialize the embedded entry in each debt record and pass it to the matcher. Restore the fine-tuning literal from the original fixture so all 59 exceptions still match the host. Assisted-by: Codex:gpt-6 Signed-off-by: LocalAI Maintenance maintenance@users.noreply.github.com Co-a</p>]]></description>
+</item>
+<item>
 <title>Built a free browser 3D planner for 10-inch homelab racks (DeskPi RackMate 4U–12U) + open-source STL/STEP mounts</title>
 <link>https://lemmy.world/post/55671786</link>
 <guid isPermaLink="true">https://lemmy.world/post/55671786</guid>
@@ -17,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13267</guid>
 <pubDate>2026-12-14T15:09:31Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/040f6a7010107718.png" alt=""><p>Article · llama.cpp. CUDA: use q4_0 and q8_0 K/V in the tile kernel ( #31234 ) CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Se</p>]]></description>
-</item>
-<item>
-<title>dev-master: perf(llama-cpp): copy greedy token IDs on CUDA SM120</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-14T14:08:43Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Avoid transferring full logit rows when four to eight independent requests need only the greedy ID. Require the existing fast sampler and a single CUDA device with the measured vocabulary size. Reject mixed batches and active drafts. Copy full logits before the graph can be reuse</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13265</title>
@@ -103,11 +117,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · n8n. 3.5.8 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47197 ) ( 52e01e4 ) core: Let the verified Brave Search package install again ( #47296 ) ( 3102bfe )</p>]]></description>
 </item>
 <item>
-<title>beta</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
-<pubDate>2026-12-14T08:20:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.6.3 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47196 ) ( d9a97c9 ) core: Let the verified Brave Search package install again ( #47297 ) ( 3b4b535 ) Custom Model Endpoint Node: Show the node in search and evalua</p>]]></description>
+<title>b13269: CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13269</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13269</guid>
+<pubDate>2026-12-14T08:09:00Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b57846d39c7f27cf.png" alt=""><p>Article · llama.cpp. The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real shapes. Take the SIMT tiling there too, with the same reduction threshol</p>]]></description>
 </item>
 <item>
 <title>n8n@1.123.108</title>
@@ -41207,6 +41221,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -42752,13 +42773,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
