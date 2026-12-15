@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "dev-master: perf(llama-cpp): prefer resident experts to automatic MTP",
-      "summary": "LocalAI detects a draft head before the backend knows whether the experts fit. On Qwen4 Q8_0 that can rule out the device cache and leave expert weights on disk. Mark heads detected during this load. Probe the fit on a copy with plain decode output limits, and reuse it only when ",
+      "title": "dev-master",
+      "summary": "chore: ⬆️ Update antirez/ds4 to `99548747f7f05032182c660a87fd…",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-14T19:20:17Z",
+      "published": "2026-12-14T22:05:30Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · llama.cpp",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -107332,11 +107332,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
       "title": "llama.cpp b13298",
-      "summary": "models: qwen35/qwen35moe: move inp_out_ids crop before wo in last lay…",
+      "summary": "models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer ( #34046 ) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, m",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-14T18:11:04Z",
+      "published": "2026-12-15T00:02:35Z",
       "added_at": "2026-12-14T19:02:55Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/db5caf1ab1be273b.png",
@@ -107394,6 +107394,23 @@
       "video": "",
       "categories": [
         "homelab",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+      "title": "b13299: ggml-hrx : add elementwise ops, CONCAT and PAD (#34243)",
+      "summary": "ggml-hrx : add elementwise ops, CONCAT and PAD Add F32 ADD, SUB, MUL, DIV, SCALE, UNARY, SWIGLU, CONCAT and PAD kernels to the HRX backend, tests for the PAD perf shapes and the HRX column of the ops table. ggml-hrx : share the launch helpers and check the launch limits Move ggml",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-14T18:20:01Z",
+      "added_at": "2026-12-15T00:03:00Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/2ba756c1403aac45.png",
+      "video": "",
+      "categories": [
+        "local-models",
         "releases"
       ]
     }

@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T13:32:47Z</lastBuildDate>
 <item>
+<title>llama.cpp b13298</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13298</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13298</guid>
+<pubDate>2026-12-15T00:02:35Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db5caf1ab1be273b.png" alt=""><p>Article · llama.cpp. models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer ( #34046 ) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, m</p>]]></description>
+</item>
+<item>
 <title>ComfyUI v0.49.0</title>
 <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</link>
 <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</guid>
@@ -19,18 +26,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ee777c43e98c8e24.png" alt=""><p>Article · Immich. chore: version v4.0.0-rc.2</p>]]></description>
 </item>
 <item>
+<title>dev-master</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-14T22:05:30Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. chore: ⬆️ Update antirez/ds4 to `99548747f7f05032182c660a87fd…</p>]]></description>
+</item>
+<item>
 <title>Ollama v0.40.23</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0</guid>
 <pubDate>2026-12-14T20:48:44Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0bc13771c62be150.png" alt=""><p>Article · Ollama. What&#x27;s Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #1621</p>]]></description>
-</item>
-<item>
-<title>dev-master: perf(llama-cpp): prefer resident experts to automatic MTP</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-14T19:20:17Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. LocalAI detects a draft head before the backend knows whether the experts fit. On Qwen4 Q8_0 that can rule out the device cache and leave expert weights on disk. Mark heads detected during this load. Probe the fit on a copy with plain decode output limits, and reuse it only when</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13269</title>
@@ -40,11 +47,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b57846d39c7f27cf.png" alt=""><p>Article · llama.cpp. CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA ( #34625 ) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13298</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13298</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13298</guid>
-<pubDate>2026-12-14T18:11:04Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db5caf1ab1be273b.png" alt=""><p>Article · llama.cpp. models: qwen35/qwen35moe: move inp_out_ids crop before wo in last lay…</p>]]></description>
+<title>b13299: ggml-hrx : add elementwise ops, CONCAT and PAD (#34243)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13299</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13299</guid>
+<pubDate>2026-12-14T18:20:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2ba756c1403aac45.png" alt=""><p>Article · llama.cpp. ggml-hrx : add elementwise ops, CONCAT and PAD Add F32 ADD, SUB, MUL, DIV, SCALE, UNARY, SWIGLU, CONCAT and PAD kernels to the HRX backend, tests for the PAD perf shapes and the HRX column of the ops table. ggml-hrx : share the launch helpers and check the launch limits Move ggml</p>]]></description>
 </item>
 <item>
 <title>How to Set Up CrowdSec on Debian and Verify It Reads Your Logs</title>
@@ -3222,7 +3229,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
