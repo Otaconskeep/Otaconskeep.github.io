@@ -3,7 +3,7 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-14T13:32:47Z</lastBuildDate>
+<lastBuildDate>2026-12-15T01:45:07Z</lastBuildDate>
 <item>
 <title>ComfyUI v0.49.0</title>
 <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</link>
@@ -61,6 +61,27 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ee777c43e98c8e24.png" alt=""><p>Article · Immich. chore: version v4.0.0-rc.2</p>]]></description>
 </item>
 <item>
+<title>b13309: ggml-zendnn : fix build (#34245)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13309</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13309</guid>
+<pubDate>2026-12-14T21:02:20Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a2833452d800df26.png" alt=""><p>Article · llama.cpp. Fix ZenDNN build The row mappings do not match the type of the expert count, and that causes a compilation error. Prefer aligning mmid mapping with CPU backend</p>]]></description>
+</item>
+<item>
+<title>b13308: HIP: staged uploads for mmapped weights (#33482)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13308</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13308</guid>
+<pubDate>2026-12-14T21:01:29Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a21dc10c2bba5b69.png" alt=""><p>Article · llama.cpp. HIP: staged uploads for mmapped weights HIP: tune staged upload chunk size to 1 MiB HIP: cache staged upload stream and host buffer in buffer context Move code</p>]]></description>
+</item>
+<item>
+<title>b13307: ggml-hip : fix LLVM 21 segfault in gated-delta-net-mma (#34354)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13307</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13307</guid>
+<pubDate>2026-12-14T21:00:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/91ee723a190c69bc.png" alt=""><p>Article · llama.cpp. Assisted-by: Gemini 4 Hydrogen</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13306</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13306</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13306</guid>
@@ -94,6 +115,13 @@
 <guid isPermaLink="true">https://fossfeed.com/noted/crowdsec-debian</guid>
 <pubDate>Mon, 14 Dec 2026 17:30:19 GMT</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/26e8b6c25713ea36.jpg" alt=""><p>Article · noted.lol. Install the CrowdSec Security Engine on Debian, connect an Nginx access log, and verify that it is being read before you turn on blocking.</p>]]></description>
+</item>
+<item>
+<title>DeepSeek-V4.1-Flash-1214 · Hugging Face</title>
+<link>https://lemmus.org/post/27657044</link>
+<guid isPermaLink="true">https://lemmus.org/post/27657044</guid>
+<pubDate>Mon, 14 Dec 2026 16:24:11 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>n8n@3.6.4</title>
@@ -41298,6 +41326,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -42843,13 +42878,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
