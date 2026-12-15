@@ -108012,14 +108012,48 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13333",
       "title": "llama.cpp b13333",
-      "summary": "sycl : fix sigmoid, hardsigmoid, silu, hardswish in test-backend-ops …",
+      "summary": "sycl : fix sigmoid, hardsigmoid, silu, hardswish in test-backend-ops ( #34459 ) Eliminate excessive casting of types, and repeated rounding for sigmoid, hardsigmoid. Unify sigmoid, hardsigmoid, silu, and hardswish, consistent usage of static_cast rather than C-style casting Simpl",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-15T08:36:31Z",
+      "published": "2026-12-15T14:37:01Z",
       "added_at": "2026-12-15T14:33:01Z",
       "image": "https://opengraph.githubassets.com/af988ef6d576a62c96d4a54faa0a5022f14a071f6ddc6a15aa2021f72373d86e/ggml-org/llama.cpp/releases/tag/b13333",
       "file": "media/bad85da49e046b14.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13335",
+      "title": "llama.cpp b13335",
+      "summary": "metal : fix the FA kv_rows gather for head sizes that are not multipl…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-15T09:30:54Z",
+      "added_at": "2026-12-15T15:02:57Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/1f4eb9aa6b7af4dd.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13334",
+      "title": "llama.cpp b13334",
+      "summary": "spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones ( #34340 ) spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones spec : keep the sampled DSpark readback as on master Co-authored-by: pran",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-15T14:57:03Z",
+      "added_at": "2026-12-15T15:02:57Z",
+      "image": "https://opengraph.githubassets.com/536c27afe0e3f35c557156800675c073cab75d8f29ff65994310074c73fec79d/ggml-org/llama.cpp/releases/tag/b13334",
+      "file": "media/5c11d887dad86742.png",
       "video": "",
       "categories": [
         "local-models",
