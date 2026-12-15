@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-15T13:45:52Z</lastBuildDate>
 <item>
+<title>llama.cpp b13335</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13335</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13335</guid>
+<pubDate>2026-12-15T15:15:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1f4eb9aa6b7af4dd.png" alt=""><p>Article · llama.cpp. metal : fix the FA kv_rows gather for head sizes that are not multiples of 16 ( #34789 ) The kv_rows gather kernel copied each K/V row in chunks of 4 x T4 over the flat (head, dim) space. A chunk that spanned a head boundary copied only the elements of the first head and the next</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13334</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13334</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13334</guid>
@@ -47,6 +54,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cb0261941a04eb5c.png" alt=""><p>Article · llama.cpp. rpc : add a single-op SUPPORTS_OP command ( #34414 ) rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the serv</p>]]></description>
 </item>
 <item>
+<title>llama.cpp b13338</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13338</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13338</guid>
+<pubDate>2026-12-15T10:48:58Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/10b257afc628327a.png" alt=""><p>Article · llama.cpp. llama : share the compute buffers of a draft context with its target …</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13327</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13327</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13327</guid>
@@ -59,13 +73,6 @@
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
 <pubDate>2026-12-15T09:42:56Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. With paged serving, a restore from the disk prompt cache read the whole file during admission, so every other stream stopped until the read ended. The files are large (3.4 GiB for 128K tokens of Qwen4-35B-A3B). Read the file on a reader thread when another slot is generating. The</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b13335</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13335</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13335</guid>
-<pubDate>2026-12-15T09:30:54Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1f4eb9aa6b7af4dd.png" alt=""><p>Article · llama.cpp. metal : fix the FA kv_rows gather for head sizes that are not multipl…</p>]]></description>
 </item>
 <item>
 <title>stable</title>
@@ -227,6 +234,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13298</guid>
 <pubDate>2026-12-15T00:02:35Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db5caf1ab1be273b.png" alt=""><p>Article · llama.cpp. models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer ( #34046 ) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, m</p>]]></description>
+</item>
+<item>
+<title>Securing a bright future for WLED</title>
+<link>https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/</link>
+<guid isPermaLink="true">https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/</guid>
+<pubDate>2026-12-15T00:00:01+00:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2de67e32f0d230f8.webp" alt=""><p>Article · Home Assistant. When Christian Schwinne wanted to control his LED strips from his phone back in 2016, he couldn’t find the software to do it, so he built it himself. It’s a story that strikes a chord with me. A few years earlier, I’d started Home Assistant in much the same way: to take control o</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13319</title>
@@ -42047,6 +42061,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8091748903d9c0d9.png" alt=""><p>Article · KoboldCpp. dont exclude toolcall prose prefix</p>]]></description>
 </item>
 <item>
+<title>Get ready to start building: The ESPHome Starter Kit is here!</title>
+<link>https://esphome.io/blog/2026/08/12/the-esphome-starter-kit-is-here/</link>
+<guid isPermaLink="true">https://esphome.io/blog/2026/08/12/the-esphome-starter-kit-is-here/</guid>
+<pubDate>2026-09-24T07:36:22-07:00</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/18.png" alt=""><p>Article · Home Assistant. Back in April during State of the Open Home 2026, we gave you a sneak peek of ESPHome’s very first official product… And after months of hard work alongside the community, the ESPHome Starter Kit is here! 🎉</p>]]></description>
+</item>
+<item>
 <title>Romm - Self-Hosted ROM Manager with EmulatorJS Baked In</title>
 <link>https://noted.lol/romm/</link>
 <guid isPermaLink="true">https://noted.lol/romm/</guid>
@@ -42124,6 +42145,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11.png" alt=""><p>Article · ComfyUI. ComfyUI v0.37.2</p>]]></description>
 </item>
 <item>
+<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
+<link>https://chatoss.ai</link>
+<guid isPermaLink="true">https://chatoss.ai</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
+</item>
+<item>
 <title>Compare 12 self-hosted Deep Research systems: GPT Researcher, Onyx, Open WebUI, Khoj, Vane and more. Architectures, local LLM, RAG, licenses.</title>
 <link>https://techhub.social/@ros/117325481287155039</link>
 <guid isPermaLink="true">https://techhub.social/@ros/117325481287155039</guid>
@@ -42164,6 +42192,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b11157</guid>
 <pubDate>2026-09-24T07:26:37-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19.png" alt=""><p>Article · llama.cpp. cuda : add conv3d with implicit GEMM ( #29137</p>]]></description>
+</item>
+<item>
+<title>Setting up OpenCode with Ollama and sbx on Mac</title>
+<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
+<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
+<pubDate>2026-09-24T07:26:37-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>The &quot;Alignment Tax&quot; is ruining agentic workflows. Anyone else noticing &quot;Complexity Theater&quot; in recent models?</title>
@@ -42276,6 +42311,13 @@
 <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.11.3</guid>
 <pubDate>2026-09-23T11:17:55-07:00</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/2a7a5d91c231c387.png" alt=""><p>Article · Open WebUI. Added ♿ Accessibility mode reaches the menus. Accessibility mode now marks the menu entry you are pointing at and the model already chosen with a stronger background, across the dropdown menus, their submenus, and the model picker together with its filter and compare controls, so</p>]]></description>
+</item>
+<item>
+<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
+<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
+<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
+<pubDate>2026-09-23T11:17:55-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>ComfyUI v0.36.0</title>
@@ -42607,13 +42649,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6b9f6afd22cde4a8.png" alt=""><p>Article · Immich. This patch release addresses various bugs, including: An issue with connection pool exhaustion during sync Problems with the new search modal Not seeing partner shared assets on people page Person merge not working for two named people ... and more. See the full list below. What&#x27;</p>]]></description>
 </item>
 <item>
-<title>Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama</title>
-<link>https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</link>
-<guid isPermaLink="true">https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/</guid>
-<pubDate>Mon, 14 Sep 2026 13:59:09 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>vLLM v0.29.1rc0</title>
 <link>https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</link>
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/v0.29.1rc0</guid>
@@ -42640,13 +42675,6 @@
 <guid isPermaLink="true">https://github.com/vllm-project/vllm/releases/tag/proto-v0.1.0</guid>
 <pubDate>2026-09-11T08:30:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/47805f91d098078f.png" alt=""><p>Article · vLLM. vllm-proto 0.1.0</p>]]></description>
-</item>
-<item>
-<title>Setting up OpenCode with Ollama and sbx on Mac</title>
-<link>https://tensorsandtokens.com/posts/opencode-ollama/</link>
-<guid isPermaLink="true">https://tensorsandtokens.com/posts/opencode-ollama/</guid>
-<pubDate>Fri, 11 Sep 2026 00:45:26 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>vLLM v0.29.0</title>
@@ -42971,13 +42999,6 @@
 <description><![CDATA[Reddit · r/comfyui. I&#x27;ve come to the realization that my life is busy enough that we could use at least one more moderator on this subreddit. Please consider this a formal request for nominations. Rather than just picking someone myself, I’d like input from the community. If there’s someone here who]]></description>
 </item>
 <item>
-<title>Show HN: ChatOSS – A Codex alternative for Open Source AI built on Ollama</title>
-<link>https://chatoss.ai</link>
-<guid isPermaLink="true">https://chatoss.ai</guid>
-<pubDate>Tue, 18 Aug 2026 20:42:19 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. ChatOSS is built on Ollama. If you use Ollama, ChatOSS local works out of the box. ChatOSS is a GUI desktop app that has multiple agentic coding apps and a kanban board integrated into coding sessions. There&#x27;s also a simple way to create your own AI powered apps that can run insi]]></description>
-</item>
-<item>
 <title>Self hosted email continues to steeply decline</title>
 <link>https://labs.ripe.net/author/artem-berezin/two-providers-a-stubborn-plateau-and-a-very-long-tail-email-in-the-tranco-top-1m/</link>
 <guid isPermaLink="true">https://labs.ripe.net/author/artem-berezin/two-providers-a-stubborn-plateau-and-a-very-long-tail-email-in-the-tranco-top-1m/</guid>
@@ -43053,13 +43074,6 @@
 <guid isPermaLink="true">https://llama.app</guid>
 <pubDate>Wed, 12 Aug 2026 04:51:59 +0000</pubDate>
 <description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
-</item>
-<item>
-<title>Get ready to start building: The ESPHome Starter Kit is here!</title>
-<link>https://esphome.io/blog/2026/08/12/the-esphome-starter-kit-is-here/</link>
-<guid isPermaLink="true">https://esphome.io/blog/2026/08/12/the-esphome-starter-kit-is-here/</guid>
-<pubDate>2026-08-12T00:00:01+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/18.png" alt=""><p>Article · Home Assistant. Back in April during State of the Open Home 2026, we gave you a sneak peek of ESPHome’s very first official product… And after months of hard work alongside the community, the ESPHome Starter Kit is here! 🎉</p>]]></description>
 </item>
 <item>
 <title>Apple Silicon and macOS VMs: Faster LLM Inference with llama.cpp</title>
