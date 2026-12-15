@@ -26,6 +26,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1f4eb9aa6b7af4dd.png" alt=""><p>Article · llama.cpp. metal : fix the FA kv_rows gather for head sizes that are not multiples of 16 ( #34789 ) The kv_rows gather kernel copied each K/V row in chunks of 4 x T4 over the flat (head, dim) space. A chunk that spanned a head boundary copied only the elements of the first head and the next</p>]]></description>
 </item>
 <item>
+<title>dev-master</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-15T15:12:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Revert &quot;ci(backends): diff a master push against the last run that se…</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13334</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13334</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13334</guid>
@@ -80,13 +87,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13327</guid>
 <pubDate>2026-12-15T10:34:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/202cddc09292039d.png" alt=""><p>Article · llama.cpp. opencl : do not infer is_causal in ggml_cl_flash_attn_prefill_bin ( #34756 ) Assisted-by: Antigravity Website:</p>]]></description>
-</item>
-<item>
-<title>dev-master: perf(llama-cpp): read disk prompt restores off the server loop</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-15T09:42:56Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. With paged serving, a restore from the disk prompt cache read the whole file during admission, so every other stream stopped until the read ended. The files are large (3.4 GiB for 128K tokens of Qwen4-35B-A3B). Read the file on a reader thread when another slot is generating. The</p>]]></description>
 </item>
 <item>
 <title>stable</title>
