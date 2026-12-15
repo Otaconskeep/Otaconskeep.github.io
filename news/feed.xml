@@ -5,10 +5,24 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-14T13:32:47Z</lastBuildDate>
 <item>
+<title>llama.cpp b13304</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13304</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13304</guid>
+<pubDate>2026-12-15T00:50:37Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f439b75878054c29.png" alt=""><p>Article · llama.cpp. vulkan: add n-first quantized matmul for faster AMD GCN prompt processing ( #34197 ) vulkan: add n-first matmul mode for AMD GCN fix larger ubatch, tune quants remove unnecessary check Website:</p>]]></description>
+</item>
+<item>
+<title>Paperless-ngx v3.6.1</title>
+<link>https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.1</link>
+<guid isPermaLink="true">https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.1</guid>
+<pubDate>2026-12-15T00:49:21Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e9f7ae8feaa74d85.png" alt=""><p>Article · Paperless-ngx. Article from Paperless-ngx.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13302</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13302</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13302</guid>
-<pubDate>2026-12-15T00:32:55Z</pubDate>
+<pubDate>2026-12-15T00:34:25Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/32f1f876a535a1c0.png" alt=""><p>Article · llama.cpp. cuda : compute the hc_pre weights inside the hc_pre kernel ( #34207 ) When the MUL -&gt; ADD -&gt; SIGMOID -&gt; SCALE weights chain feeds only DSV4_HC_PRE, the hc_pre kernel now computes the weights itself, so the dsv4_hc_weights launch for that chain goes away. F32 only, like the weight</p>]]></description>
 </item>
 <item>
@@ -47,11 +61,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. chore: ⬆️ Update antirez/ds4 to `99548747f7f05032182c660a87fd…</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13304</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13304</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13304</guid>
-<pubDate>2026-12-14T20:58:05Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f439b75878054c29.png" alt=""><p>Article · llama.cpp. vulkan: add n-first quantized matmul for faster AMD GCN prompt proces…</p>]]></description>
+<title>llama.cpp b13306</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13306</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13306</guid>
+<pubDate>2026-12-14T20:58:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bc7c631bc14b9547.png" alt=""><p>Article · llama.cpp. vulkan : use LOAD_VEC_A=8 with packed16 dequant for IQ3_S and IQ3_XXS…</p>]]></description>
+</item>
+<item>
+<title>b13305: vulkan: support the internal op ggml_internal_top_k_rows (#34421)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13305</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13305</guid>
+<pubDate>2026-12-14T20:58:24Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5345e7ccc489670b.png" alt=""><p>Article · llama.cpp. vulkan: support the internal op ggml_internal_top_k_rows This lets qwen4exp QSA use flash attention over K/V row lists on Vulkan instead of the n_kv-wide top-k mask. The ungrouped path (one row per list) ranks each row&#x27;s picks by a 32-bit key of the pick and its index in shared m</p>]]></description>
 </item>
 <item>
 <title>Ollama v0.40.23</title>
