@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -108264,12 +108264,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356",
-      "title": "b13356: ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)",
-      "summary": "ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does",
+      "title": "llama.cpp b13356",
+      "summary": "ci : split SpacemiT cross-build workflow and enable PR triggers ( #34763 ) ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request p",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-15T16:35:09Z",
+      "published": "2026-12-15T22:48:50Z",
       "added_at": "2026-12-15T22:33:11Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/5df3271a9d94a9eb.png",
@@ -108290,6 +108290,40 @@
       "added_at": "2026-12-15T22:33:11Z",
       "image": "https://opengraph.githubassets.com/9b1109267ad8fee3596e171790e55ac27afa3b586ae51485d72513ceb8364445/ggml-org/llama.cpp/releases/tag/b13355",
       "file": "media/124ed1fe3629966e.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+      "title": "b13358: mtmd : cast F32 K/V to F16 before attention permutation (#34737)",
+      "summary": "mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-15T18:41:39Z",
+      "added_at": "2026-12-15T23:03:11Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/7ddb10f81801ee61.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
+      "title": "b13357: cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)",
+      "summary": "Signed-off-by: ynankani ynankani@nvidia.com",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-15T17:16:57Z",
+      "added_at": "2026-12-15T23:03:11Z",
+      "image": "https://opengraph.githubassets.com/0d4916731648fc705b328e38771a56e9d94b2642230e8f92831852db8552a6cf/ggml-org/llama.cpp/releases/tag/b13357",
+      "file": "media/dd67bcd2e1fb9530.png",
       "video": "",
       "categories": [
         "local-models",

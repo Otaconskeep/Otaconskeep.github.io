@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-15T13:45:52Z</lastBuildDate>
 <item>
+<title>llama.cpp b13356</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13356</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13356</guid>
+<pubDate>2026-12-15T22:48:50Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5df3271a9d94a9eb.png" alt=""><p>Article · llama.cpp. ci : split SpacemiT cross-build workflow and enable PR triggers ( #34763 ) ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request p</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13355</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13355</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13355</guid>
@@ -82,6 +89,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/10b257afc628327a.png" alt=""><p>Article · llama.cpp. llama : share the compute buffers of a draft context with its target ( #34202 ) ggml : let backend schedulers share their compute buffers ggml_backend_sched_share_buffers() allocates the graphs of a scheduler in the compute buffers of another one. Each scheduler keeps its own gra</p>]]></description>
 </item>
 <item>
+<title>b13358: mtmd : cast F32 K/V to F16 before attention permutation (#34737)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13358</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13358</guid>
+<pubDate>2026-12-15T18:41:39Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7ddb10f81801ee61.png" alt=""><p>Article · llama.cpp. mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex</p>]]></description>
+</item>
+<item>
 <title>RDM – Self-Hosted Magazine and Comic Discovery</title>
 <link>https://fossfeed.com/noted/rdm-magazine-comic-discovery</link>
 <guid isPermaLink="true">https://fossfeed.com/noted/rdm-magazine-comic-discovery</guid>
@@ -89,18 +103,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7d89f7ac96b9d033.jpg" alt=""><p>Article · noted.lol. Find issues in publisher and public-domain archives, queue the ones you want, and keep magazines and comics in organized folders on your own server.</p>]]></description>
 </item>
 <item>
+<title>b13357: cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13357</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13357</guid>
+<pubDate>2026-12-15T17:16:57Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/dd67bcd2e1fb9530.png" alt=""><p>Article · llama.cpp. Signed-off-by: ynankani ynankani@nvidia.com</p>]]></description>
+</item>
+<item>
 <title>Immich v4.0.0-rc.2</title>
 <link>https://github.com/immich-app/immich/releases/tag/v4.0.0-rc.2</link>
 <guid isPermaLink="true">https://github.com/immich-app/immich/releases/tag/v4.0.0-rc.2</guid>
 <pubDate>2026-12-15T16:49:54Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/ee777c43e98c8e24.png" alt=""><p>Article · Immich. v4.0.0-rc.2 Warning Disclaimer This is a release candidate , not a stable release. It is subject to change and may contain bugs or breaking changes. As always, make sure you have a backup of your database and library before upgrading to this version. Welcome to the third release</p>]]></description>
-</item>
-<item>
-<title>b13356: ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13356</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13356</guid>
-<pubDate>2026-12-15T16:35:09Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5df3271a9d94a9eb.png" alt=""><p>Article · llama.cpp. ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13353</title>
@@ -3593,7 +3607,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
