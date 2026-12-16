@@ -47,6 +47,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3120f5216081c77d.png" alt=""><p>Article · llama.cpp. server : skip the enc-dec GGUF probe when the model path is empty ( #34879 ) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the pro</p>]]></description>
 </item>
 <item>
+<title>LiteLLM v1.108.32</title>
+<link>https://github.com/BerriAI/litellm/releases/tag/v1.108.32</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.32</guid>
+<pubDate>2026-12-16T18:54:18Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9617541ca71f084d.png" alt=""><p>Article · LiteLLM. Merge pull request #59205 from BerriAI/litellm_backport_58891_lts_1_1…</p>]]></description>
+</item>
+<item>
 <title>b13388: sycl: port CUDA&#x27;s Inkling 2 fusions (#34401)</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13388</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13388</guid>
