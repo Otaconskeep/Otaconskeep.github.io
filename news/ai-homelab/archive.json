@@ -108622,12 +108622,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
-      "title": "b13368: llama.cpp : bump version to 1.2.0 (#34894)",
-      "summary": "llama.cpp : bump version to 1.2.0 authors : update",
+      "title": "llama.cpp b13368",
+      "summary": "llama.cpp : bump version to 1.2.0 ( #34894 ) llama.cpp : bump version to 1.2.0 authors : update Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T10:23:06Z",
+      "published": "2026-12-16T10:58:37Z",
       "added_at": "2026-12-16T10:33:14Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/60394056b060cbd3.png",
@@ -108648,6 +108648,40 @@
       "added_at": "2026-12-16T10:33:14Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/1c49b239eec01a9c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "title": "llama.cpp v1.2.0",
+      "summary": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space du",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T10:53:20Z",
+      "added_at": "2026-12-16T11:03:14Z",
+      "image": "https://opengraph.githubassets.com/bc7a4bce805c0aac4e0c5d1dd85d6fe419b48869f1008bab6b06af8efbba7d1d/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "file": "media/b45e142bd3b860c8.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13369",
+      "title": "b13369: vulkan: dispatch the fused snake over an element grid (#34678)",
+      "summary": "vulkan: dispatch the fused snake over an element grid The fused snake kernel dispatched {ne0, ne1, 1} with a local size of 256 along x, which binds the channel count to maxComputeWorkGroupCount[1] and the row length to 256 times maxComputeWorkGroupCount[0]. A tensor past either b",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T10:58:34Z",
+      "added_at": "2026-12-16T11:03:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/e1237a5f68979b1f.png",
       "video": "",
       "categories": [
         "local-models",
