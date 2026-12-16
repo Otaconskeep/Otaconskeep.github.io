@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (df22bde)",
-      "summary": "Commit: df22bde Date: 2026-12-16T12:53:36Z Subject: fix(launcher): retry and resume the server download This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (8dbf18c)",
+      "summary": "Commit: 8dbf18c Date: 2026-12-16T16:15:43Z Subject: fix(addons): type and log install preview refusals ( #13922 ) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T13:12:49Z",
+      "published": "2026-12-16T16:34:57Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -108842,12 +108842,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378",
-      "title": "b13378: tests: read the disk cache log as UTF-8 and order the files (#34907)",
-      "summary": "open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest one depends on the directory order and the wrong file is evicted. ",
+      "title": "llama.cpp b13378",
+      "summary": "tests: read the disk cache log as UTF-8 and order the files ( #34907 ) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the ol",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T13:39:30Z",
+      "published": "2026-12-16T16:43:56Z",
       "added_at": "2026-12-16T16:33:12Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/62cdd330af17428f.png",
@@ -108871,6 +108871,57 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13380",
+      "title": "llama.cpp b13380",
+      "summary": "CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T14:16:08Z",
+      "added_at": "2026-12-16T17:03:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/cbca5d2391bad93b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13379",
+      "title": "b13379: moe-cache : compute the CPU share within the graph (#34267)",
+      "summary": "moe-cache : compute the CPU share within the graph ggml_internal_cache_assign (CUDA) takes the CPU share and a carry tensor, and returns one more plane with the misses left to the host, by the same rule as the host lookup internal ops ggml_internal_host_call and ggml_internal_hos",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T14:10:04Z",
+      "added_at": "2026-12-16T17:03:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/b251b5e5a4e4bdc6.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/immich-app/immich/releases/tag/v3.4.3",
+      "title": "Immich v3.4.3",
+      "summary": "chore: version v3.4.3",
+      "source": "Immich",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T16:21:13Z",
+      "added_at": "2026-12-16T17:03:26Z",
+      "image": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd",
+      "file": "media/d9a21fca637081bd.png",
+      "video": "",
+      "categories": [
+        "homelab",
         "releases"
       ]
     }

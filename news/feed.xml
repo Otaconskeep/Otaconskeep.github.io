@@ -5,11 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T13:34:30Z</lastBuildDate>
 <item>
+<title>llama.cpp b13378</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13378</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13378</guid>
+<pubDate>2026-12-16T16:43:56Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/62cdd330af17428f.png" alt=""><p>Article · llama.cpp. tests: read the disk cache log as UTF-8 and order the files ( #34907 ) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the ol</p>]]></description>
+</item>
+<item>
+<title>Development build (8dbf18c)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-16T16:34:57Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 8dbf18c Date: 2026-12-16T16:15:43Z Subject: fix(addons): type and log install preview refusals ( #13922 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13377</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13377</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13377</guid>
 <pubDate>2026-12-16T16:28:45Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/844a025c67c5aa63.png" alt=""><p>Article · llama.cpp. server : fix stringop-overflow warning in d1_number_groups ( #34908 ) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. Website:</p>]]></description>
+</item>
+<item>
+<title>Immich v3.4.3</title>
+<link>https://github.com/immich-app/immich/releases/tag/v3.4.3</link>
+<guid isPermaLink="true">https://github.com/immich-app/immich/releases/tag/v3.4.3</guid>
+<pubDate>2026-12-16T16:21:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d9a21fca637081bd.png" alt=""><p>Article · Immich. chore: version v3.4.3</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13375</title>
@@ -26,11 +47,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/92f91bf9f67736f7.jpg" alt=""><p>Article · noted.lol. Karakeep accepted 48 bookmarks in less than a second. The saved pages took 3 minutes 37 seconds. Here’s how to set it up and check what you can actually open offline.</p>]]></description>
 </item>
 <item>
-<title>b13378: tests: read the disk cache log as UTF-8 and order the files (#34907)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13378</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13378</guid>
-<pubDate>2026-12-16T13:39:30Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/62cdd330af17428f.png" alt=""><p>Article · llama.cpp. open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest one depends on the directory order and the wrong file is evicted.</p>]]></description>
+<title>llama.cpp b13380</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13380</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13380</guid>
+<pubDate>2026-12-16T14:16:08Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbca5d2391bad93b.png" alt=""><p>Article · llama.cpp. CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…</p>]]></description>
+</item>
+<item>
+<title>b13379: moe-cache : compute the CPU share within the graph (#34267)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13379</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13379</guid>
+<pubDate>2026-12-16T14:10:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b251b5e5a4e4bdc6.png" alt=""><p>Article · llama.cpp. moe-cache : compute the CPU share within the graph ggml_internal_cache_assign (CUDA) takes the CPU share and a carry tensor, and returns one more plane with the misses left to the host, by the same rule as the host lookup internal ops ggml_internal_host_call and ggml_internal_hos</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13373</title>
@@ -45,13 +73,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13376</guid>
 <pubDate>2026-12-16T13:13:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5c981e150ce4800c.png" alt=""><p>Article · llama.cpp. server : typed answers and request options of d1-2B and d1-Omni-2B (#…</p>]]></description>
-</item>
-<item>
-<title>Development build (df22bde)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-16T13:12:49Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: df22bde Date: 2026-12-16T12:53:36Z Subject: fix(launcher): retry and resume the server download This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>Every AI agent seems to show up in a costume, like a cute icon, a friendly name, maybe a fuzzy animal. Underneath it&#x27;s a model in a harness. A goal, some</title>
