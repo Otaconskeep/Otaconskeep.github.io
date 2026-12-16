@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T04:06:06Z</lastBuildDate>
 <item>
+<title>llama.cpp b13370</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13370</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13370</guid>
+<pubDate>2026-12-16T12:13:20Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/603921292cbc3166.png" alt=""><p>Article · llama.cpp. moe-cache : deduplicate physical expert banks across looped MoE layers ( #33130 ) moe-cache : deduplicate physical expert banks across looped MoE layers Rebase of #33130 onto master after #33256 and #33963 . The ggml-backend.cpp split-copy work and the test-backend-sched cases ar</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13369</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13369</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13369</guid>
@@ -12,11 +19,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e1237a5f68979b1f.png" alt=""><p>Article · llama.cpp. vulkan: dispatch the fused snake over an element grid ( #34678 ) vulkan: dispatch the fused snake over an element grid The fused snake kernel dispatched {ne0, ne1, 1} with a local size of 256 along x, which binds the channel count to maxComputeWorkGroupCount[1] and the row length</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13370</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13370</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13370</guid>
-<pubDate>2026-12-16T11:13:17Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/603921292cbc3166.png" alt=""><p>Article · llama.cpp. moe-cache : deduplicate physical expert banks across looped MoE layer…</p>]]></description>
+<title>b13372: server: implement disk cache (#32303)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13372</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13372</guid>
+<pubDate>2026-12-16T11:32:56Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/56c2e88837f6d470.png" alt=""><p>Article · llama.cpp. server: implement disk cache server : skip short prompts and limit checkpoints in the disk cache Assisted-by: GPT-6.3 Astra server : validate disk cache files and count skipped saves server : separate disk cache entries by draft context server : evict disk cache entries only afte</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13368</title>
@@ -152,13 +159,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5b42a8b2a43004a3.png" alt=""><p>Article · llama.cpp. cuda : fuse a BF16 residual into MMVQ/MMVF ( #33381 ) cuda : fuse a BF16 residual into MMVQ/MMVF cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res Website:</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13360</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13360</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13360</guid>
-<pubDate>2026-12-16T04:39:39Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/88e43fb9a8965ba6.png" alt=""><p>Article · llama.cpp. sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core ( #32733 ) Co-authored-by: cwriter cwriter@localhost Website:</p>]]></description>
-</item>
-<item>
 <title>v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1</guid>
@@ -171,6 +171,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13359</guid>
 <pubDate>2026-12-16T04:04:54Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbe05872caa479f9.png" alt=""><p>Article · llama.cpp. sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \n\nAssisted-by: Claude Fable 5.2 (</p>]]></description>
+</item>
+<item>
+<title>b13360: sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core (#32733)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13360</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13360</guid>
+<pubDate>2026-12-16T03:16:18Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/88e43fb9a8965ba6.png" alt=""><p>Article · llama.cpp. Co-authored-by: cwriter cwriter@localhost</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13358</title>
