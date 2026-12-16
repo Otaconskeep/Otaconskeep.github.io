@@ -108572,11 +108572,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
       "title": "llama.cpp b13364",
-      "summary": "vulkan : stage K/V in shared memory for scalar flash attention on Hon…",
+      "summary": "vulkan : stage K/V in shared memory for scalar flash attention on Honeykrisp ( #34428 ) Apple GPUs on Asahi Linux (Honeykrisp) only offer 8x8x8 cooperative matrices, so flash attention takes the scalar path. With row_split 4 (head size above 64, at least 4 rows) that path is limi",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T09:08:33Z",
+      "published": "2026-12-16T10:25:25Z",
       "added_at": "2026-12-16T10:03:17Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/f06a9893f884f7bf.png",
@@ -108593,7 +108593,7 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T10:01:33Z",
+      "published": "2026-12-16T10:05:33Z",
       "added_at": "2026-12-16T10:03:17Z",
       "image": "https://opengraph.githubassets.com/bd253540fd680e886e6b938f9f740df3328308adb34637fa5138cebd4dd3b83e/ggml-org/llama.cpp/releases/tag/b13363",
       "file": "media/549a4c03c08dd547.png",
@@ -108617,6 +108617,40 @@
       "video": "",
       "categories": [
         "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
+      "title": "b13368: llama.cpp : bump version to 1.2.0 (#34894)",
+      "summary": "llama.cpp : bump version to 1.2.0 authors : update",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T10:23:06Z",
+      "added_at": "2026-12-16T10:33:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/60394056b060cbd3.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13367",
+      "title": "llama.cpp b13367",
+      "summary": "Article from llama.cpp.",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T10:03:30Z",
+      "added_at": "2026-12-16T10:33:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/1c49b239eec01a9c.png",
+      "video": "",
+      "categories": [
+        "local-models",
         "releases"
       ]
     }
