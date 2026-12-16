@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T13:34:30Z</lastBuildDate>
 <item>
+<title>llama.cpp b13385</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13385</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13385</guid>
+<pubDate>2026-12-16T18:59:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3120f5216081c77d.png" alt=""><p>Article · llama.cpp. server : skip the enc-dec GGUF probe when the model path is empty ( #34879 ) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the pro</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13382</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13382</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13382</guid>
@@ -33,11 +40,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d9a21fca637081bd.png" alt=""><p>Article · Immich. A critical CVE that allows RCE through exiftool when uploading files has been fixed. We urge people to update quickly. What&#x27;s Changed 🐛 Bug fixes fix: prometheus exporter listening by @danieldietzler in #33480 fix(server): ignore exiftool json tags by @jrasm91 in #34126 Full Chan</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13385</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13385</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13385</guid>
-<pubDate>2026-12-16T16:56:37Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3120f5216081c77d.png" alt=""><p>Article · llama.cpp. server : skip the enc-dec GGUF probe when the model path is empty ( #3 …</p>]]></description>
+<title>b13386: llama: no_realloc for all decision models (#34579)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13386</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13386</guid>
+<pubDate>2026-12-16T17:24:09Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1f3ef87b0abd6cb0.png" alt=""><p>Article · llama.cpp. llama: no_realloc for all decision models also test audio mention test in skill llama: only pin mixed embd to CPU if GET_ROWS runs there, fix python lint fix type check in server-test-decision.py</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13378</title>

@@ -108979,11 +108979,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13385",
       "title": "llama.cpp b13385",
-      "summary": "server : skip the enc-dec GGUF probe when the model path is empty ( #3 …",
+      "summary": "server : skip the enc-dec GGUF probe when the model path is empty ( #34879 ) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the pro",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T16:56:37Z",
+      "published": "2026-12-16T18:59:14Z",
       "added_at": "2026-12-16T18:33:22Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/3120f5216081c77d.png",
@@ -109007,6 +109007,23 @@
       "video": "",
       "categories": [
         "homelab",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13386",
+      "title": "b13386: llama: no_realloc for all decision models (#34579)",
+      "summary": "llama: no_realloc for all decision models also test audio mention test in skill llama: only pin mixed embd to CPU if GET_ROWS runs there, fix python lint fix type check in server-test-decision.py",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T17:24:09Z",
+      "added_at": "2026-12-16T19:03:22Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/1f3ef87b0abd6cb0.png",
+      "video": "",
+      "categories": [
+        "local-models",
         "releases"
       ]
     }
