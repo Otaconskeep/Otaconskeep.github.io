@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (14011a3)",
-      "summary": "Commit: 14011a3 Date: 2026-12-16T09:06:13Z Subject: chore: ⬆️ Update antirez/ds4 to e8f808e6b85d137d55b285f9905134b4a1891080 ( #13910 ) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (093ee9d)",
+      "summary": "Commit: 093ee9d Date: 2026-12-16T09:41:18Z Subject: perf(chats): ask the MCP servers side by side, with a time limit This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T09:22:07Z",
+      "published": "2026-12-16T10:02:08Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99454,17 +99454,16 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.13 (2026-12-16) Bug Fixes core: Keep a waiting sub-workflow's binary data readable ( #47711 ) ( 36c7f53 ) core: Restore OS package detection in the standard Alpine image ( #47764 ) ( 23e6b19 ) core: Stop parsing request input at the first type error ( #47733 ) ( d8a4974 )",
+      "summary": "2.50.14 (2026-12-16)",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T08:23:16Z",
+      "published": "2026-12-16T09:39:20Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
       "video": "",
       "categories": [
-        "local-models",
         "home-automation",
         "releases"
       ]
@@ -108453,11 +108452,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
       "title": "llama.cpp b13362",
-      "summary": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUD…",
+      "summary": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ( #34215 ) ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check, asse",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T05:17:11Z",
+      "published": "2026-12-16T09:49:50Z",
       "added_at": "2026-12-16T06:03:06Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/4dc660a9a705df8c.png",
@@ -108564,6 +108563,57 @@
       "added_at": "2026-12-16T09:03:19Z",
       "image": "https://opengraph.githubassets.com/7e37c9cba2111b78dcb1cf072c8cb2b5162d845e9d13f61e6bc22035ac81a4fb/n8n-io/n8n/releases/tag/n8n%401.123.110",
       "file": "media/e4f10b13bb7d94c1.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
+      "title": "llama.cpp b13364",
+      "summary": "vulkan : stage K/V in shared memory for scalar flash attention on Hon…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T09:08:33Z",
+      "added_at": "2026-12-16T10:03:17Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/f06a9893f884f7bf.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13363",
+      "title": "llama.cpp b13363",
+      "summary": "metal : support BF16 dst_type for im2col ( #34283 ) Instantiate kernel_im2col/kernel_im2col_ext with bfloat (guarded by GGML_METAL_HAS_BF16) and accept GGML_TYPE_BF16 in supports_op and the pipeline assert. Add a CPU BF16 reference so test-backend-ops can compare, plus BF16 dst t",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T10:01:33Z",
+      "added_at": "2026-12-16T10:03:17Z",
+      "image": "https://opengraph.githubassets.com/bd253540fd680e886e6b938f9f740df3328308adb34637fa5138cebd4dd3b83e/ggml-org/llama.cpp/releases/tag/b13363",
+      "file": "media/549a4c03c08dd547.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.14",
+      "title": "n8n@2.50.14",
+      "summary": "2.50.14 (2026-12-16)",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T09:40:17Z",
+      "added_at": "2026-12-16T10:03:46Z",
+      "image": "https://opengraph.githubassets.com/01d00e8f758b67b6ee25ee15a5bd244d10f10367f1f19c83aeb4ba90dc012b55/n8n-io/n8n/releases/tag/n8n%402.50.14",
+      "file": "media/e6ceaa857ad50f87.png",
       "video": "",
       "categories": [
         "home-automation",
