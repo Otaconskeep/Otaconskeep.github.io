@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T04:06:06Z</lastBuildDate>
 <item>
+<title>llama.cpp b13373</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13373</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13373</guid>
+<pubDate>2026-12-16T13:21:43Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/68eb6423153973c7.png" alt=""><p>Article · llama.cpp. tests: skip the non-host MoE cache when the device cannot run it ( #34829 ) Experts outside host memory have no fallback without the MoE cache, so the context creation throws when the device rejects MUL_MAT_ID on a view of the cache bank, as Hexagon does. Report the config as SKI</p>]]></description>
+</item>
+<item>
+<title>Development build (df22bde)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-16T13:12:49Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: df22bde Date: 2026-12-16T12:53:36Z Subject: fix(launcher): retry and resume the server download This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13372</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13372</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13372</guid>
@@ -12,18 +26,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/56c2e88837f6d470.png" alt=""><p>Article · llama.cpp. server: implement disk cache ( #32303 ) server: implement disk cache server : skip short prompts and limit checkpoints in the disk cache Assisted-by: GPT-6.3 Astra server : validate disk cache files and count skipped saves server : separate disk cache entries by draft context ser</p>]]></description>
 </item>
 <item>
-<title>Development build (24137ab)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-16T12:35:07Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 24137ab Date: 2026-12-16T12:13:30Z Subject: test(addons): list the apps-memo specs in the tables-tools inventory This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b13373</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13373</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13373</guid>
-<pubDate>2026-12-16T12:28:20Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/68eb6423153973c7.png" alt=""><p>Article · llama.cpp. tests: skip the non-host MoE cache when the device cannot run it ( #34 …</p>]]></description>
+<title>b13374: Optimize MUL_MAT_ID for MOE cache (#34173)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13374</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13374</guid>
+<pubDate>2026-12-16T12:40:11Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1e582a256c86c502.png" alt=""><p>Article · llama.cpp. Optimize MUL_MAT_ID for MOE cache Address review comments</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13370</title>
