@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T13:34:30Z</lastBuildDate>
 <item>
+<title>LiteLLM v1.115.0-rc.1</title>
+<link>https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.1</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.1</guid>
+<pubDate>2026-12-16T22:12:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3ec70b7575f57be9.png" alt=""><p>Article · LiteLLM. Verify Docker Image Signature cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.23</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
+<pubDate>2026-12-16T22:07:27Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/44308d3a7209351d.png" alt=""><p>Article · Ollama. What&#x27;s Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #1621</p>]]></description>
+</item>
+<item>
 <title>Development build (d7c989a)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
@@ -26,18 +40,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9617541ca71f084d.png" alt=""><p>Article · LiteLLM. Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \ --certificate-identity</p>]]></description>
 </item>
 <item>
-<title>Ollama v0.40.23</title>
+<title>v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</guid>
-<pubDate>2026-12-16T20:50:00Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbbcda11c76e8501.png" alt=""><p>Article · Ollama. What&#x27;s Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #1621</p>]]></description>
-</item>
-<item>
-<title>v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
-<pubDate>2026-12-16T20:31:46Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/44308d3a7209351d.png" alt=""><p>Article · Ollama. Loading weights can retain the same data in the filesystem cache and in MLX buffers. Near capacity, the extra copy can drive macOS into memory compression before inference starts. Use the Metal working-set limit and host memory headroom to select aligned uncached reads for large</p>]]></description>
+<pubDate>2026-12-16T19:56:31Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbbcda11c76e8501.png" alt=""><p>Article · Ollama. api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error se</p>]]></description>
 </item>
 <item>
 <title>Immich v4.0.0-rc.3</title>
