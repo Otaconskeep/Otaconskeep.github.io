@@ -403,18 +403,17 @@
     {
       "url": "https://www.youtube.com/watch?v=K2IGHj7KQoM",
       "title": "Are Local Models Finally Good Enough?",
-      "summary": "I have been covering local and self-hosted AI for a few years now - from running models privately at home to what is still running in my homelab today. But to run the larger, more capable models, you need something more specialized than a general-purpose home server with a video",
+      "summary": "Video from Techno Tim.",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-09-23T10:55:29-07:00",
+      "published": "2026-05-18T15:00:34+00:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/K2IGHj7KQoM/hqdefault.jpg",
       "file": "media/01.jpg",
       "video": "K2IGHj7KQoM",
       "categories": [
         "local-models",
-        "homelab",
         "video"
       ]
     },
@@ -472,11 +471,11 @@
     {
       "url": "https://www.youtube.com/watch?v=8NFV6duMKQA",
       "title": "What Is an NPU Actually Good For?",
-      "summary": "What is an NPU actually useful for? Is it faster than a GPU, more efficient, or meant for a completely different kind of AI workload? I tested the Intel NPU in the MINISFORUM MS-03 using Frigate and OpenVINO, comparing the same workload across the CPU, GPU, and NPU. MINISFORUM se",
+      "summary": "Video from Techno Tim.",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-09-23T10:55:29-07:00",
+      "published": "2026-08-22T16:12:28+00:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/8NFV6duMKQA/hqdefault.jpg",
       "file": "media/322193c3ccae5516.jpg",
@@ -489,7 +488,7 @@
     {
       "url": "https://www.youtube.com/watch?v=qyGbkEtjJ90",
       "title": "Answering your Homelab Questions!",
-      "summary": "Click this link",
+      "summary": "Video from Wolfgang's Channel.",
       "source": "Wolfgang's Channel",
       "kind": "youtube",
       "lane": "Video",
@@ -22564,7 +22563,7 @@
     {
       "url": "https://www.youtube.com/watch?v=qxfNTcPl70w",
       "title": "I Made My Local AI Pick Its Own Model",
-      "summary": "I wanted my local AI to choose the right model automatically instead of making me pick between speed and capability for every request. I test NVIDIA Switchyard for local AI model routing with Nemotron 3.5 Lightning on an RTX 3090 and DeepSeek V4 Flash across two GX10s. I cover St",
+      "summary": "Video from Techno Tim.",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
@@ -88970,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (3bad111)",
-      "summary": "Commit: 3bad111 Date: 2026-12-16T05:44:33Z Subject: fix(build): extract protoc on Windows when unzip is missing This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (04b7411)",
+      "summary": "Commit: 04b7411 Date: 2026-12-16T07:34:31Z Subject: ci(windows): upload test output and annotate failures in tests-windows ( #13920 ) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T06:56:36Z",
+      "published": "2026-12-16T07:50:58Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -108478,6 +108477,23 @@
       "added_at": "2026-12-16T06:33:08Z",
       "image": "https://opengraph.githubassets.com/d8465f3349c91c737dcb13c9d4c075056f76757685b10b67d4e5b971ca1f6072/ollama/ollama",
       "file": "media/9c7bb4d79a1a639c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "source": "vLLM",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T07:44:31Z",
+      "added_at": "2026-12-16T08:03:26Z",
+      "image": "https://opengraph.githubassets.com/fe8d91c05b2382e00d229ff4943a5b601cad82c43c39a5b46197f12220d3f671/vllm-project/vllm",
+      "file": "media/a373acac624b945f.png",
       "video": "",
       "categories": [
         "local-models",
