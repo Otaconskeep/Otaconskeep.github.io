@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-16T13:34:30Z</lastBuildDate>
 <item>
+<title>LiteLLM v1.108.32</title>
+<link>https://github.com/BerriAI/litellm/releases/tag/v1.108.32</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.32</guid>
+<pubDate>2026-12-16T21:24:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9617541ca71f084d.png" alt=""><p>Article · LiteLLM. Verify Docker Image Signature cosign verify \ --certificate-identity</p>]]></description>
+</item>
+<item>
 <title>Ollama v0.40.23</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</guid>
@@ -24,6 +31,13 @@
 <guid isPermaLink="true">https://github.com/immich-app/immich/releases/tag/v4.0.0-rc.3</guid>
 <pubDate>2026-12-16T19:43:04Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4ab934e3ada7779.png" alt=""><p>Article · Immich. v4.0.0-rc.3 Warning Disclaimer This is a release candidate , not a stable release. It is subject to change and may contain bugs or breaking changes. As always, make sure you have a backup of your database and library before upgrading to this version. Welcome to the fourth release</p>]]></description>
+</item>
+<item>
+<title>b13391: vulkan: run IQ1/IQ2 quants through the integer-dot matmul (#34096)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13391</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13391</guid>
+<pubDate>2026-12-16T19:42:54Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1792b1010180cb6b.png" alt=""><p>Article · llama.cpp. vulkan: run IQ1/IQ2 quants through the integer-dot matmul The Vulkan backend builds mul_mmq only for the legacy and K quants plus iq3_s, iq4_nl and iq4_xs, so the IQ1/IQ2 types fall back to the LUT decode with fp16 math and never reach the integer dot path. Add block_a_cache tili</p>]]></description>
 </item>
 <item>
 <title>b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)</title>
@@ -59,13 +73,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13385</guid>
 <pubDate>2026-12-16T18:59:14Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3120f5216081c77d.png" alt=""><p>Article · llama.cpp. server : skip the enc-dec GGUF probe when the model path is empty ( #34879 ) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the pro</p>]]></description>
-</item>
-<item>
-<title>LiteLLM v1.108.32</title>
-<link>https://github.com/BerriAI/litellm/releases/tag/v1.108.32</link>
-<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.108.32</guid>
-<pubDate>2026-12-16T18:54:18Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9617541ca71f084d.png" alt=""><p>Article · LiteLLM. Merge pull request #59205 from BerriAI/litellm_backport_58891_lts_1_1…</p>]]></description>
 </item>
 <item>
 <title>b13388: sycl: port CUDA&#x27;s Inkling 2 fusions (#34401)</title>
@@ -3950,7 +3957,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
