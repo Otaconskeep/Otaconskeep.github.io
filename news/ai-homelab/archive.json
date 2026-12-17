@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.7.1 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47625 ) ( fb416c8 ) editor: Tidy Agent Builder chat toggle, header layout, and switch alignment ( #47631 ) ( f3367c8 ) Features core: Add workflow.afterActivate and workflow.afterDeact",
+      "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icon",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T08:24:17Z",
+      "published": "2026-12-17T08:23:04Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.14 (2026-12-16)",
+      "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadli",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T09:39:20Z",
+      "published": "2026-12-17T08:21:36Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -109655,18 +109655,69 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
-      "title": "b13411: ggml-alloc : don't insert zero-size blocks into the free list (#34898)",
-      "summary": "Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com",
+      "title": "llama.cpp b13411",
+      "summary": "ggml-alloc : don't insert zero-size blocks into the free list ( #34898 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T07:33:04Z",
+      "published": "2026-12-17T08:11:02Z",
       "added_at": "2026-12-17T08:03:19Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/bdf2b7a42165dfb3.png",
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "title": "llama.cpp b13412",
+      "summary": "Enable Gate/Up/Swiglu fusion ( #34973 ) Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T08:31:35Z",
+      "added_at": "2026-12-17T08:33:16Z",
+      "image": "https://opengraph.githubassets.com/b7e18f5b359e981e1b63841f8bee512602738f573d0a31070218d952f212a198/ggml-org/llama.cpp/releases/tag/b13412",
+      "file": "media/1a0dc6982b21159f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.2",
+      "title": "n8n@3.7.2",
+      "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icon",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T08:24:44Z",
+      "added_at": "2026-12-17T08:33:19Z",
+      "image": "https://opengraph.githubassets.com/cf65e25d8337ec458aa7b19946358c8b7fe966b7c8cca5a6cfcf0af3eddd2f7a/n8n-io/n8n/releases/tag/n8n%403.7.2",
+      "file": "media/b3629751fbf96852.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15",
+      "title": "n8n@2.50.15",
+      "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadli",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T08:20:48Z",
+      "added_at": "2026-12-17T08:33:19Z",
+      "image": "https://opengraph.githubassets.com/278e1a043f330ab7cfe19a9df82848314109ca3cea7d33df4af8cd28d6fa5f00/n8n-io/n8n/releases/tag/n8n%402.50.15",
+      "file": "media/d4e753a853347d16.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
