@@ -5,18 +5,46 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-17T13:34:29Z</lastBuildDate>
 <item>
+<title>llama.cpp b13435</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13435</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13435</guid>
+<pubDate>2026-12-17T19:03:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/808acf29cd402473.png" alt=""><p>Article · llama.cpp. common : add --moe-cache-fit to pick the MoE cache arguments ( #34318 ) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in</p>]]></description>
+</item>
+<item>
+<title>Development build (b1ea2f8)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-17T19:01:15Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: b1ea2f8 Date: 2026-12-17T16:24:44Z Subject: ci(addons): fetch a module from source when the proxy fails This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13433</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13433</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13433</guid>
+<pubDate>2026-12-17T18:53:03Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1a8d3ec6ae55cde7.png" alt=""><p>Article · llama.cpp. models: add Aion Instruct support ( #34205 ) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct arch</p>]]></description>
+</item>
+<item>
+<title>What Happens When File Browser Quantum Opens 77,080 Files</title>
+<link>https://fossfeed.com/noted/what-happens-when-file-browser-quantum-opens-77-080-files</link>
+<guid isPermaLink="true">https://fossfeed.com/noted/what-happens-when-file-browser-quantum-opens-77-080-files</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:30 GMT</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/11aaf9f0fb1b850e.jpg" alt=""><p>Article · noted.lol. A controlled test of how File Browser Quantum handles large flat folders and the same library split into author and book folders.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13432</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13432</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13432</guid>
-<pubDate>2026-12-17T18:33:12Z</pubDate>
+<pubDate>2026-12-17T18:34:30Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c6e30482fdcec9cf.png" alt=""><p>Article · llama.cpp. cuda, ggml : fix compiler warnings ( #34896 ) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF</p>]]></description>
 </item>
 <item>
-<title>Development build (f9e2ed0)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-17T18:03:33Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: f9e2ed0 Date: 2026-12-17T15:54:34Z Subject: test(addons): list the missing specs in the suite inventory This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+<title>b13436: CUDA : support the indexed bias in the FA MMA f16 kernel (#33180)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13436</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13436</guid>
+<pubDate>2026-12-17T14:42:12Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d28168283fc4f914.png" alt=""><p>Article · llama.cpp. Add the bias in the mask loops of the mma kernel and use the kernel for large batches on all GPUs that can run it. The Q heads of a K/V head are not grouped because the bias has a head dimension. Assisted-by: Claude Code Co-authored-by: Flo5k5 Flo5k5@users.noreply.github.com Co-a</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13418</title>
@@ -24,13 +52,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13418</guid>
 <pubDate>2026-12-17T14:27:59Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e99ab91a6db5fad8.png" alt=""><p>Article · llama.cpp. CUDA: avoid J=32 MMQ register spills on RDNA3 ( #31751 ) hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop Website:</p>]]></description>
-</item>
-<item>
-<title>b13433: models: add Aion Instruct support (#34205)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13433</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13433</guid>
-<pubDate>2026-12-17T13:19:43Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1a8d3ec6ae55cde7.png" alt=""><p>Article · llama.cpp. Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Cod</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13417</title>

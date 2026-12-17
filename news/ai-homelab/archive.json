@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (f9e2ed0)",
-      "summary": "Commit: f9e2ed0 Date: 2026-12-17T15:54:34Z Subject: test(addons): list the missing specs in the suite inventory This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (b1ea2f8)",
+      "summary": "Commit: b1ea2f8 Date: 2026-12-17T16:24:44Z Subject: ci(addons): fetch a module from source when the proxy fails This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T18:03:33Z",
+      "published": "2026-12-17T19:01:15Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -109914,7 +109914,7 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T18:33:12Z",
+      "published": "2026-12-17T18:34:30Z",
       "added_at": "2026-12-17T14:33:25Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/c6e30482fdcec9cf.png",
@@ -109926,12 +109926,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "title": "b13433: models: add Aion Instruct support (#34205)",
-      "summary": "Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Cod",
+      "title": "llama.cpp b13433",
+      "summary": "models: add Aion Instruct support ( #34205 ) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct arch",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T13:19:43Z",
+      "published": "2026-12-17T18:53:03Z",
       "added_at": "2026-12-17T18:33:19Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/1a8d3ec6ae55cde7.png",
@@ -109939,6 +109939,56 @@
       "categories": [
         "local-models",
         "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13436",
+      "title": "b13436: CUDA : support the indexed bias in the FA MMA f16 kernel (#33180)",
+      "summary": "Add the bias in the mask loops of the mma kernel and use the kernel for large batches on all GPUs that can run it. The Q heads of a K/V head are not grouped because the bias has a head dimension. Assisted-by: Claude Code Co-authored-by: Flo5k5 Flo5k5@users.noreply.github.com Co-a",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T14:42:12Z",
+      "added_at": "2026-12-17T19:03:20Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/d28168283fc4f914.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "title": "llama.cpp b13435",
+      "summary": "common : add --moe-cache-fit to pick the MoE cache arguments ( #34318 ) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T19:03:14Z",
+      "added_at": "2026-12-17T19:03:20Z",
+      "image": "https://opengraph.githubassets.com/2c110946a430587709031aeda56243a47d0ff700dd070c126c86c0aa69f641fe/ggml-org/llama.cpp/releases/tag/b13435",
+      "file": "media/808acf29cd402473.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://fossfeed.com/noted/what-happens-when-file-browser-quantum-opens-77-080-files",
+      "title": "What Happens When File Browser Quantum Opens 77,080 Files",
+      "summary": "A controlled test of how File Browser Quantum handles large flat folders and the same library split into author and book folders.",
+      "source": "noted.lol",
+      "kind": "article",
+      "lane": "Article",
+      "published": "Thu, 17 Dec 2026 18:43:30 GMT",
+      "added_at": "2026-12-17T19:03:45Z",
+      "image": "https://fossfeed.com/blog/cover/550?v=1797533010",
+      "file": "media/11aaf9f0fb1b850e.jpg",
+      "video": "",
+      "categories": [
+        "homelab"
       ]
     }
   ]
