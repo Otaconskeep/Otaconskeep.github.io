@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-17T13:34:29Z</lastBuildDate>
 <item>
+<title>Development build (3cdf9ed)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-17T23:26:16Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 3cdf9ed Date: 2026-12-17T20:01:55Z Subject: feat(p2p): named sharing groups for paired instances ( #13915 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>b13445: server: allow shared-prefix prompt across slots (#32358)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13445</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13445</guid>
+<pubDate>2026-12-17T23:19:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9dd315e7d2693f6e.png" alt=""><p>Article · llama.cpp. server: allow shared-prefix prompt across slots ability to &quot;mark split point&quot; for shared-prefix prompts server : reuse checkpoints from slots past the shared prefix server : test prompt sharing with multi-turn conversations llama : read KV rows in position order for single-sequen</p>]]></description>
+</item>
+<item>
 <title>Ollama v0.40.24</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</guid>
@@ -31,13 +45,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13441</guid>
 <pubDate>2026-12-17T19:55:35Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/579919bd5c0d04b4.png" alt=""><p>Article · llama.cpp. chat : respect string tool arguments in the autoparser Assisted-by: Codex chat : move string arguments conversion to the autoparser probes Co-authored-by: Alde Rojas hello@alde.dev</p>]]></description>
-</item>
-<item>
-<title>Development build (72122a4)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-17T19:30:11Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 72122a4 Date: 2026-12-17T18:36:47Z Subject: test(chats): make one pass before a restart in the handover spec This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13435</title>
@@ -100,7 +107,7 @@
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13417</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13417</guid>
 <pubDate>2026-12-17T12:58:23Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e469dee19f2c6fbf.png" alt=""><p>Article · llama.cpp. cuda : support noncontiguous inputs for argmax and cross entropy loss ( #34591 ) cuda : support noncontiguous inputs for argmax and cross entropy loss Assisted-by: Gemini 4 Hydrogen support non-contiguous inputs for CPU backend fix webgpu _supports_op Website:</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e469dee19f2c6fbf.png" alt=""><p>Article · llama.cpp. cuda : support noncontiguous inputs for argmax and cross entropy loss (</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13415</title>
@@ -42369,13 +42376,6 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>2026-09-26T07:01:03-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -43921,6 +43921,13 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
+</item>
+<item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
