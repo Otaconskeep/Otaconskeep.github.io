@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-23T11:17:55-07:00",
+      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -88969,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (2f4b331)",
-      "summary": "Commit: 2f4b331 Date: 2026-12-17T01:09:48Z Subject: test(tables): pace the retries of the replay burst This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (a0a46d5)",
+      "summary": "Commit: a0a46d5 Date: 2026-12-17T01:31:17Z Subject: perf(llama-cpp): turn the int8, glue and NInfer GDN switches on for the RTX 5090 This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T01:30:42Z",
+      "published": "2026-12-17T01:53:06Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99082,7 +99082,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
       "summary": "Article URL:",
-      "source": "Hacker News · llama.cpp",
+      "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
       "published": "Sun, 29 Nov 2026 02:52:45 +0000",
@@ -109335,11 +109335,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13398",
       "title": "llama.cpp b13398",
-      "summary": "CUDA: fix one-column MUL_MAT_ID mat-vec store past the expert rows (#…",
+      "summary": "CUDA: fix one-column MUL_MAT_ID mat-vec store past the expert rows ( #32159 ) With ids and one token the expert slots are channels and stride_col_dst is nrows * n_used, so with small-K blocks the last block of a slot also wrote into the next slot. The kernel now gets the real row",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T20:39:47Z",
+      "published": "2026-12-17T01:38:39Z",
       "added_at": "2026-12-17T01:33:15Z",
       "image": "https://opengraph.githubassets.com/31484a24af8bd63d1698197253b94540011ad45bff0855ccff032c455f4c2fe7/ggml-org/llama.cpp/releases/tag/b13398",
       "file": "media/a86476cfee0925aa.png",
@@ -109363,6 +109363,74 @@
       "video": "",
       "categories": [
         "local-models"
+      ]
+    },
+    {
+      "url": "https://lemmus.org/post/27720017",
+      "title": "llama.cpp v1.2.0",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Wed, 16 Dec 2026 23:02:13 +0000",
+      "added_at": "2026-12-17T02:03:14Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://lemdro.id/post/50057972",
+      "title": "15 bugs in 32 web pages from a local Qwen4-35B fine-tune, sorted by what it takes to notice them",
+      "summary": "Social from Fosstodon #localllama.",
+      "source": "Fosstodon #localllama",
+      "kind": "social",
+      "lane": "Social",
+      "published": "Wed, 16 Dec 2026 22:27:13 +0000",
+      "added_at": "2026-12-17T02:03:14Z",
+      "image": "",
+      "file": "",
+      "video": "",
+      "categories": [
+        "local-models",
+        "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13400",
+      "title": "llama.cpp b13400",
+      "summary": "opencl: fetch the Adreno binary kernel library for Android on ARM64 (…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T20:46:42Z",
+      "added_at": "2026-12-17T02:03:15Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/792757aeecc0f550.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13399",
+      "title": "llama.cpp b13399",
+      "summary": "opencl: fix the q8_0 signed_values flash-attention test (partial set_tensor + FA V tail) ( #34559 ) opencl: handle partial set_tensor writes of q8_0 weights A partial write is merged into the whole tensor and converted again, reusing the existing SoA subbuffers, instead of over-r",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T01:53:49Z",
+      "added_at": "2026-12-17T02:03:15Z",
+      "image": "https://opengraph.githubassets.com/d6ab1f2c94de1b3a846176fb71b1ff9b29897b7ea6e5e86b963c2ea1847c604c/ggml-org/llama.cpp/releases/tag/b13399",
+      "file": "media/2923d1f857657b3e.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
