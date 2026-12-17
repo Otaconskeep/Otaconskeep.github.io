@@ -109435,12 +109435,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13403",
-      "title": "b13403: opencl: release events (#34781)",
-      "summary": "these events are created but never released",
+      "title": "llama.cpp b13403",
+      "summary": "opencl: release events ( #34781 ) these events are created but never released Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-16T21:46:29Z",
+      "published": "2026-12-17T02:50:00Z",
       "added_at": "2026-12-17T02:33:19Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/e554881844e2f6f7.png",
@@ -109478,6 +109478,40 @@
       "added_at": "2026-12-17T02:33:22Z",
       "image": "https://opengraph.githubassets.com/30a862f70010e8fcd1e239ff815cd9ca6c5386e79abed8cd7149dd01f97c74a7/BerriAI/litellm/releases/tag/v1.112.8",
       "file": "media/0d114451485979f5.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13405",
+      "title": "b13405: opencl : fix divergent barriers in MoE GEMV kernels (#34773)",
+      "summary": "keep work-items for padded rows in the reduction so the entire work-group reaches the barrier skip their input reads and output stores. Assisted-by: Codex",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-16T23:49:42Z",
+      "added_at": "2026-12-17T03:03:18Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/b05cdca776561b40.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13404",
+      "title": "llama.cpp b13404",
+      "summary": "mtmd : fix reallocs on very thin images (minicpm-v, nemotron omni, lfm2) ( #34952 ) Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-17T03:02:51Z",
+      "added_at": "2026-12-17T03:03:18Z",
+      "image": "https://opengraph.githubassets.com/3e0ebd374cec59d962415fe25d4783ff6f3a7f18266b178e79c98edd5ba69435/ggml-org/llama.cpp/releases/tag/b13404",
+      "file": "media/326295acde125078.png",
       "video": "",
       "categories": [
         "local-models",
