@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-17T13:34:29Z</lastBuildDate>
 <item>
-<title>v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)</title>
+<title>Open WebUI v0.14.2</title>
+<link>https://github.com/open-webui/open-webui/releases/tag/v0.14.2</link>
+<guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.14.2</guid>
+<pubDate>2026-12-18T01:23:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f5b5e5aaee13ad05.png" alt=""><p>Article · Open WebUI. Added Folders connected to machines. When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5 seconds, the folder and message box were ready in 130 milliseconds, down from 2,689.</p>]]></description>
+</item>
+<item>
+<title>Ollama v0.40.24</title>
 <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</link>
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</guid>
-<pubDate>2026-12-18T00:39:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/069dde50819744c0.png" alt=""><p>Article · Ollama. server: abort interrupted cloud responses after gin recovery server: combine early cloud response failure tests Co-authored-by: milennalim 6766266+milennalim@users.noreply.github.com</p>]]></description>
+<pubDate>2026-12-18T01:20:09Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/069dde50819744c0.png" alt=""><p>Article · Ollama. MolmoWeb2 Ai2&#x27;s molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2&#x27;s Chrome exte</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13448</title>
@@ -24,13 +31,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13447</guid>
 <pubDate>2026-12-17T23:58:35Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0cb8377f4e9063fb.png" alt=""><p>Article · llama.cpp. A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other&#x27;s rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5</p>]]></description>
-</item>
-<item>
-<title>Ollama v0.40.24</title>
-<link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
-<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</guid>
-<pubDate>2026-12-17T23:35:45Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fceabfe70e34b632.png" alt=""><p>Article · Ollama. MolmoWeb2 Ai2&#x27;s molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2&#x27;s Chrome exte</p>]]></description>
 </item>
 <item>
 <title>b13446: app: llama serve now uses service mode (#34350)</title>
@@ -66,6 +66,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13442</guid>
 <pubDate>2026-12-17T20:29:46Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d69cdbde3651b61c.png" alt=""><p>Article · llama.cpp. Assisted-by: Claude</p>]]></description>
+</item>
+<item>
+<title>v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)</title>
+<link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
+<guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</guid>
+<pubDate>2026-12-17T20:00:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fceabfe70e34b632.png" alt=""><p>Article · Ollama. Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.</p>]]></description>
 </item>
 <item>
 <title>b13441: chat : respect string tool arguments in the autoparser analysis (#34927)</title>
@@ -42404,6 +42411,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -43949,13 +43963,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
