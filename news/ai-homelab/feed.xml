@@ -8,8 +8,15 @@
 <title>Immich v4.0.0</title>
 <link>https://github.com/immich-app/immich/releases/tag/v4.0.0</link>
 <guid isPermaLink="true">https://github.com/immich-app/immich/releases/tag/v4.0.0</guid>
-<pubDate>2026-12-18T15:51:14Z</pubDate>
+<pubDate>2026-12-18T16:47:45Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e8ea8695eaa45dfd.png" alt=""><p>Article · Immich. v4.0.0 Welcome to Immich v4.0.0 ! At the end of the year, we&#x27;re back with one last major version: v4.0.0 ! 🎉 Not only that, FUTO Backups has also entered its public beta, and you&#x27;ll find it in Immich v4.0.0 . Please give it a try and let us know how it goes and where we can impro</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13465</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13465</guid>
+<pubDate>2026-12-18T16:41:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/182ff1cbef598484.png" alt=""><p>Article · llama.cpp. ggml-hip : compress the embedded device code by default ( #35094 ) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past th</p>]]></description>
 </item>
 <item>
 <title>Development build (2286f86)</title>
@@ -33,11 +40,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/60431623c596efbf.png" alt=""><p>Article · selfh.st. Participation trophies for everyone</p>]]></description>
 </item>
 <item>
-<title>b13465: ggml-hip : compress the embedded device code by default (#35094)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13465</guid>
-<pubDate>2026-12-18T12:33:01Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/182ff1cbef598484.png" alt=""><p>Article · llama.cpp. The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-hi</p>]]></description>
+<title>b13467: tests : split test-backend-ops into one file per op group (#35075)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13467</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13467</guid>
+<pubDate>2026-12-18T12:35:20Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/19d635a98d3ebde4.png" alt=""><p>Article · llama.cpp. tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file holds its test structs and regis</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13464</title>
