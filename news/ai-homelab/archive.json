@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.6.6 (2026-12-17) Bug Fixes core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47806 ) ( 91f0c28 )",
+      "summary": "3.6.7 (2026-12-18) Bug Fixes core, AI Agent Node: Handle multi-block auto-fix replies and deduplicate retried tool actions ( #48085 ) ( 027746a ) core: Claim the next due scheduler task as soon as a run ends ( #48066 ) ( 146a9ef ) core: Keep a waiting sub-workflow's binary data r",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T08:53:51Z",
+      "published": "2026-12-18T08:20:58Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icon",
+      "summary": "3.7.3 (2026-12-18) Bug Fixes core: Allow app previews on localhost hosts over HTTP ( #48086 ) ( d285909 ) core: Claim the next due scheduler task as soon as a run ends ( #48065 ) ( ff92482 ) core: Keep a waiting sub-workflow's binary data readable ( #48022 ) ( cfb1a3e ) core: Kee",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T08:23:04Z",
+      "published": "2026-12-18T08:24:45Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadli",
+      "summary": "2.50.16 (2026-12-18) Bug Fixes core, AI Agent Node: Handle multi-block auto-fix replies and deduplicate retried tool actions ( #48083 ) ( 089c264 ) core: Abort and retry stalled Azure Blob requests ( #47003 ) ( e1761af ) core: Claim the next due scheduler task as soon as a run en",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-17T08:21:36Z",
+      "published": "2026-12-18T08:27:00Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -110452,7 +110452,7 @@
     {
       "url": "https://lemmy.world/post/55852030",
       "title": "wake-on-chat Wake PC over WOL when accessing AI models from Server. Useful to make use of GPU from desktop PC",
-      "summary": "submitted by Arda to selfhosted -2 points | 0 comments",
+      "summary": "submitted by Arda to selfhosted -2 points | 2 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -110480,6 +110480,74 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13456",
+      "title": "llama.cpp b13456",
+      "summary": "sycl: Replace deprecated functions/forms with SYCL 2020 alternative (…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-18T08:20:15Z",
+      "added_at": "2026-12-18T08:33:20Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/e3bfd2f36e6fd1b8.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.3",
+      "title": "n8n@3.7.3",
+      "summary": "3.7.3 (2026-12-18) Bug Fixes core: Allow app previews on localhost hosts over HTTP ( #48086 ) ( d285909 ) core: Claim the next due scheduler task as soon as a run ends ( #48065 ) ( ff92482 ) core: Keep a waiting sub-workflow's binary data readable ( #48022 ) ( cfb1a3e ) core: Kee",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-18T08:26:01Z",
+      "added_at": "2026-12-18T08:33:27Z",
+      "image": "https://opengraph.githubassets.com/aaf17a615f4760ba1a53ffa755803fb0dd5d08b4735fb1eed8f9a0e96ed07bb6/n8n-io/n8n/releases/tag/n8n%403.7.3",
+      "file": "media/d6e7a736618ead83.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.7",
+      "title": "n8n@3.6.7",
+      "summary": "3.6.7 (2026-12-18) Bug Fixes core, AI Agent Node: Handle multi-block auto-fix replies and deduplicate retried tool actions ( #48085 ) ( 027746a ) core: Claim the next due scheduler task as soon as a run ends ( #48066 ) ( 146a9ef ) core: Keep a waiting sub-workflow's binary data r",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-18T08:22:39Z",
+      "added_at": "2026-12-18T08:33:27Z",
+      "image": "https://opengraph.githubassets.com/bc9ffb5fb3c7abe0104320ec740e819e561b8d83281cbca21498f84775d0c178/n8n-io/n8n/releases/tag/n8n%403.6.7",
+      "file": "media/13aa368dc87f193c.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.16",
+      "title": "n8n@2.50.16",
+      "summary": "2.50.16 (2026-12-18) Bug Fixes core, AI Agent Node: Handle multi-block auto-fix replies and deduplicate retried tool actions ( #48083 ) ( 089c264 ) core: Abort and retry stalled Azure Blob requests ( #47003 ) ( e1761af ) core: Claim the next due scheduler task as soon as a run en",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-18T08:26:00Z",
+      "added_at": "2026-12-18T08:33:27Z",
+      "image": "https://opengraph.githubassets.com/beb8198485d1f0b85123479810d30c12b6a48948f2beebbc8884cf27b2d00600/n8n-io/n8n/releases/tag/n8n%402.50.16",
+      "file": "media/aa33d9d5e6160aa1.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
