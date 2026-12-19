@@ -111283,14 +111283,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515",
       "title": "llama.cpp b13515",
-      "summary": "server : report allocated n_ctx as context_length in router /v1/model…",
+      "summary": "server : report allocated n_ctx as context_length in router /v1/models ( #34276 ) server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the allo",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-19T11:13:15Z",
+      "published": "2026-12-19T14:30:14Z",
       "added_at": "2026-12-19T14:03:23Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/32e84c36c2a6e3bf.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
+      "title": "llama.cpp b13516",
+      "summary": "llama: re-create the KV cache when flash attention resolves to disabl…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-19T11:24:07Z",
+      "added_at": "2026-12-19T14:33:21Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/265d16df8bf5dd02.png",
       "video": "",
       "categories": [
         "local-models",
