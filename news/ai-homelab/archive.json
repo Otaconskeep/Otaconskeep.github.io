@@ -111130,14 +111130,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
       "title": "llama.cpp b13506",
-      "summary": "vulkan: grow FA scratch buffer in larger steps ( #34871 )",
+      "summary": "vulkan: grow FA scratch buffer in larger steps ( #34871 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-19T10:06:11Z",
+      "published": "2026-12-19T11:51:38Z",
       "added_at": "2026-12-19T11:33:22Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/e476a82f77bba0d7.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+      "title": "b13507: vulkan: separate the codegen branch labels with semicolons (#35034)",
+      "summary": "The label of a generated epilogue with branches listed the branches with commas, like MUL_MAT+RESHAPE+[CONT+ADD,CONT,x]. test-fusion writes these labels into its CSV baseline, and its reader splits each line at every comma, so it dropped those rows and --check reported them as fa",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-19T10:07:15Z",
+      "added_at": "2026-12-19T12:03:39Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/d36b280017d0fe2c.png",
       "video": "",
       "categories": [
         "local-models",
