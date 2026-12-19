@@ -111300,14 +111300,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
       "title": "llama.cpp b13516",
-      "summary": "llama: re-create the KV cache when flash attention resolves to disabl…",
+      "summary": "llama: re-create the KV cache when flash attention resolves to disabled (performance and layout bug) ( #26460 ) context : recreate the memory with transposed V when auto flash attention resolves to disabled context : tie the memory recreate to the flash attention resolve resolve_",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-19T11:24:07Z",
+      "published": "2026-12-19T14:45:45Z",
       "added_at": "2026-12-19T14:33:21Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/265d16df8bf5dd02.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13517",
+      "title": "llama.cpp b13517",
+      "summary": "server: drop u8path() ( #35218 ) The app manifest selects UTF-8 as the process code page on Windows, so a std::string converts to a path directly, as in the rest of the server. Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-19T15:02:41Z",
+      "added_at": "2026-12-19T15:03:32Z",
+      "image": "https://opengraph.githubassets.com/3e66d8832f2a598432a4bd9769dbde0f77d3d5f1d1a78fab20d1ac9bba7db9e6/ggml-org/llama.cpp/releases/tag/b13517",
+      "file": "media/8b5c3a710c1a1034.png",
       "video": "",
       "categories": [
         "local-models",
