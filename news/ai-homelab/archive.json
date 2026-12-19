@@ -111113,14 +111113,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13505",
       "title": "llama.cpp b13505",
-      "summary": "tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE …",
+      "summary": "tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE ( #34955 ) The f8_e4m3 MUL_MAT_EPILOGUE cases with n=5 failed in 19 of 20 runs on Vulkan (RTX 5090 and RTX 4070), with NMSE 5.2e-4 to 7e-4 against the 5e-4 limit. With fp8 cooperative matrix support and a weight",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-19T09:59:34Z",
+      "published": "2026-12-19T11:28:50Z",
       "added_at": "2026-12-19T10:33:22Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/e4ba5d115e129fc7.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
+      "title": "llama.cpp b13506",
+      "summary": "vulkan: grow FA scratch buffer in larger steps ( #34871 )",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-19T10:06:11Z",
+      "added_at": "2026-12-19T11:33:22Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/e476a82f77bba0d7.png",
       "video": "",
       "categories": [
         "local-models",
