@@ -8,8 +8,15 @@
 <title>llama.cpp b13547</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13547</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13547</guid>
-<pubDate>2026-12-20T13:00:28Z</pubDate>
+<pubDate>2026-12-20T13:02:38Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/07e56bd0005860da.png" alt=""><p>Article · llama.cpp. CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/t</p>]]></description>
+</item>
+<item>
+<title>b13548: CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13548</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13548</guid>
+<pubDate>2026-12-20T13:02:19Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6e3ab1131948a39b.png" alt=""><p>Article · llama.cpp. cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13546</title>
