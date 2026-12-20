@@ -111826,12 +111826,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
-      "title": "b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)",
-      "summary": "opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use the existing paths. The path is off by default, GGML_OPENCL_FA_GMEM=1 ",
+      "title": "llama.cpp b13546",
+      "summary": "opencl: flash attention using on-chip global mem for Adreno ( #34784 ) opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-20T07:01:27Z",
+      "published": "2026-12-20T12:44:51Z",
       "added_at": "2026-12-20T12:33:24Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/97ff3229afae567c.png",
@@ -111852,6 +111852,23 @@
       "added_at": "2026-12-20T12:33:24Z",
       "image": "https://opengraph.githubassets.com/97ab682e62eb8610c886081fc45caf16ab5e2f7dc63823d88f45150de44ecdb9/ggml-org/llama.cpp/releases/tag/b13545",
       "file": "media/c830746904f9be9c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
+      "title": "llama.cpp b13547",
+      "summary": "CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/t",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-20T13:00:28Z",
+      "added_at": "2026-12-20T13:03:27Z",
+      "image": "https://opengraph.githubassets.com/673cfc2d83877e117796adb3d2a162d9484a2d1490d849f210e66e4ebed11868/ggml-org/llama.cpp/releases/tag/b13547",
+      "file": "media/07e56bd0005860da.png",
       "video": "",
       "categories": [
         "local-models",

@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-20T04:06:27Z</lastBuildDate>
 <item>
+<title>llama.cpp b13547</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13547</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13547</guid>
+<pubDate>2026-12-20T13:00:28Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/07e56bd0005860da.png" alt=""><p>Article · llama.cpp. CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/t</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13546</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13546</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13546</guid>
+<pubDate>2026-12-20T12:44:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/97ff3229afae567c.png" alt=""><p>Article · llama.cpp. opencl: flash attention using on-chip global mem for Adreno ( #34784 ) opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13545</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13545</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13545</guid>
@@ -136,13 +150,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13528</guid>
 <pubDate>2026-12-20T07:06:15Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/42ba2ec1e1ca4cf2.png" alt=""><p>Article · llama.cpp. llama : validate pooling_type read from GGUF ( #35171 ) llama : validate pooling_type read from GGUF Assisted-by: Claude llama : do not save an unspecified pooling type Assisted-by: Claude Website:</p>]]></description>
-</item>
-<item>
-<title>b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13546</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13546</guid>
-<pubDate>2026-12-20T07:01:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/97ff3229afae567c.png" alt=""><p>Article · llama.cpp. opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use the existing paths. The path is off by default, GGML_OPENCL_FA_GMEM=1</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13527</title>
