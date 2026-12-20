@@ -111928,15 +111928,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
-      "title": "b13551: CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307)",
-      "summary": "cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking",
+      "title": "llama.cpp b13551",
+      "summary": "CUDA: MMQ re-quant iq2_s to q8_0 on load ( #35307 ) cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-20T18:26:03Z",
+      "published": "2026-12-20T20:00:34Z",
       "added_at": "2026-12-20T18:33:23Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/cc2ec8897be049b9.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+      "title": "b13552: hexagon: utilize a ggml toolchain manifest (#34965)",
+      "summary": "feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/insta",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-20T18:41:11Z",
+      "added_at": "2026-12-20T20:03:22Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/acbe32381b2641aa.png",
       "video": "",
       "categories": [
         "local-models",
