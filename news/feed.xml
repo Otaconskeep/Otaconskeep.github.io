@@ -5,11 +5,11 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-21T13:32:02Z</lastBuildDate>
 <item>
-<title>b13584: ggml: name split host weight copies # #s (#34482)</title>
+<title>llama.cpp b13584</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13584</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13584</guid>
-<pubDate>2026-12-21T20:58:22Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4fd107315596a030.png" alt=""><p>Article · llama.cpp. Since #33256 the per-split copies of host weights are named s##. Eval callbacks that read the weight name between the first two &#x27;#&#x27; get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the</p>]]></description>
+<pubDate>2026-12-21T21:28:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4fd107315596a030.png" alt=""><p>Article · llama.cpp. ggml: name split host weight copies ##s ( #34482 ) Since #33256 the per-split copies of host weights are named s##. Eval callbacks that read the weight name between the first two &#x27;#&#x27; get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight unde</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13583</title>
