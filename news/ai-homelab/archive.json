@@ -112369,12 +112369,12 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578",
-      "title": "b13578: llama : remove redundant DFlash2 copies and repeats (#35371)",
-      "summary": "Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traffic, and GPU kernel launches. Correctness and performance valida",
+      "title": "llama.cpp b13578",
+      "summary": "llama : remove redundant DFlash2 copies and repeats ( #35371 ) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traff",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-21T15:42:17Z",
+      "published": "2026-12-21T16:17:41Z",
       "added_at": "2026-12-21T16:03:28Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/f01f455a91ffe436.png",
@@ -112399,6 +112399,23 @@
       "categories": [
         "homelab",
         "home-automation"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579",
+      "title": "b13579: vulkan: fix BF16 matmul CI regressions (#35244)",
+      "summary": "vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex vulkan: check batch alignment for F16 and BF16 matmul Assisted-by: Codex vulkan: check both batch stri",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-21T16:16:39Z",
+      "added_at": "2026-12-21T16:33:23Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/f04ec6c452099084.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
