@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-21T13:32:02Z</lastBuildDate>
 <item>
+<title>b13583: moe-cache : avoid double-counting speculative pages on Apple (#34961)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13583</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13583</guid>
+<pubDate>2026-12-21T20:15:06Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/57d46ffeb085379b.png" alt=""><p>Article · llama.cpp. llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimates available memory and delays the 1.2x direct I/O threshold. Assisted-b</p>]]></description>
+</item>
+<item>
 <title>Paperless-ngx v3.6.3</title>
 <link>https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3</link>
 <guid isPermaLink="true">https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3</guid>

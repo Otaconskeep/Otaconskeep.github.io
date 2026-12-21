@@ -112485,6 +112485,23 @@
         "homelab",
         "releases"
       ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
+      "title": "b13583: moe-cache : avoid double-counting speculative pages on Apple (#34961)",
+      "summary": "llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimates available memory and delays the 1.2x direct I/O threshold. Assisted-b",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-21T20:15:06Z",
+      "added_at": "2026-12-21T20:33:31Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/57d46ffeb085379b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }
