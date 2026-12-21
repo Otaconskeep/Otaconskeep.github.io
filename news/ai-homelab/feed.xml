@@ -5,6 +5,34 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-21T13:32:02Z</lastBuildDate>
 <item>
+<title>Development build (2d512e2)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-21T17:32:30Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 2d512e2 Date: 2026-12-21T13:31:19Z Subject: fix(collections): let the caller bound the rerank and score the opening of each passage ( #14053 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13580</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13580</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13580</guid>
+<pubDate>2026-12-21T17:31:06Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d72ef15027dcc776.png" alt=""><p>Article · llama.cpp. chat : token aware muse glimmer/spark parser ( #35283 ) Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13581</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13581</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13581</guid>
+<pubDate>2026-12-21T17:24:32Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/bb1fc3089857abb0.png" alt=""><p>Article · llama.cpp. server : use the language of /v1/audio/transcriptions for Qwen3-ASR (…</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13579</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13579</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13579</guid>
+<pubDate>2026-12-21T17:17:03Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f04ec6c452099084.png" alt=""><p>Article · llama.cpp. vulkan: fix BF16 matmul CI regressions ( #35244 ) vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex vulkan: check batch alignment for F16 and BF16 matmu</p>]]></description>
+</item>
+<item>
 <title>Immich v4.0.1</title>
 <link>https://github.com/immich-app/immich/releases/tag/v4.0.1</link>
 <guid isPermaLink="true">https://github.com/immich-app/immich/releases/tag/v4.0.1</guid>
@@ -19,13 +47,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f01f455a91ffe436.png" alt=""><p>Article · llama.cpp. llama : remove redundant DFlash2 copies and repeats ( #35371 ) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traff</p>]]></description>
 </item>
 <item>
-<title>b13579: vulkan: fix BF16 matmul CI regressions (#35244)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13579</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13579</guid>
-<pubDate>2026-12-21T16:16:39Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f04ec6c452099084.png" alt=""><p>Article · llama.cpp. vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex vulkan: check batch alignment for F16 and BF16 matmul Assisted-by: Codex vulkan: check both batch stri</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13576</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13576</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13576</guid>
@@ -38,13 +59,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13574</guid>
 <pubDate>2026-12-21T15:31:04Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/af17cf36a5548953.png" alt=""><p>Article · llama.cpp. vocab : split digits individually for DeepSeek LLM ( #35304 ) Website:</p>]]></description>
-</item>
-<item>
-<title>Development build (a136828)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-21T15:30:38Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: a136828 Date: 2026-12-21T13:29:38Z Subject: feat(chats): limit the share of context used by tool definitions ( #14065 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>Self-hosted Tor-only uncensored LLM gateway (FastAPI + nginx + Monero wallet-rpc + SimpleX bot)</title>
