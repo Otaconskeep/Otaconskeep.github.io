@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.7.4 (2026-12-18) Bug Fixes Formstack Trigger Node: Register webhooks with a handshake key ( #48134 ) ( 2f0c451 ) Docker images now ship Node.js 26.15.1.",
+      "summary": "2.41.2 (2026-09-24) Bug Fixes core: Keep OpenTelemetry export working after a restart when Sentry is enabled ( #39367 ) (",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-18T10:13:29Z",
+      "published": "2026-09-24T07:36:22-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.16 (2026-12-18) Bug Fixes core, AI Agent Node: Handle multi-block auto-fix replies and deduplicate retried tool actions ( #48083 ) ( 089c264 ) core: Abort and retry stalled Azure Blob requests ( #47003 ) ( e1761af ) core: Claim the next due scheduler task as soon as a run en",
+      "summary": "2.50.17 (2026-12-21) Bug Fixes API: Stream executions with run data so the main is not blocked ( #48169 ) ( 102e52e ) editor: Keep the \"Shared with me\" filter when the credentials list loads again ( #48156 ) ( 0afffc3 ) editor: Keep the credential Save button disabled until the c",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-18T08:27:00Z",
+      "published": "2026-12-21T08:22:51Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -112148,18 +112148,52 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
-      "title": "b13563: Add MoE Cache Warmup (#35301)",
-      "summary": "Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assisted-by: Glimmer 1.5 30b",
+      "title": "llama.cpp b13563",
+      "summary": "Add MoE Cache Warmup ( #35301 ) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assiste",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-21T07:47:38Z",
+      "published": "2026-12-21T08:20:57Z",
       "added_at": "2026-12-21T08:03:32Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/88d7328483578456.png",
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13564",
+      "title": "llama.cpp b13564",
+      "summary": "server : allocate VRAM for mmproj with --moe-cache-fit and --fit off …",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-21T07:49:22Z",
+      "added_at": "2026-12-21T08:33:25Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/0b28e0090e34cab2.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
+      "title": "n8n@2.50.17",
+      "summary": "2.50.17 (2026-12-21) Bug Fixes API: Stream executions with run data so the main is not blocked ( #48169 ) ( 102e52e ) editor: Keep the \"Shared with me\" filter when the credentials list loads again ( #48156 ) ( 0afffc3 ) editor: Keep the credential Save button disabled until the c",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-21T08:23:03Z",
+      "added_at": "2026-12-21T08:33:28Z",
+      "image": "https://opengraph.githubassets.com/07da050606d5523b2f52bfdaa225ddf2440678cad5692284558547c2f375171e/n8n-io/n8n/releases/tag/n8n%402.50.17",
+      "file": "media/a29cef517c4dd212.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
