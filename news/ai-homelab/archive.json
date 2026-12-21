@@ -112488,15 +112488,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
-      "title": "b13583: moe-cache : avoid double-counting speculative pages on Apple (#34961)",
-      "summary": "llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimates available memory and delays the 1.2x direct I/O threshold. Assisted-b",
+      "title": "llama.cpp b13583",
+      "summary": "moe-cache : avoid double-counting speculative pages on Apple ( #34961 ) llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimat",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-21T20:15:06Z",
+      "published": "2026-12-21T20:48:46Z",
       "added_at": "2026-12-21T20:33:31Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/57d46ffeb085379b.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584",
+      "title": "b13584: ggml: name split host weight copies # #s (#34482)",
+      "summary": "Since #33256 the per-split copies of host weights are named s##. Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-21T20:58:22Z",
+      "added_at": "2026-12-21T21:03:28Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/4fd107315596a030.png",
       "video": "",
       "categories": [
         "local-models",

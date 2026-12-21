@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-21T13:32:02Z</lastBuildDate>
 <item>
-<title>b13583: moe-cache : avoid double-counting speculative pages on Apple (#34961)</title>
+<title>b13584: ggml: name split host weight copies # #s (#34482)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13584</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13584</guid>
+<pubDate>2026-12-21T20:58:22Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4fd107315596a030.png" alt=""><p>Article · llama.cpp. Since #33256 the per-split copies of host weights are named s##. Eval callbacks that read the weight name between the first two &#x27;#&#x27; get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13583</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13583</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13583</guid>
-<pubDate>2026-12-21T20:15:06Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/57d46ffeb085379b.png" alt=""><p>Article · llama.cpp. llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimates available memory and delays the 1.2x direct I/O threshold. Assisted-b</p>]]></description>
+<pubDate>2026-12-21T20:48:46Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/57d46ffeb085379b.png" alt=""><p>Article · llama.cpp. moe-cache : avoid double-counting speculative pages on Apple ( #34961 ) llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimat</p>]]></description>
 </item>
 <item>
 <title>Paperless-ngx v3.6.3</title>
