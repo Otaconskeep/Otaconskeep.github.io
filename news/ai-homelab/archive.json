@@ -45346,7 +45346,7 @@
     {
       "url": "https://lemmy.world/post/53285873",
       "title": "PSA: Recent Influx of LLM Bots",
-      "summary": "submitted by curbstickle to selfhosted 432 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round",
+      "summary": "submitted by curbstickle to selfhosted 433 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -113002,7 +113002,7 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T20:01:57Z",
+      "published": "2026-12-22T20:04:42Z",
       "added_at": "2026-12-22T19:33:23Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/0168ae3950ac1def.png",
@@ -113027,6 +113027,23 @@
       "categories": [
         "homelab",
         "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+      "title": "b13637: vulkan: add a mul_mat path for very small K (#35102)",
+      "summary": "vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the off",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-22T20:14:15Z",
+      "added_at": "2026-12-22T20:33:31Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/8f7477adb8e74626.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]

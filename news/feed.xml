@@ -5,10 +5,17 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-22T13:32:50Z</lastBuildDate>
 <item>
+<title>b13637: vulkan: add a mul_mat path for very small K (#35102)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13637</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13637</guid>
+<pubDate>2026-12-22T20:14:15Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8f7477adb8e74626.png" alt=""><p>Article · llama.cpp. vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the off</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13636</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13636</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13636</guid>
-<pubDate>2026-12-22T20:01:57Z</pubDate>
+<pubDate>2026-12-22T20:04:42Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0168ae3950ac1def.png" alt=""><p>Article · llama.cpp. vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported ( #35377 ) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP8</p>]]></description>
 </item>
 <item>
@@ -27806,7 +27813,7 @@
 <link>https://lemmy.world/post/53285873</link>
 <guid isPermaLink="true">https://lemmy.world/post/53285873</guid>
 <pubDate>Sun, 18 Oct 2026 12:14:20 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by curbstickle to selfhosted 432 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by curbstickle to selfhosted 433 points | 0 comments Edit at the top: If you see anything from a user at 1095.me, just report. Its pretty guaranteed to be a bot, usually with spam links embedded. They were cropping up a little bit back and seem to be going another round]]></description>
 </item>
 <item>
 <title>Mellum2 model from JetBrains</title>
