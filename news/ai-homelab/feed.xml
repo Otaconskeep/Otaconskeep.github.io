@@ -5,10 +5,31 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-22T13:32:50Z</lastBuildDate>
 <item>
+<title>llama.cpp b13630</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13630</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13630</guid>
+<pubDate>2026-12-22T18:32:05Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/88cae1e7601c6d22.png" alt=""><p>Article · llama.cpp. ui: keep Llama Chat&#x27;s settings in ~/.config/llama/ui.json ( #34711 ) ui: keep Llama Chat&#x27;s settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settin</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13628</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13628</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13628</guid>
+<pubDate>2026-12-22T18:29:37Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c49b37f9fd2e4057.png" alt=""><p>Article · llama.cpp. vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices ( #27332 ) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token Assisted-by: DeepSeek V4 Flash Website:</p>]]></description>
+</item>
+<item>
+<title>Development build (4c9b4b9)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-22T18:19:15Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 4c9b4b9 Date: 2026-12-22T12:27:43Z Subject: fix(stablediffusion-ggml): do not hang image generation after sampling This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13627</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13627</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13627</guid>
-<pubDate>2026-12-22T18:00:22Z</pubDate>
+<pubDate>2026-12-22T18:16:42Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6121b72dd25259eb.png" alt=""><p>Article · llama.cpp. HIP: batch small rows into staged upload chunks ( #35322 ) Website:</p>]]></description>
 </item>
 <item>
@@ -17,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13623</guid>
 <pubDate>2026-12-22T17:44:04Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fabfe6bc56d7b43f.png" alt=""><p>Article · llama.cpp. vulkan: optimize FA for Linux Intel B70 ( #35083 ) vulkan: optimize Flash Attention for Intel B70 on linux fix spill from small matmul tile fix further spills, cleanup debug flags fix xe condition fix shmem checks fix small tile condition unify shader paths remove unnecessary com</p>]]></description>
-</item>
-<item>
-<title>Development build (4c9b4b9)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-22T17:30:59Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 4c9b4b9 Date: 2026-12-22T12:27:43Z Subject: fix(stablediffusion-ggml): do not hang image generation after sampling This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13614</title>
@@ -40,6 +54,13 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f16c34e7c549f06f.png" alt=""><p>Article · llama.cpp. CUDA: allow non contiguous src0 in IM2COL ( #35469 ) Website:</p>]]></description>
 </item>
 <item>
+<title>b13633: CUDA: group MMVQ mat-vecs that share src1 (#34307)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13633</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13633</guid>
+<pubDate>2026-12-22T17:04:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6d17862317f6f7eb.png" alt=""><p>Article · llama.cpp. Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13608</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13608</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13608</guid>
@@ -54,13 +75,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/26dfb8867d82aa18.png" alt=""><p>Article · llama.cpp. CUDA: use mma data layout for dp4a MMQ ( #35431 ) CUDA: use mma data layout for dp4a MMQ unify mma + dp4a functions refactor remove D2S6 MMQ src1 layout Use GCN on CDNA if GGML_HIP_NO_MMQ_MFMA Remove GGML_HIP_NO_MFMA Website:</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13628</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13628</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13628</guid>
-<pubDate>2026-12-22T15:40:11Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c49b37f9fd2e4057.png" alt=""><p>Article · llama.cpp. vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices …</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13604</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13604</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13604</guid>
@@ -72,7 +86,7 @@
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13603</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13603</guid>
 <pubDate>2026-12-22T11:13:47Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/996c6e0d849069b0.png" alt=""><p>Article · llama.cpp. models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) ( #35489 ) Assisted-by: Muse Code Co-authored-by: richwomanbtc richwomanbtc@users.noreply.github.com Website:</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/996c6e0d849069b0.png" alt=""><p>Article · llama.cpp. models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13602</title>

@@ -88974,7 +88974,7 @@
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T17:30:59Z",
+      "published": "2026-12-22T18:19:15Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -112794,7 +112794,7 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
       "title": "llama.cpp b13603",
-      "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) ( #35489 ) Assisted-by: Muse Code Co-authored-by: richwomanbtc richwomanbtc@users.noreply.github.com Website:",
+      "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
@@ -112930,11 +112930,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13628",
       "title": "llama.cpp b13628",
-      "summary": "vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices …",
+      "summary": "vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices ( #27332 ) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token Assisted-by: DeepSeek V4 Flash Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T15:40:11Z",
+      "published": "2026-12-22T18:29:37Z",
       "added_at": "2026-12-22T18:03:25Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/c49b37f9fd2e4057.png",
@@ -112951,10 +112951,44 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T18:00:22Z",
+      "published": "2026-12-22T18:16:42Z",
       "added_at": "2026-12-22T18:03:25Z",
       "image": "https://opengraph.githubassets.com/dda29e3ad72b4810f1f90b7142ddf35dd670738b3824dc80a9ac7c6e306492ee/ggml-org/llama.cpp/releases/tag/b13627",
       "file": "media/6121b72dd25259eb.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+      "title": "b13633: CUDA: group MMVQ mat-vecs that share src1 (#34307)",
+      "summary": "Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-22T17:04:38Z",
+      "added_at": "2026-12-22T18:33:26Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/6d17862317f6f7eb.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
+      "title": "llama.cpp b13630",
+      "summary": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json ( #34711 ) ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settin",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-22T18:32:05Z",
+      "added_at": "2026-12-22T18:33:26Z",
+      "image": "https://opengraph.githubassets.com/17ee3c01e5dd2f84a383b49f80bbfd582b7c01c02010d007ad8cf9c34cab5214/ggml-org/llama.cpp/releases/tag/b13630",
+      "file": "media/88cae1e7601c6d22.png",
       "video": "",
       "categories": [
         "local-models",
