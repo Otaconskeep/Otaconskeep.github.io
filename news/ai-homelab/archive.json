@@ -88974,7 +88974,7 @@
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T21:58:00Z",
+      "published": "2026-12-22T22:40:43Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -113091,6 +113091,23 @@
       "added_at": "2026-12-22T22:03:41Z",
       "image": "https://opengraph.githubassets.com/1df032bba51ad8543c08fecf3372a7db7f995bc6afc505fa94c9c08d9c10152c/BerriAI/litellm/releases/tag/v1.115.0",
       "file": "media/b5a45a19cf2592e0.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+      "summary": "CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT o",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-22T22:36:01Z",
+      "added_at": "2026-12-22T23:03:25Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/c177498574db30e2.png",
       "video": "",
       "categories": [
         "local-models",

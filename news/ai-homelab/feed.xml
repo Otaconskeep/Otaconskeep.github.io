@@ -8,8 +8,15 @@
 <title>Development build (e34a419)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-22T21:58:00Z</pubDate>
+<pubDate>2026-12-22T22:40:43Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: e34a419 Date: 2026-12-22T14:56:13Z Subject: chore(deps): tidy go.mod after the module bumps This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13639</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13639</guid>
+<pubDate>2026-12-22T22:36:01Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c177498574db30e2.png" alt=""><p>Article · llama.cpp. CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT o</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.115.0</title>
