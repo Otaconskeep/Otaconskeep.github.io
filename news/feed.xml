@@ -5,10 +5,45 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-23T04:06:33Z</lastBuildDate>
 <item>
+<title>llama.cpp b13649</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13649</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13649</guid>
+<pubDate>2026-12-23T09:33:38Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/440166e65a60901c.png" alt=""><p>Article · llama.cpp. metal: fix misaligned matrix loads in mul_mm ( #35659 ) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MU</p>]]></description>
+</item>
+<item>
+<title>n8n@2.50.19</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19</guid>
+<pubDate>2026-12-23T09:31:57Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4625d62067739619.png" alt=""><p>Article · n8n. 2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: O</p>]]></description>
+</item>
+<item>
+<title>n8n v2</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/v2</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/v2</guid>
+<pubDate>2026-12-23T09:31:13Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8f7a93925ce343d5.png" alt=""><p>Article · n8n. 2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: O</p>]]></description>
+</item>
+<item>
+<title>n8n@3.8.1</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1</guid>
+<pubDate>2026-12-23T09:27:55Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/774717a70d028217.png" alt=""><p>Article · n8n. 3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted</p>]]></description>
+</item>
+<item>
+<title>beta</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
+<pubDate>2026-12-23T09:24:52Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13648</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13648</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13648</guid>
-<pubDate>2026-12-23T09:02:08Z</pubDate>
+<pubDate>2026-12-23T09:03:21Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1ade85afeaaa12fb.png" alt=""><p>Article · llama.cpp. CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with &quot;misaligned address&quot;.</p>]]></description>
 </item>
 <item>
@@ -271,13 +306,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/83cb3a85c8ccc173.png" alt=""><p>Article · n8n. 3.7.4 (2026-12-18) Bug Fixes Formstack Trigger Node: Register webhooks with a handshake key ( #48134 ) ( 2f0c451 ) Docker images now ship Node.js 26.15.1.</p>]]></description>
 </item>
 <item>
-<title>n8n v2</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/v2</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/v2</guid>
-<pubDate>2026-12-22T08:24:35Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8f7a93925ce343d5.png" alt=""><p>Article · n8n. 2.50.18 (2026-12-22) Bug Fixes core: Read Azure Blob buffers with a single request ( #48363 ) ( 9fd2a50 )</p>]]></description>
-</item>
-<item>
 <title>n8n@2.50.18</title>
 <link>https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.18</link>
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.18</guid>
@@ -290,13 +318,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.0</guid>
 <pubDate>2026-12-22T08:21:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/759b8ebd60a693f4.png" alt=""><p>Article · n8n. 3.8.0 (2026-12-22) Bug Fixes AI Agent Node: Keep upstream chat model timeouts out of Sentry ( #48201 ) ( f03cf7c ) ai-builder: Apply Assistant context cues for tools that call_tool runs ( #47217 ) ( 457296d ) ai-builder: Ask for setup values in a form the user knows ( #47653 ) (</p>]]></description>
-</item>
-<item>
-<title>beta</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
-<pubDate>2026-12-22T08:20:12Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.8.0 (2026-12-22) Bug Fixes AI Agent Node: Keep upstream chat model timeouts out of Sentry ( #48201 ) ( f03cf7c ) ai-builder: Apply Assistant context cues for tools that call_tool runs ( #47217 ) ( 457296d ) ai-builder: Ask for setup values in a form the user knows ( #47653 ) (</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13598</title>

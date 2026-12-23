@@ -672,16 +672,17 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.8.0 (2026-12-22) Bug Fixes AI Agent Node: Keep upstream chat model timeouts out of Sentry ( #48201 ) ( f03cf7c ) ai-builder: Apply Assistant context cues for tools that call_tool runs ( #47217 ) ( 457296d ) ai-builder: Ask for setup values in a form the user knows ( #47653 ) ( ",
+      "summary": "3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T08:20:12Z",
+      "published": "2026-12-23T09:24:52Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
       "video": "",
       "categories": [
+        "homelab",
         "home-automation",
         "releases"
       ]
@@ -99454,11 +99455,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.18 (2026-12-22) Bug Fixes core: Read Azure Blob buffers with a single request ( #48363 ) ( 9fd2a50 )",
+      "summary": "2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: O",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-22T08:24:35Z",
+      "published": "2026-12-23T09:31:13Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -113342,13 +113343,65 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T09:02:08Z",
+      "published": "2026-12-23T09:03:21Z",
       "added_at": "2026-12-23T09:03:43Z",
       "image": "https://opengraph.githubassets.com/0299902fe5482c5d6f6608d717662a9a59ecc49ddff04edf51f39839ce010458/ggml-org/llama.cpp/releases/tag/b13648",
       "file": "media/1ade85afeaaa12fb.png",
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
+      "title": "llama.cpp b13649",
+      "summary": "metal: fix misaligned matrix loads in mul_mm ( #35659 ) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MU",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T09:33:38Z",
+      "added_at": "2026-12-23T09:33:47Z",
+      "image": "https://opengraph.githubassets.com/c37ccd697f0ccb1d583ee8ed0a32a74f6bde6328c7de8ce113200d7308810173/ggml-org/llama.cpp/releases/tag/b13649",
+      "file": "media/440166e65a60901c.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1",
+      "title": "n8n@3.8.1",
+      "summary": "3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T09:27:55Z",
+      "added_at": "2026-12-23T09:34:00Z",
+      "image": "https://opengraph.githubassets.com/66b07491893a9d77aa38b09565593d91f80dc9c74bedc57f68763c9c538d41db/n8n-io/n8n/releases/tag/n8n%403.8.1",
+      "file": "media/774717a70d028217.png",
+      "video": "",
+      "categories": [
+        "homelab",
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19",
+      "title": "n8n@2.50.19",
+      "summary": "2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: O",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T09:31:57Z",
+      "added_at": "2026-12-23T09:34:00Z",
+      "image": "https://opengraph.githubassets.com/3dca55d0fbe3a02b2d708243d4198ae8ab2a19c33f3ae112c13af330fb02e8ab/n8n-io/n8n/releases/tag/n8n%402.50.19",
+      "file": "media/4625d62067739619.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
