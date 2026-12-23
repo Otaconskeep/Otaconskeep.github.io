@@ -113489,6 +113489,23 @@
         "homelab",
         "communities"
       ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+      "title": "llama.cpp b13656",
+      "summary": "webgpu: fix CI, destroy the device before the driver cleans up at exit ( #35135 ) webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver, programs",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T12:32:04Z",
+      "added_at": "2026-12-23T12:33:49Z",
+      "image": "https://opengraph.githubassets.com/03a2338552a1fa18e6e11c7ba9e361a4dd52bf37775ba838303d725bd7ea5ccc/ggml-org/llama.cpp/releases/tag/b13656",
+      "file": "media/03875e23e2562af2.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }
