@@ -3,7 +3,28 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-23T02:51:28Z</lastBuildDate>
+<lastBuildDate>2026-12-23T04:06:33Z</lastBuildDate>
+<item>
+<title>llama.cpp b13642</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13642</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13642</guid>
+<pubDate>2026-12-23T04:29:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/0aca1ce7ebd32565.png" alt=""><p>Article · llama.cpp. opencl: add CPY f32 -&gt; q8_0/q4_0 for the KV cache shift, and 32-bit row index math in kernel_fwht ( #35030 ) opencl: add CPY f32 -&gt; q8_0/q4_0 for the KV cache shift Assisted-by: Claude Code opencl: use 32-bit row index math in kernel_fwht Assisted-by: Claude Code Website:</p>]]></description>
+</item>
+<item>
+<title>Development build (187a274)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-23T04:25:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 187a274 Date: 2026-12-23T03:46:23Z Subject: fix(ci): install Python for the Windows llama.cpp build This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13641</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13641</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13641</guid>
+<pubDate>2026-12-23T04:15:10Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/df0508fbb8330dfd.png" alt=""><p>Article · llama.cpp. opencl : make build_program_from_source_ex internal and cache remaining ops ( #35535 ) opencl : cache leftover flash-attention programs on disk Assisted-by: Grok 4.7 opencl : make build_program_from_source_ex internal and cache remaining ops Assisted-by: Antigravity Website:</p>]]></description>
+</item>
 <item>
 <title>llama.cpp b13640</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13640</link>
@@ -12,25 +33,11 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/46d489f6a0833bc0.png" alt=""><p>Article · llama.cpp. opencl: support COL2IM_1D ( #35542 ) Assisted-by: ChatGPT Website:</p>]]></description>
 </item>
 <item>
-<title>Development build (f70179f)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-23T03:50:26Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: f70179f Date: 2026-12-23T03:30:34Z Subject: test(addons): list the pin specs in the suite inventories This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13639</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13639</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13639</guid>
 <pubDate>2026-12-23T03:40:16Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c177498574db30e2.png" alt=""><p>Article · llama.cpp. CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP ( #33149 ) CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly ma</p>]]></description>
-</item>
-<item>
-<title>llama.cpp b13641</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13641</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13641</guid>
-<pubDate>2026-12-23T01:43:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/df0508fbb8330dfd.png" alt=""><p>Article · llama.cpp. opencl : make build_program_from_source_ex internal and cache remaini…</p>]]></description>
 </item>
 <item>
 <title>NVIDIA Nemotron Labs-Dory2.0 4B</title>
@@ -43643,11 +43650,11 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<title>I&#x27;m starting a homelab festival (you&#x27;re invited)</title>
+<link>https://www.youtube.com/watch?v=7I0pjHC4U7I</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=7I0pjHC4U7I</guid>
 <pubDate>2026-09-26T07:01:03-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4bfe6bb1f1622204.jpg" alt=""><p>Video · Jeff Geerling. REGISTER NOW!</p>]]></description>
 </item>
 <item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
@@ -43991,13 +43998,6 @@
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wq2hfc/jev_vs_kev_opensource_jev_alternative_tested_side/</guid>
 <pubDate>2026-09-25T17:30:26+00:00</pubDate>
 <description><![CDATA[Reddit · r/LocalLLaMA. We hosted Kev 4B (Jared Palmer&#x27;s Apache-2.0 fine-tune of Qwen3.5-4B) and ran it side by side with Jev on the same endpoint to see how it compares. We built a fresh set of 362 items published after both models shipped (new arXiv papers, Stack Exchange questions, GitHub issues), wi]]></description>
-</item>
-<item>
-<title>I&#x27;m starting a homelab festival (you&#x27;re invited)</title>
-<link>https://www.youtube.com/watch?v=7I0pjHC4U7I</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=7I0pjHC4U7I</guid>
-<pubDate>2026-09-25T15:00:38+00:00</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4bfe6bb1f1622204.jpg" alt=""><p>Video · Jeff Geerling. Video from Jeff Geerling.</p>]]></description>
 </item>
 <item>
 <title>Armbian for Amlogic, Rockchip, and Allwinner devices brings Linux to a wide range of TV boxes, including models without official support. Replace A</title>
@@ -45195,6 +45195,13 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
+</item>
+<item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
