@@ -113321,14 +113321,31 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
       "title": "llama.cpp b13647",
-      "summary": "CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte a…",
+      "summary": "CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned ( #35567 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T08:12:36Z",
+      "published": "2026-12-23T08:44:07Z",
       "added_at": "2026-12-23T08:33:40Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/b8b654be859fee69.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "title": "llama.cpp b13648",
+      "summary": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". ",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T09:02:08Z",
+      "added_at": "2026-12-23T09:03:43Z",
+      "image": "https://opengraph.githubassets.com/0299902fe5482c5d6f6608d717662a9a59ecc49ddff04edf51f39839ce010458/ggml-org/llama.cpp/releases/tag/b13648",
+      "file": "media/1ade85afeaaa12fb.png",
       "video": "",
       "categories": [
         "local-models",

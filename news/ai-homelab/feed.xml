@@ -5,18 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-23T04:06:33Z</lastBuildDate>
 <item>
-<title>llama.cpp b13646</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13646</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13646</guid>
-<pubDate>2026-12-23T08:21:35Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d94c03cb0d81e156.png" alt=""><p>Article · llama.cpp. openvino: CI fixes, multimodal, MoE and recurrent model updates. ( #35655 ) openvino: optionally run the GPU lookup of weight tables in host memory, such as token_embd, on the CPU openvino: add GGML_OPENVINO_NPU_DECODE_CONFIG for NPU decode-only properties Assisted-by: Claude Opu</p>]]></description>
+<title>llama.cpp b13648</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13648</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13648</guid>
+<pubDate>2026-12-23T09:02:08Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1ade85afeaaa12fb.png" alt=""><p>Article · llama.cpp. CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with &quot;misaligned address&quot;.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13647</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13647</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13647</guid>
-<pubDate>2026-12-23T08:12:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b8b654be859fee69.png" alt=""><p>Article · llama.cpp. CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte a…</p>]]></description>
+<pubDate>2026-12-23T08:44:07Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b8b654be859fee69.png" alt=""><p>Article · llama.cpp. CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned ( #35567 ) Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13646</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13646</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13646</guid>
+<pubDate>2026-12-23T08:21:35Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/d94c03cb0d81e156.png" alt=""><p>Article · llama.cpp. openvino: CI fixes, multimodal, MoE and recurrent model updates. ( #35655 ) openvino: optionally run the GPU lookup of weight tables in host memory, such as token_embd, on the CPU openvino: add GGML_OPENVINO_NPU_DECODE_CONFIG for NPU decode-only properties Assisted-by: Claude Opu</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13645</title>
