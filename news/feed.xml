@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-23T19:14:19Z</lastBuildDate>
 <item>
-<title>Development build (bba659c)</title>
+<title>Development build (5ff15ee)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-24T00:20:46Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: bba659c Date: 2026-12-23T21:25:17Z Subject: chore: ⬆️ Update leejet/stable-diffusion.cpp to addada676a2a1f23b49c69ad416185b72b74084d ( #14097 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+<pubDate>2026-12-24T01:02:10Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 5ff15ee Date: 2026-12-24T00:19:18Z Subject: feat(ui): Placement view rework, phase 1 (kit baseline + honest states) ( #14085 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>LocalAI v5.3.1</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/v5.3.1</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/v5.3.1</guid>
+<pubDate>2026-12-24T00:48:06Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/66269c52acc060cc.png" alt=""><p>Article · LocalAI. LocalAI 5.3.1 is out! A patch release for 5.3.0. It fixes high host memory use in the llama.cpp backend and collects fixes for the APIs, gallery installs and several backends. Highlights: 🧠 llama.cpp leaves room for the prompt cache and checkpoints before it keeps a large table i</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13678</title>
@@ -108,13 +115,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13666</guid>
 <pubDate>2026-12-23T20:25:22Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/40ff6dd642616df3.png" alt=""><p>Article · llama.cpp. HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns ( #35594 ) Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assist</p>]]></description>
-</item>
-<item>
-<title>LocalAI v5.3.1</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/v5.3.1</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/v5.3.1</guid>
-<pubDate>2026-12-23T20:13:53Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/66269c52acc060cc.png" alt=""><p>Article · LocalAI. LocalAI 5.3.1 is out! A patch release for 5.3.0. It fixes high host memory use in the llama.cpp backend and collects fixes for the APIs, gallery installs and several backends. Highlights: 🧠 llama.cpp leaves room for the prompt cache and checkpoints before it keeps a large table i</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.115.0</title>
