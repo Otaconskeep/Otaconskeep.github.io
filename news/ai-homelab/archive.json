@@ -113899,15 +113899,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
-      "title": "b13679: CUDA: trim unused ncols2 FA instantiations (#35697)",
-      "summary": "Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fat",
+      "title": "llama.cpp b13679",
+      "summary": "CUDA: trim unused ncols2 FA instantiations ( #35697 ) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 ",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T23:28:45Z",
+      "published": "2026-12-24T02:02:03Z",
       "added_at": "2026-12-24T00:03:27Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/a693afc80e5492e6.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+      "title": "llama.cpp b13680",
+      "summary": "hex-gdn: use widening multiply on qf16 add result in f16 output path …",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-23T23:54:04Z",
+      "added_at": "2026-12-24T02:03:32Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/469839285910d0da.png",
       "video": "",
       "categories": [
         "local-models",

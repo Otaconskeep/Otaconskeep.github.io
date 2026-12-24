@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-23T19:14:19Z</lastBuildDate>
 <item>
+<title>llama.cpp b13679</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13679</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13679</guid>
+<pubDate>2026-12-24T02:02:03Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a693afc80e5492e6.png" alt=""><p>Article · llama.cpp. CUDA: trim unused ncols2 FA instantiations ( #35697 ) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2</p>]]></description>
+</item>
+<item>
 <title>Development build (5ff15ee)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
@@ -17,6 +24,13 @@
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/v5.3.1</guid>
 <pubDate>2026-12-24T00:48:06Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/66269c52acc060cc.png" alt=""><p>Article · LocalAI. LocalAI 5.3.1 is out! A patch release for 5.3.0. It fixes high host memory use in the llama.cpp backend and collects fixes for the APIs, gallery installs and several backends. Highlights: 🧠 llama.cpp leaves room for the prompt cache and checkpoints before it keeps a large table i</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13680</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13680</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13680</guid>
+<pubDate>2026-12-23T23:54:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/469839285910d0da.png" alt=""><p>Article · llama.cpp. hex-gdn: use widening multiply on qf16 add result in f16 output path …</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13678</title>
@@ -38,13 +52,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13677</guid>
 <pubDate>2026-12-23T23:35:00Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/55cb2a7324336954.png" alt=""><p>Article · llama.cpp. opencl : fix startup with older Android drivers ( #35515 ) Website:</p>]]></description>
-</item>
-<item>
-<title>b13679: CUDA: trim unused ncols2 FA instantiations (#35697)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13679</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13679</guid>
-<pubDate>2026-12-23T23:28:45Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/a693afc80e5492e6.png" alt=""><p>Article · llama.cpp. Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fat</p>]]></description>
 </item>
 <item>
 <title>1.108.35 (LTS)</title>
