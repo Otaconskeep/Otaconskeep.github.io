@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.7.5 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48530 ) ( 2e7694e ) core: Read Azure Blob buffers with a single request ( #48362 ) ( 4202df4 ) core: Show execution data when a sub-workflow uses a team project credential ( #4848",
+      "summary": "3.7.6 (2026-12-24) Bug Fixes core: Name the n8n version when a promotion branch has no manifest.json ( #48495 ) ( 5436579 ) core: Remove SSO project access when the project roles claim is missing ( #48595 ) ( d93aecb )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T09:38:55Z",
+      "published": "2026-12-24T08:28:14Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -672,17 +672,16 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted",
+      "summary": "3.8.2 (2026-12-24) Bug Fixes core: Remove SSO project access when the project roles claim is missing ( #48594 ) ( 617b8a2 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T09:37:16Z",
+      "published": "2026-12-24T08:20:15Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
       "video": "",
       "categories": [
-        "homelab",
         "home-automation",
         "releases"
       ]
@@ -88970,12 +88969,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (06dd5f1)",
-      "summary": "Commit: 06dd5f1 Date: 2026-12-24T05:15:21Z Subject: test(ui): follow the GPU sampling default and the MXFP4 switch in the editor specs This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (97ecb58)",
+      "summary": "Commit: 97ecb58 Date: 2026-12-24T08:02:53Z Subject: fix(ui): ready the pictures of a chat answer after every commit This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-24T05:39:58Z",
+      "published": "2026-12-24T08:27:48Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -99455,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: O",
+      "summary": "2.50.20 (2026-12-24) Bug Fixes core: Send Content-MD5 on S3 DeleteObjects requests ( #48492 ) ( e03db37 ) Linear Node: Mark the API key as required ( #48624 ) ( e81b24f )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-23T09:31:13Z",
+      "published": "2026-12-24T08:21:19Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -114030,6 +114029,57 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2",
+      "title": "n8n@3.8.2",
+      "summary": "3.8.2 (2026-12-24) Bug Fixes core: Remove SSO project access when the project roles claim is missing ( #48594 ) ( 617b8a2 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-24T08:22:01Z",
+      "added_at": "2026-12-24T08:33:39Z",
+      "image": "https://opengraph.githubassets.com/431893786aa632107d0539f027486712eb80645fd9aed714b9c128b2aa06c3a8/n8n-io/n8n/releases/tag/n8n%403.8.2",
+      "file": "media/02ee84ceee231fbb.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
+      "title": "n8n@3.7.6",
+      "summary": "3.7.6 (2026-12-24) Bug Fixes core: Name the n8n version when a promotion branch has no manifest.json ( #48495 ) ( 5436579 ) core: Remove SSO project access when the project roles claim is missing ( #48595 ) ( d93aecb )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-24T08:30:23Z",
+      "added_at": "2026-12-24T08:33:39Z",
+      "image": "https://opengraph.githubassets.com/afbeb6167fb382ba80fda30709227fc4e01e4a68aa3a2849a3c19f32abad1c9c/n8n-io/n8n/releases/tag/n8n%403.7.6",
+      "file": "media/650cf0271ec966b9.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20",
+      "title": "n8n@2.50.20",
+      "summary": "2.50.20 (2026-12-24) Bug Fixes core: Send Content-MD5 on S3 DeleteObjects requests ( #48492 ) ( e03db37 ) Linear Node: Mark the API key as required ( #48624 ) ( e81b24f )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-24T08:21:23Z",
+      "added_at": "2026-12-24T08:33:39Z",
+      "image": "https://opengraph.githubassets.com/b22f1e5c4f58b379b95bab895bfdc193c23140dce8fa4cf275be67068076ef2f/n8n-io/n8n/releases/tag/n8n%402.50.20",
+      "file": "media/d7622bc1d5ec37b9.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
