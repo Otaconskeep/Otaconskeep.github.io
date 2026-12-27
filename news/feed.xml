@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-27T13:31:34Z</lastBuildDate>
 <item>
-<title>Development build (6762a77)</title>
+<title>llama.cpp b13735</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13735</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13735</guid>
+<pubDate>2026-12-27T18:03:30Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7247891100149ca0.png" alt=""><p>Article · llama.cpp. sampling: take top-k candidates straight from the logits when possible ( #32458 ) sampling: take top-k candidates straight from the logits when possible sampling: pass k to set_logits at both call sites sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13734</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13734</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13734</guid>
+<pubDate>2026-12-27T17:45:11Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/63aabdc2bdba61e4.png" alt=""><p>Article · llama.cpp. CUDA: workaround for unroll bug in nvcc #36042 ) On CUDA Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda. Website:</p>]]></description>
+</item>
+<item>
+<title>Development build (71dc590)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-27T16:42:48Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 6762a77 Date: 2026-12-27T14:32:17Z Subject: test(addons): list the new language and sole-resource specs in the suite inventory This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+<pubDate>2026-12-27T17:37:27Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 71dc590 Date: 2026-12-27T15:52:06Z Subject: docs(llama-cpp): list each Faster replies switch once in the engine settings table This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13733</title>
@@ -24,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13732</guid>
 <pubDate>2026-12-27T14:39:30Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/50e6cf5c15174e86.png" alt=""><p>Article · llama.cpp. CUDA: add mul_mat kernels for skinny matrices at few columns ( #36014 ) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few r</p>]]></description>
-</item>
-<item>
-<title>b13734: CUDA: workaround for unroll bug in nvcc</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13734</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13734</guid>
-<pubDate>2026-12-27T13:49:43Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/63aabdc2bdba61e4.png" alt=""><p>Article · llama.cpp. On CUDA Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13731</title>
@@ -191,7 +198,7 @@
 <link>https://lemmy.world/post/56196272</link>
 <guid isPermaLink="true">https://lemmy.world/post/56196272</guid>
 <pubDate>Fri, 25 Dec 2026 20:33:51 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 206 points | 18 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 207 points | 18 comments]]></description>
 </item>
 <item>
 <title>Building a Private AI Homelab</title>
