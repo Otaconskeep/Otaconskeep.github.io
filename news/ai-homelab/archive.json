@@ -114698,7 +114698,7 @@
     {
       "url": "https://lemmy.world/post/56196272",
       "title": "how I made $160 by mining crypto using AI scrapers",
-      "summary": "submitted by copacetic to selfhosted 199 points | 18 comments",
+      "summary": "submitted by copacetic to selfhosted 201 points | 18 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -115137,15 +115137,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732",
-      "title": "b13732: CUDA: add mul_mat kernels for skinny matrices at few columns (#36014)",
-      "summary": "CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than ",
+      "title": "llama.cpp b13732",
+      "summary": "CUDA: add mul_mat kernels for skinny matrices at few columns ( #36014 ) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few r",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-27T13:40:23Z",
+      "published": "2026-12-27T14:33:52Z",
       "added_at": "2026-12-27T14:04:14Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/50e6cf5c15174e86.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+      "title": "b13733: llama : opt-in BF16 activations (`--act-type bf16`) (#33975)",
+      "summary": "llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 common : add --act-type llama-ben",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-27T13:44:51Z",
+      "added_at": "2026-12-27T14:34:09Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/7bc588e1e4b713ae.png",
       "video": "",
       "categories": [
         "local-models",

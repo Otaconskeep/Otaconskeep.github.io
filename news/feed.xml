@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-27T13:31:34Z</lastBuildDate>
 <item>
-<title>b13732: CUDA: add mul_mat kernels for skinny matrices at few columns (#36014)</title>
+<title>llama.cpp b13732</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13732</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13732</guid>
-<pubDate>2026-12-27T13:40:23Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/50e6cf5c15174e86.png" alt=""><p>Article · llama.cpp. CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than</p>]]></description>
+<pubDate>2026-12-27T14:33:52Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/50e6cf5c15174e86.png" alt=""><p>Article · llama.cpp. CUDA: add mul_mat kernels for skinny matrices at few columns ( #36014 ) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few r</p>]]></description>
+</item>
+<item>
+<title>b13733: llama : opt-in BF16 activations (`--act-type bf16`) (#33975)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13733</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13733</guid>
+<pubDate>2026-12-27T13:44:51Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7bc588e1e4b713ae.png" alt=""><p>Article · llama.cpp. llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 common : add --act-type llama-ben</p>]]></description>
 </item>
 <item>
 <title>Development build (ec36097)</title>
@@ -177,7 +184,7 @@
 <link>https://lemmy.world/post/56196272</link>
 <guid isPermaLink="true">https://lemmy.world/post/56196272</guid>
 <pubDate>Fri, 25 Dec 2026 20:33:51 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 199 points | 18 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 201 points | 18 comments]]></description>
 </item>
 <item>
 <title>Building a Private AI Homelab</title>
