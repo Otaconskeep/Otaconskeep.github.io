@@ -3,7 +3,14 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-27T04:03:14Z</lastBuildDate>
+<lastBuildDate>2026-12-27T13:31:34Z</lastBuildDate>
+<item>
+<title>b13732: CUDA: add mul_mat kernels for skinny matrices at few columns (#36014)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13732</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13732</guid>
+<pubDate>2026-12-27T13:40:23Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/50e6cf5c15174e86.png" alt=""><p>Article · llama.cpp. CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than</p>]]></description>
+</item>
 <item>
 <title>Development build (ec36097)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
@@ -170,7 +177,7 @@
 <link>https://lemmy.world/post/56196272</link>
 <guid isPermaLink="true">https://lemmy.world/post/56196272</guid>
 <pubDate>Fri, 25 Dec 2026 20:33:51 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 197 points | 18 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 199 points | 18 comments]]></description>
 </item>
 <item>
 <title>Building a Private AI Homelab</title>
