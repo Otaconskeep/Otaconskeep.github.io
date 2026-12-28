@@ -88974,7 +88974,7 @@
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-28T13:55:28Z",
+      "published": "2026-12-28T14:05:27Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -115427,7 +115427,7 @@
     {
       "url": "https://lemmy.world/post/56314850",
       "title": "[AIP] Hurt your local clankers feeling by treating it like a fancy CTRL+F with AskJeebs",
-      "summary": "submitted by Spite_By_Design_LLC to selfhosted -5 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo",
+      "summary": "submitted by Spite_By_Design_LLC to selfhosted -7 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -115545,15 +115545,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754",
-      "title": "b13754: CUDA: refactor MMVQ kernel configuration (#36068)",
-      "summary": "Assisted-by: Antigravity",
+      "title": "llama.cpp b13754",
+      "summary": "CUDA: refactor MMVQ kernel configuration ( #36068 ) Assisted-by: Antigravity Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-28T13:13:21Z",
+      "published": "2026-12-28T14:23:09Z",
       "added_at": "2026-12-28T14:04:06Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/8ea900a0e895e01f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755",
+      "title": "b13755: model : scale the input of ssm_out in plamo2 (#35798)",
+      "summary": "model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA, and with Q8_0 on the CPU too. The projection is linear,",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-28T13:30:14Z",
+      "added_at": "2026-12-28T14:34:00Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/3c129b1fde0493bc.png",
       "video": "",
       "categories": [
         "local-models",
