@@ -3,7 +3,21 @@
 <title>AI &amp; Homelab News</title>
 <link>https://otaconskeep.github.io/news/ai-homelab/</link>
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
-<lastBuildDate>2026-12-28T04:06:10Z</lastBuildDate>
+<lastBuildDate>2026-12-28T13:33:00Z</lastBuildDate>
+<item>
+<title>llama.cpp b13753</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13753</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13753</guid>
+<pubDate>2026-12-28T13:57:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbd83ff49b3c0cf6.png" alt=""><p>Article · llama.cpp. convert : use ReLU for DistilBERT classification ( #35946 ) convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: O</p>]]></description>
+</item>
+<item>
+<title>Development build (1c8c764)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-28T13:55:28Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 1c8c764 Date: 2026-12-28T12:34:51Z Subject: chore(strata): bump Strata pins to v0.2.44 ( #14301 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
 <item>
 <title>llama.cpp b13752</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13752</link>
@@ -12,25 +26,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/db0ca123f6c11af6.png" alt=""><p>Article · llama.cpp. convert, quantize : force plamo2 ssm_out to BF16/F32 ( #36123 ) The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN. Store ssm_out as BF16 when the output type i</p>]]></description>
 </item>
 <item>
+<title>b13754: CUDA: refactor MMVQ kernel configuration (#36068)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13754</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13754</guid>
+<pubDate>2026-12-28T13:13:21Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8ea900a0e895e01f.png" alt=""><p>Article · llama.cpp. Assisted-by: Antigravity</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13751</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13751</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13751</guid>
 <pubDate>2026-12-28T13:08:48Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4124b558bfaeedd2.png" alt=""><p>Article · llama.cpp. jinja : support dotted attribute paths in filters ( #36069 ) Assisted-by: Claude Opus 5.6 Website:</p>]]></description>
-</item>
-<item>
-<title>Development build (d9cfd37)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-28T13:07:24Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: d9cfd37 Date: 2026-12-28T11:51:56Z Subject: perf(llama-cpp): run the MTP catch-up graph by default on unified GPUs This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
-</item>
-<item>
-<title>b13753: convert : use ReLU for DistilBERT classification (#35946)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13753</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13753</guid>
-<pubDate>2026-12-28T13:03:44Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbd83ff49b3c0cf6.png" alt=""><p>Article · llama.cpp. convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: OpenAI Codex tests : drop the DistilBERT conversion test Assi</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13749</title>
@@ -48,10 +55,24 @@
 </item>
 <item>
 <title>[AIP] Hurt your local clankers feeling by treating it like a fancy CTRL+F with AskJeebs</title>
+<link>https://lemmy.dbzer0.com/post/80665983</link>
+<guid isPermaLink="true">https://lemmy.dbzer0.com/post/80665983</guid>
+<pubDate>Mon, 28 Dec 2026 12:05:00 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
+</item>
+<item>
+<title>[AIP] Hurt your local clankers feeling by treating it like a fancy CTRL+F with AskJeebs</title>
 <link>https://lemmy.world/post/56314850</link>
 <guid isPermaLink="true">https://lemmy.world/post/56314850</guid>
 <pubDate>Mon, 28 Dec 2026 11:53:56 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -3 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -5 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo]]></description>
+</item>
+<item>
+<title>Is this the right place to show a big project developed entirely using local LLMs?</title>
+<link>https://lemmy.trippy.pizza/post/2420049</link>
+<guid isPermaLink="true">https://lemmy.trippy.pizza/post/2420049</guid>
+<pubDate>Mon, 28 Dec 2026 11:18:44 +0000</pubDate>
+<description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
 <title>llama.cpp b13747</title>
