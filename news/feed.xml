@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-28T13:33:00Z</lastBuildDate>
 <item>
+<title>llama.cpp b13774</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13774</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13774</guid>
+<pubDate>2026-12-28T23:03:46Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/034a7f2338e318c4.png" alt=""><p>Article · llama.cpp. hexagon: support permuted src0/dst in binary ops ( #35758 ) hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim2</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13773</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13773</guid>
+<pubDate>2026-12-28T22:49:05Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e23fa3292e357766.png" alt=""><p>Article · llama.cpp. vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when th</p>]]></description>
+</item>
+<item>
 <title>Development build (91f31e5)</title>
 <link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
 <guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
@@ -12,25 +26,18 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 91f31e5 Date: 2026-12-28T17:05:26Z Subject: fix(llama-cpp): keep the MoE cache size that the user sets ( #14307 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
+<title>llama.cpp b13782</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13782</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13782</guid>
+<pubDate>2026-12-28T22:08:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9741696af58b47f1.png" alt=""><p>Article · llama.cpp. metal : rebuild and score the fa-vec table from archived sweep logs (…</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13762</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13762</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13762</guid>
 <pubDate>2026-12-28T22:06:19Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e12edf2c8831de59.png" alt=""><p>Article · llama.cpp. model: Support MiniCPM-o 5.5 (text and vision) ( #35686 ) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost geo_ghost@icloud.com mtmd : add M</p>]]></description>
-</item>
-<item>
-<title>b13774: hexagon: support permuted src0/dst in binary ops (#35758)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13774</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13774</guid>
-<pubDate>2026-12-28T22:00:13Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/034a7f2338e318c4.png" alt=""><p>Article · llama.cpp. hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim2 contiguity check in binary op solver hex-fusion: reject per</p>]]></description>
-</item>
-<item>
-<title>b13773: vulkan: run ARGMAX as TOP_K with k = 1 (#35992)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13773</guid>
-<pubDate>2026-12-28T21:49:47Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e23fa3292e357766.png" alt=""><p>Article · llama.cpp. vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13760</title>
@@ -75,13 +82,6 @@
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8ea900a0e895e01f.png" alt=""><p>Article · llama.cpp. CUDA: refactor MMVQ kernel configuration ( #36068 ) Assisted-by: Antigravity Website:</p>]]></description>
 </item>
 <item>
-<title>llama.cpp b13753</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13753</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13753</guid>
-<pubDate>2026-12-28T13:57:14Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbd83ff49b3c0cf6.png" alt=""><p>Article · llama.cpp. convert : use ReLU for DistilBERT classification ( #35946 ) convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: O</p>]]></description>
-</item>
-<item>
 <title>llama.cpp b13752</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13752</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13752</guid>
@@ -94,6 +94,13 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13751</guid>
 <pubDate>2026-12-28T13:08:48Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4124b558bfaeedd2.png" alt=""><p>Article · llama.cpp. jinja : support dotted attribute paths in filters ( #36069 ) Assisted-by: Claude Opus 5.6 Website:</p>]]></description>
+</item>
+<item>
+<title>b13753: convert : use ReLU for DistilBERT classification (#35946)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13753</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13753</guid>
+<pubDate>2026-12-28T13:03:44Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbd83ff49b3c0cf6.png" alt=""><p>Article · llama.cpp. convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: OpenAI Codex tests : drop the DistilBERT conversion test Assi</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13749</title>
@@ -121,7 +128,7 @@
 <link>https://lemmy.world/post/56314850</link>
 <guid isPermaLink="true">https://lemmy.world/post/56314850</guid>
 <pubDate>Mon, 28 Dec 2026 11:53:56 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -18 points | 8 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equip]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -17 points | 8 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equip]]></description>
 </item>
 <item>
 <title>Is this the right place to show a big project developed entirely using local LLMs?</title>
