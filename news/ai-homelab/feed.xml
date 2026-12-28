@@ -5,6 +5,20 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-28T13:33:00Z</lastBuildDate>
 <item>
+<title>llama.cpp b13755</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13755</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13755</guid>
+<pubDate>2026-12-28T15:03:14Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3c129b1fde0493bc.png" alt=""><p>Article · llama.cpp. model : scale the input of ssm_out in plamo2 ( #35798 ) model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA,</p>]]></description>
+</item>
+<item>
+<title>b13758: llama_moe_cache: add disk-backed host cache (#33248)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13758</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13758</guid>
+<pubDate>2026-12-28T14:36:35Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/783fb6ea95cb191b.png" alt=""><p>Article · llama.cpp. llama: add llama_file::read_at llama: add infrastructure for file-backed moe cache llama: add disk-backed host cache for moe llama: add moe-cache-host-mib parameter and docs llama: preserve expert placement with disk-backed moe cache llama: abort on moe host cache read failure ll</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13754</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13754</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13754</guid>
@@ -24,13 +38,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13753</guid>
 <pubDate>2026-12-28T13:57:14Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/cbd83ff49b3c0cf6.png" alt=""><p>Article · llama.cpp. convert : use ReLU for DistilBERT classification ( #35946 ) convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: O</p>]]></description>
-</item>
-<item>
-<title>b13755: model : scale the input of ssm_out in plamo2 (#35798)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13755</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13755</guid>
-<pubDate>2026-12-28T13:30:14Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3c129b1fde0493bc.png" alt=""><p>Article · llama.cpp. model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA, and with Q8_0 on the CPU too. The projection is linear,</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13752</title>
@@ -72,7 +79,7 @@
 <link>https://lemmy.world/post/56314850</link>
 <guid isPermaLink="true">https://lemmy.world/post/56314850</guid>
 <pubDate>Mon, 28 Dec 2026 11:53:56 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -7 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -8 points | 0 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equipo]]></description>
 </item>
 <item>
 <title>Is this the right place to show a big project developed entirely using local LLMs?</title>
