@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-28T04:06:10Z</lastBuildDate>
 <item>
-<title>b13744: server: save the outgoing conversation to the prompt cache (#35898)</title>
+<title>llama.cpp b13745</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13745</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13745</guid>
+<pubDate>2026-12-28T09:32:09Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/5a4b5925f378e579.png" alt=""><p>Article · llama.cpp. llama : restore the scheduler reservation after decoding device embeddings ( #36083 ) Request a new reservation on the next decode so that text prefill does not keep reallocating buffers after an image. Fix suggested by @karypid in #26873 (comment) Assisted-by: Codex Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13747</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13747</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13747</guid>
+<pubDate>2026-12-28T09:27:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/3913d28757db7077.png" alt=""><p>Article · llama.cpp. jinja : parse float filter strings like jinja2 ( #35831 )</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13744</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13744</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13744</guid>
-<pubDate>2026-12-28T08:40:51Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/40599f4d664c05bb.png" alt=""><p>Article · llama.cpp. A slot selected by similarity was saved only when less than half of its tokens were kept. Two conversations sharing a long system prompt stay above that, so each one overwrote the other without saving it. Save the slot when the new prompt does not contain its last user message an</p>]]></description>
+<pubDate>2026-12-28T09:21:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/40599f4d664c05bb.png" alt=""><p>Article · llama.cpp. server: save the outgoing conversation to the prompt cache ( #35898 ) A slot selected by similarity was saved only when less than half of its tokens were kept. Two conversations sharing a long system prompt stay above that, so each one overwrote the other without saving it. Save</p>]]></description>
 </item>
 <item>
 <title>Development build (0fcd592)</title>
@@ -268,7 +282,7 @@
 <link>https://lemmy.world/post/56196272</link>
 <guid isPermaLink="true">https://lemmy.world/post/56196272</guid>
 <pubDate>Fri, 25 Dec 2026 20:33:51 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 209 points | 20 comments]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by copacetic to selfhosted 210 points | 20 comments]]></description>
 </item>
 <item>
 <title>Building a Private AI Homelab</title>
@@ -44546,6 +44560,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -46091,13 +46112,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
