@@ -115936,15 +115936,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
-      "title": "b13802: cuda: avoid unnecessary loop overhead in small-K MMVQ (#36163)",
-      "summary": "hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contribute at most once to each of the up and gate projections. Assisted-",
+      "title": "llama.cpp b13802",
+      "summary": "cuda: avoid unnecessary loop overhead in small-K MMVQ ( #36163 ) hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contribu",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-29T15:25:48Z",
+      "published": "2026-12-29T15:59:24Z",
       "added_at": "2026-12-29T15:34:09Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/f3fdab1050fb2584.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+      "title": "llama.cpp b13804",
+      "summary": "ci, tests, backends : fix recurring CI failures (HRX, Metal, OpenVINO…",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-29T15:57:40Z",
+      "added_at": "2026-12-29T16:04:08Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/869c234651a1f3e9.png",
       "video": "",
       "categories": [
         "local-models",
