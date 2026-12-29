@@ -5,11 +5,18 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-29T13:36:08Z</lastBuildDate>
 <item>
-<title>b13808: server : create the disk prompt cache files with mode 0600 (#35700)</title>
+<title>llama.cpp b13808</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13808</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13808</guid>
-<pubDate>2026-12-29T22:00:07Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4479fffcf2a8a5bd.png" alt=""><p>Article · llama.cpp. server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code</p>]]></description>
+<pubDate>2026-12-29T22:33:56Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/4479fffcf2a8a5bd.png" alt=""><p>Article · llama.cpp. server : create the disk prompt cache files with mode 0600 ( #35700 ) server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code Website:</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13807</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13807</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13807</guid>
+<pubDate>2026-12-29T22:04:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6c9d654a0b94aa8f.png" alt=""><p>Article · llama.cpp. ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 ( #35735 ) Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -&gt; rearrange</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13806</title>
@@ -17,13 +24,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13806</guid>
 <pubDate>2026-12-29T21:36:46Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/fa464616961b5ab8.png" alt=""><p>Article · llama.cpp. HIP: improve the wmma mmq-few kernel and port it to CDNA mfma ( #33411 ) Website:</p>]]></description>
-</item>
-<item>
-<title>b13807: ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 (#35735)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13807</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13807</guid>
-<pubDate>2026-12-29T21:35:42Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6c9d654a0b94aa8f.png" alt=""><p>Article · llama.cpp. Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -&gt; rearranged the build so that the docs generator pulls in object files built when</p>]]></description>
 </item>
 <item>
 <title>Development build (0d9e308)</title>
@@ -6785,7 +6785,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
@@ -44819,13 +44819,6 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>2026-09-26T07:01:03-07:00</pubDate>
-<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
-</item>
-<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -46371,6 +46364,13 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
+</item>
+<item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
+<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
