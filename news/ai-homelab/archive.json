@@ -115992,13 +115992,48 @@
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-29T21:32:40Z",
+      "published": "2026-12-29T21:36:46Z",
       "added_at": "2026-12-29T18:04:14Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/fa464616961b5ab8.png",
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+      "title": "b13808: server : create the disk prompt cache files with mode 0600 (#35700)",
+      "summary": "server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-29T22:00:07Z",
+      "added_at": "2026-12-29T22:04:18Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/4479fffcf2a8a5bd.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "title": "b13807: ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 (#35735)",
+      "summary": "Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -> rearranged the build so that the docs generator pulls in object files built when",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-29T21:35:42Z",
+      "added_at": "2026-12-29T22:04:18Z",
+      "image": "https://opengraph.githubassets.com/6e1d78985deaa8fd9bed7cd3bd29bd91f0405c2f685e7e5ee8b202fc5feefb6d/ggml-org/llama.cpp/releases/tag/b13807",
+      "file": "media/6c9d654a0b94aa8f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "homelab",
         "releases"
       ]
     }
