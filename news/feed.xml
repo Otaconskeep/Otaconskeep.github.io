@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-28T13:33:00Z</lastBuildDate>
 <item>
+<title>Development build (91f31e5)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-29T00:51:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 91f31e5 Date: 2026-12-28T17:05:26Z Subject: fix(llama-cpp): keep the MoE cache size that the user sets ( #14307 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13792</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13792</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13792</guid>
@@ -38,13 +45,6 @@
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13773</guid>
 <pubDate>2026-12-28T22:49:05Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e23fa3292e357766.png" alt=""><p>Article · llama.cpp. vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when th</p>]]></description>
-</item>
-<item>
-<title>Development build (91f31e5)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-28T22:17:20Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 91f31e5 Date: 2026-12-28T17:05:26Z Subject: fix(llama-cpp): keep the MoE cache size that the user sets ( #14307 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13782</title>
@@ -149,7 +149,7 @@
 <link>https://lemmy.world/post/56314850</link>
 <guid isPermaLink="true">https://lemmy.world/post/56314850</guid>
 <pubDate>Mon, 28 Dec 2026 11:53:56 +0000</pubDate>
-<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -18 points | 8 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equip]]></description>
+<description><![CDATA[Lemmy · Lemmy selfhosted. submitted by Spite_By_Design_LLC to selfhosted -19 points | 8 comments Disclosure Design - Human Implementation - Generated Testing - Human Documentation - Pair Review - Pair github.com/bsgcl/AskJeebs Hello After…oh…way too much time, I’ve arrived at a certain level of grim equip]]></description>
 </item>
 <item>
 <title>Is this the right place to show a big project developed entirely using local LLMs?</title>
