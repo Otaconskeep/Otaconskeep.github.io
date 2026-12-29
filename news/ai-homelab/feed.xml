@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-29T13:36:08Z</lastBuildDate>
 <item>
+<title>b13802: cuda: avoid unnecessary loop overhead in small-K MMVQ (#36163)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13802</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13802</guid>
+<pubDate>2026-12-29T15:25:48Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f3fdab1050fb2584.png" alt=""><p>Article · llama.cpp. hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contribute at most once to each of the up and gate projections. Assisted-</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13801</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13801</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13801</guid>
