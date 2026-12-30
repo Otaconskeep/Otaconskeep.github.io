@@ -5,10 +5,17 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
+<title>Development build (7217e42)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-30T17:21:40Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 7217e42 Date: 2026-12-30T12:40:11Z Subject: fix(sandbox): save large layers and files written after a refresh ( #14378 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13837</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13837</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13837</guid>
-<pubDate>2026-12-30T16:58:04Z</pubDate>
+<pubDate>2026-12-30T17:16:42Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/894093139abe8422.png" alt=""><p>Article · llama.cpp. CUDA: do not read misaligned MUL_MAT views in pairs ( #36267 ) The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with &quot;CUDA error: misaligned address&quot;. mm_small_m checked the row stride</p>]]></description>
 </item>
 <item>
@@ -115,13 +122,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.3</guid>
 <pubDate>2026-12-30T08:18:42Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8bc8881ffb60cb4f.png" alt=""><p>Article · n8n. 3.8.3 (2026-12-30) Bug Fixes ai-builder: Fix Assistant browser approvals not showing until the page is refreshed ( #48896 ) ( 46f9998 ) editor: Keep expressions when typing with an IME ( #48893 ) ( de920d8 )</p>]]></description>
-</item>
-<item>
-<title>Development build (822d47c)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-30T07:50:24Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 822d47c Date: 2026-12-30T07:09:00Z Subject: docs(llama-cpp): record the GB10 check of the expert tiles kernel This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>LiteLLM v1.117.0-rc.1</title>
