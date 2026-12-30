@@ -5,18 +5,32 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
+<title>llama.cpp b13839</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13839</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13839</guid>
+<pubDate>2026-12-30T18:59:30Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1322b9215981b91b.png" alt=""><p>Article · llama.cpp. tests : use the MUL_MAT error limit in test_mul_mat_vec_strided ( #36324 ) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. Website:</p>]]></description>
+</item>
+<item>
+<title>b13840: jinja : handle negative width in indent filter (#36333)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13840</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13840</guid>
+<pubDate>2026-12-30T18:44:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c0065e11a9730ffa.png" alt=""><p>Article · llama.cpp. Assisted-by: Antigravity</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13838</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13838</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13838</guid>
-<pubDate>2026-12-30T18:31:51Z</pubDate>
+<pubDate>2026-12-30T18:36:35Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b4fa6c728545cd4b.png" alt=""><p>Article · llama.cpp. server : do not share the prompt between questions on non-causal decision models ( #35597 ) Assisted-by: Claude Opus 5.6 Website:</p>]]></description>
 </item>
 <item>
-<title>b13839: tests : use the MUL_MAT error limit in test_mul_mat_vec_strided (#36324)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13839</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13839</guid>
-<pubDate>2026-12-30T18:20:01Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1322b9215981b91b.png" alt=""><p>Article · llama.cpp. The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests.</p>]]></description>
+<title>LiteLLM v1.116.0</title>
+<link>https://github.com/BerriAI/litellm/releases/tag/v1.116.0</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.116.0</guid>
+<pubDate>2026-12-30T18:36:30Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/82b1c63f0756c6b2.png" alt=""><p>Article · LiteLLM. Verify Docker Image Signature cosign verify \ --certificate-identity</p>]]></description>
 </item>
 <item>
 <title>Development build (7217e42)</title>
@@ -157,13 +171,6 @@
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</guid>
 <pubDate>2026-12-30T01:05:36Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7158d24ecf234612.png" alt=""><p>Article · Ollama. docs: update desktop development and app connection instructions</p>]]></description>
-</item>
-<item>
-<title>LiteLLM v1.116.0</title>
-<link>https://github.com/BerriAI/litellm/releases/tag/v1.116.0</link>
-<guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.116.0</guid>
-<pubDate>2026-12-29T23:57:19Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/82b1c63f0756c6b2.png" alt=""><p>Article · LiteLLM. Verify Docker Image Signature cosign verify \ --certificate-identity</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13810</title>
