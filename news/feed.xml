@@ -5,6 +5,13 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
+<title>b13837: CUDA: do not read misaligned MUL_MAT views in pairs (#36267)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13837</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13837</guid>
+<pubDate>2026-12-30T16:21:36Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/894093139abe8422.png" alt=""><p>Article · llama.cpp. The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with &quot;CUDA error: misaligned address&quot;. mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13836</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13836</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13836</guid>

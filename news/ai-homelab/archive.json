@@ -116359,6 +116359,23 @@
         "local-models",
         "releases"
       ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837",
+      "title": "b13837: CUDA: do not read misaligned MUL_MAT views in pairs (#36267)",
+      "summary": "The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with \"CUDA error: misaligned address\". mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF ",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-30T16:21:36Z",
+      "added_at": "2026-12-30T16:34:04Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/894093139abe8422.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
     }
   ]
 }
