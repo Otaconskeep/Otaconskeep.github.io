@@ -5,18 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
+<title>Development build (7217e42)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2026-12-30T20:32:46Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 7217e42 Date: 2026-12-30T12:40:11Z Subject: fix(sandbox): save large layers and files written after a refresh ( #14378 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13842</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13842</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13842</guid>
+<pubDate>2026-12-30T20:19:08Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9ea88032429f6e31.png" alt=""><p>Article · llama.cpp. server : wake the yield worker only when a task is queued ( #36248 ) server : wake the yield worker only when a task is queued A speculative decoding round yields three times. Each yield woke the worker thread, and the end of each yield waited for the worker to wake up again and</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13841</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13841</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13841</guid>
 <pubDate>2026-12-30T19:56:13Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6be82a8d60414ddd.png" alt=""><p>Article · llama.cpp. speculative : add native DFly2 drafting for HY4 Flash ( #35929 ) speculative : add native DFly2 drafting for HY4 Flash Use the target&#x27;s normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing veri</p>]]></description>
-</item>
-<item>
-<title>b13842: server : wake the yield worker only when a task is queued (#36248)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13842</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13842</guid>
-<pubDate>2026-12-30T19:18:00Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/9ea88032429f6e31.png" alt=""><p>Article · llama.cpp. server : wake the yield worker only when a task is queued A speculative decoding round yields three times. Each yield woke the worker thread, and the end of each yield waited for the worker to wake up again and report idle, which blocked the main thread between two decodes. The w</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13840</title>
@@ -45,13 +52,6 @@
 <guid isPermaLink="true">https://github.com/BerriAI/litellm/releases/tag/v1.116.0</guid>
 <pubDate>2026-12-30T18:36:30Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/82b1c63f0756c6b2.png" alt=""><p>Article · LiteLLM. Verify Docker Image Signature cosign verify \ --certificate-identity</p>]]></description>
-</item>
-<item>
-<title>Development build (7217e42)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2026-12-30T17:40:44Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 7217e42 Date: 2026-12-30T12:40:11Z Subject: fix(sandbox): save large layers and files written after a refresh ( #14378 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13837</title>
@@ -45001,6 +45001,13 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
+<title>My Homelab Got Hacked – A Postmortem</title>
+<link>https://phunky.cafe/my-homelab-got-hacked/</link>
+<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
+<pubDate>2026-09-26T07:01:03-07:00</pubDate>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
+</item>
+<item>
 <title>Qwen3.8-27B IQ3_XXS vs Qwen3.6-35B-A3B Q4_K_M</title>
 <link>https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</link>
 <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1wqqv3b/qwen3827b_iq3_xxs_vs_qwen3635ba3b_q4_k_m/</guid>
@@ -46546,13 +46553,6 @@
 <guid isPermaLink="true">https://github.com/jellyfin/jellyfin/releases/tag/v12.0-rc5</guid>
 <pubDate>2026-08-11T00:34:55Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e7105872cd232d49.png" alt=""><p>Article · Jellyfin. 🚀 Jellyfin Server 12.0 RC5 We are pleased to announce the fifth release candidate preview release of Jellyfin 12.0! This is a preview release, intended for those interested in testing 12.0 before its final public release. We welcome testers to help find as many bugs as we can bef</p>]]></description>
-</item>
-<item>
-<title>My Homelab Got Hacked – A Postmortem</title>
-<link>https://phunky.cafe/my-homelab-got-hacked/</link>
-<guid isPermaLink="true">https://phunky.cafe/my-homelab-got-hacked/</guid>
-<pubDate>Mon, 10 Aug 2026 23:04:18 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · homelab. Article URL:]]></description>
 </item>
 <item>
 <title>LocalAI v4.8.2</title>
