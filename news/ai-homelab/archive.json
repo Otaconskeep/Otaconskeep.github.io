@@ -116227,7 +116227,7 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
       "title": "llama.cpp b13812",
-      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after e",
+      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input (",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
@@ -116430,15 +116430,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
-      "title": "b13840: jinja : handle negative width in indent filter (#36333)",
-      "summary": "Assisted-by: Antigravity",
+      "title": "llama.cpp b13840",
+      "summary": "jinja : handle negative width in indent filter ( #36333 ) Assisted-by: Antigravity Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-30T18:44:04Z",
+      "published": "2026-12-30T19:17:28Z",
       "added_at": "2026-12-30T19:04:19Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/c0065e11a9730ffa.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+      "title": "b13841: speculative : add native DFly2 drafting for HY4 Flash (#35929)",
+      "summary": "speculative : add native DFly2 drafting for HY4 Flash Use the target's normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing verifier handle rollback. Assisted-by: OpenAI Codex speculative : bat",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-30T19:11:11Z",
+      "added_at": "2026-12-30T19:34:14Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/6be82a8d60414ddd.png",
       "video": "",
       "categories": [
         "local-models",

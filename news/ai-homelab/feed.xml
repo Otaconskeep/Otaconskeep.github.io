@@ -5,18 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
+<title>llama.cpp b13840</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13840</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13840</guid>
+<pubDate>2026-12-30T19:17:28Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c0065e11a9730ffa.png" alt=""><p>Article · llama.cpp. jinja : handle negative width in indent filter ( #36333 ) Assisted-by: Antigravity Website:</p>]]></description>
+</item>
+<item>
+<title>b13841: speculative : add native DFly2 drafting for HY4 Flash (#35929)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13841</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13841</guid>
+<pubDate>2026-12-30T19:11:11Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/6be82a8d60414ddd.png" alt=""><p>Article · llama.cpp. speculative : add native DFly2 drafting for HY4 Flash Use the target&#x27;s normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing verifier handle rollback. Assisted-by: OpenAI Codex speculative : bat</p>]]></description>
+</item>
+<item>
 <title>llama.cpp b13839</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13839</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13839</guid>
 <pubDate>2026-12-30T18:59:30Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/1322b9215981b91b.png" alt=""><p>Article · llama.cpp. tests : use the MUL_MAT error limit in test_mul_mat_vec_strided ( #36324 ) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. Website:</p>]]></description>
-</item>
-<item>
-<title>b13840: jinja : handle negative width in indent filter (#36333)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13840</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13840</guid>
-<pubDate>2026-12-30T18:44:04Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c0065e11a9730ffa.png" alt=""><p>Article · llama.cpp. Assisted-by: Antigravity</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13838</title>
@@ -121,7 +128,7 @@
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13812</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13812</guid>
 <pubDate>2026-12-30T09:11:39Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/810a3ad9caf96a87.png" alt=""><p>Article · llama.cpp. openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after e</p>]]></description>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/810a3ad9caf96a87.png" alt=""><p>Article · llama.cpp. openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input (</p>]]></description>
 </item>
 <item>
 <title>n8n@3.7.7</title>
