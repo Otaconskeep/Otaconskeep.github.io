@@ -5,11 +5,25 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2026-12-30T13:35:27Z</lastBuildDate>
 <item>
-<title>b13837: CUDA: do not read misaligned MUL_MAT views in pairs (#36267)</title>
+<title>llama.cpp b13837</title>
 <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13837</link>
 <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13837</guid>
-<pubDate>2026-12-30T16:21:36Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/894093139abe8422.png" alt=""><p>Article · llama.cpp. The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with &quot;CUDA error: misaligned address&quot;. mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF</p>]]></description>
+<pubDate>2026-12-30T16:58:04Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/894093139abe8422.png" alt=""><p>Article · llama.cpp. CUDA: do not read misaligned MUL_MAT views in pairs ( #36267 ) The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with &quot;CUDA error: misaligned address&quot;. mm_small_m checked the row stride</p>]]></description>
+</item>
+<item>
+<title>n8n@3.8.4</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4</guid>
+<pubDate>2026-12-30T16:53:25Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/c210ab684a2cc9fa.png" alt=""><p>Article · n8n. 3.8.4 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49014 ) ( fd8f592 ) Features ai-builder: Let the Assistant cancel its background tasks ( #49012 ) ( 72e0062 )</p>]]></description>
+</item>
+<item>
+<title>beta</title>
+<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
+<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
+<pubDate>2026-12-30T16:52:09Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.8.4 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49014 ) ( fd8f592 ) Features ai-builder: Let the Assistant cancel its background tasks ( #49012 ) ( 72e0062 )</p>]]></description>
 </item>
 <item>
 <title>llama.cpp b13836</title>
@@ -101,13 +115,6 @@
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.3</guid>
 <pubDate>2026-12-30T08:18:42Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/8bc8881ffb60cb4f.png" alt=""><p>Article · n8n. 3.8.3 (2026-12-30) Bug Fixes ai-builder: Fix Assistant browser approvals not showing until the page is refreshed ( #48896 ) ( 46f9998 ) editor: Keep expressions when typing with an IME ( #48893 ) ( de920d8 )</p>]]></description>
-</item>
-<item>
-<title>beta</title>
-<link>https://github.com/n8n-io/n8n/releases/tag/beta</link>
-<guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/beta</guid>
-<pubDate>2026-12-30T08:17:27Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/f195a5e647d31823.png" alt=""><p>Article · n8n. 3.8.3 (2026-12-30) Bug Fixes ai-builder: Fix Assistant browser approvals not showing until the page is refreshed ( #48896 ) ( 46f9998 ) editor: Keep expressions when typing with an IME ( #48893 ) ( de920d8 )</p>]]></description>
 </item>
 <item>
 <title>Development build (822d47c)</title>
