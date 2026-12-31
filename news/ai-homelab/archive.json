@@ -306,11 +306,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "title": "stable",
-      "summary": "3.7.8 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49015 ) ( 5a24683 )",
+      "summary": "3.7.9 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49027 ) ( a91de76 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-30T14:06:40Z",
+      "published": "2026-12-31T08:23:31Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "media/19.png",
@@ -438,10 +438,10 @@
       "url": "https://phunky.cafe/my-homelab-got-hacked/",
       "title": "My Homelab Got Hacked – A Postmortem",
       "summary": "Article URL:",
-      "source": "Hacker News",
+      "source": "Hacker News · homelab",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-26T07:01:03-07:00",
+      "published": "Mon, 10 Aug 2026 23:04:18 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -574,7 +574,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Tue, 18 Aug 2026 20:42:19 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -672,11 +672,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
       "title": "beta",
-      "summary": "3.8.4 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49014 ) ( fd8f592 ) Features ai-builder: Let the Assistant cancel its background tasks ( #49012 ) ( 72e0062 )",
+      "summary": "3.8.5 (2026-12-31) Bug Fixes ai-builder: Accept a partial outcome in Assistant browser task reports ( #49013 ) ( f6a2ce6 ) API, core: Handle executions whose stored data is missing ( #49026 ) ( b3581f5 )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-30T16:52:09Z",
+      "published": "2026-12-31T08:18:22Z",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://opengraph.githubassets.com/e9d9f05b13f547b1c080b1d16028ce9f87c686e48e865def71f7b17721568d04/n8n-io/n8n/releases/tag/beta",
       "file": "media/f195a5e647d31823.png",
@@ -1014,7 +1014,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-23T11:17:55-07:00",
+      "published": "Mon, 14 Sep 2026 13:59:09 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -1032,7 +1032,7 @@
       "source": "Hacker News",
       "kind": "social",
       "lane": "Hacker News",
-      "published": "2026-09-24T07:26:37-07:00",
+      "published": "Fri, 11 Sep 2026 00:45:26 +0000",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "",
       "file": "",
@@ -99454,11 +99454,11 @@
     {
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "title": "n8n v2",
-      "summary": "2.50.22 (2026-12-30) Bug Fixes core, editor: Fix slow workflow lists that filter by trigger node type ( #48914 ) ( 4e405b0 ) editor: Keep expressions when typing with an IME ( #48895 ) ( 48cc127 ) Microsoft SQL Node: Update tedious to 20.6.0 ( #48588 ) ( 9e34c79 )",
+      "summary": "2.50.23 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49030 ) ( e11365c ) core: Limit error size in job-finished message in queue mode ( #49004 ) ( 1e5ca3d )",
       "source": "n8n",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-30T08:21:37Z",
+      "published": "2026-12-31T08:22:53Z",
       "added_at": "2026-11-30T13:02:07Z",
       "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
       "file": "media/8f7a93925ce343d5.png",
@@ -116584,7 +116584,7 @@
     {
       "url": "https://lemmy.world/post/56439584",
       "title": "Iocaine - The deadliest poison known to AI",
-      "summary": "submitted by ManfredMumpitz to selfhosted 75 points | 10 comments",
+      "summary": "submitted by ManfredMumpitz to selfhosted 77 points | 13 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116668,7 +116668,7 @@
     {
       "url": "https://lemmy.world/post/56441342",
       "title": "2.5 MB pure-Go DNS blocker for OpenWrt: whole-home site & app blocking that runs locally offline",
-      "summary": "submitted by jinke to selfhosted -21 points | 3 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
+      "summary": "submitted by jinke to selfhosted -27 points | 3 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116685,7 +116685,7 @@
     {
       "url": "https://lemmy.world/post/56441304",
       "title": "2.5 MB pure-Go DNS blocker for OpenWrt: whole-home site & app blocking that runs locally offline",
-      "summary": "submitted by jinke to selfhosted -15 points | 0 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
+      "summary": "submitted by jinke to selfhosted -18 points | 0 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116747,6 +116747,57 @@
       "video": "",
       "categories": [
         "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.5",
+      "title": "n8n@3.8.5",
+      "summary": "3.8.5 (2026-12-31) Bug Fixes ai-builder: Accept a partial outcome in Assistant browser task reports ( #49013 ) ( f6a2ce6 ) API, core: Handle executions whose stored data is missing ( #49026 ) ( b3581f5 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T08:19:39Z",
+      "added_at": "2026-12-31T08:34:22Z",
+      "image": "https://opengraph.githubassets.com/07a981a9ada3403710bb46c997cfca066012fce89fd86a35c25c3c676e431442/n8n-io/n8n/releases/tag/n8n%403.8.5",
+      "file": "media/f90385c6e460f3ec.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9",
+      "title": "n8n@3.7.9",
+      "summary": "3.7.9 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49027 ) ( a91de76 )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T08:24:48Z",
+      "added_at": "2026-12-31T08:34:22Z",
+      "image": "https://opengraph.githubassets.com/62dc09ac373d6bae78ad7795e08a1c7453d846f7d189d85af4a5bfc7605c9cd6/n8n-io/n8n/releases/tag/n8n%403.7.9",
+      "file": "media/fc51d2dc9812e19f.png",
+      "video": "",
+      "categories": [
+        "home-automation",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.23",
+      "title": "n8n@2.50.23",
+      "summary": "2.50.23 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49030 ) ( e11365c ) core: Limit error size in job-finished message in queue mode ( #49004 ) ( 1e5ca3d )",
+      "source": "n8n",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T08:22:45Z",
+      "added_at": "2026-12-31T08:34:22Z",
+      "image": "https://opengraph.githubassets.com/f0f32578a1eb5000fa75f695bf4cb8f9a2a298075e076bf9fc657c0d91176ec4/n8n-io/n8n/releases/tag/n8n%402.50.23",
+      "file": "media/163cc5e8121956b8.png",
+      "video": "",
+      "categories": [
+        "home-automation",
         "releases"
       ]
     }
