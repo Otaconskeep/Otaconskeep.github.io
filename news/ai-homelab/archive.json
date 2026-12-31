@@ -403,17 +403,18 @@
     {
       "url": "https://www.youtube.com/watch?v=K2IGHj7KQoM",
       "title": "Are Local Models Finally Good Enough?",
-      "summary": "Video from Techno Tim.",
+      "summary": "I have been covering local and self-hosted AI for a few years now - from running models privately at home to what is still running in my homelab today. But to run the larger, more capable models, you need something more specialized than a general-purpose home server with a video",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-05-18T15:00:34+00:00",
+      "published": "2026-09-23T10:55:29-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/K2IGHj7KQoM/hqdefault.jpg",
       "file": "media/01.jpg",
       "video": "K2IGHj7KQoM",
       "categories": [
         "local-models",
+        "homelab",
         "video"
       ]
     },
@@ -471,11 +472,11 @@
     {
       "url": "https://www.youtube.com/watch?v=8NFV6duMKQA",
       "title": "What Is an NPU Actually Good For?",
-      "summary": "Video from Techno Tim.",
+      "summary": "What is an NPU actually useful for? Is it faster than a GPU, more efficient, or meant for a completely different kind of AI workload? I tested the Intel NPU in the MINISFORUM MS-03 using Frigate and OpenVINO, comparing the same workload across the CPU, GPU, and NPU. MINISFORUM se",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-08-22T16:12:28+00:00",
+      "published": "2026-09-23T10:55:29-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/8NFV6duMKQA/hqdefault.jpg",
       "file": "media/322193c3ccae5516.jpg",
@@ -488,7 +489,7 @@
     {
       "url": "https://www.youtube.com/watch?v=qyGbkEtjJ90",
       "title": "Answering your Homelab Questions!",
-      "summary": "Click this link",
+      "summary": "Video from Wolfgang's Channel.",
       "source": "Wolfgang's Channel",
       "kind": "youtube",
       "lane": "Video",
@@ -88969,12 +88970,12 @@
     },
     {
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "title": "Development build (d1a2015)",
-      "summary": "Commit: d1a2015 Date: 2026-12-31T00:56:43Z Subject: fix(llama-cpp): take the full draft head only when two probes say it pays This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "title": "Development build (4512a94)",
+      "summary": "Commit: 4512a94 Date: 2026-12-31T01:44:14Z Subject: perf(llama-cpp): use the 4096 prompt chunk with one slot on shared-memory GPUs This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "source": "LocalAI",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-31T03:20:49Z",
+      "published": "2026-12-31T03:52:07Z",
       "added_at": "2026-11-15T10:01:29Z",
       "image": "https://opengraph.githubassets.com/331eb3aa8a44fe833231290b9796385d54c43d6c91a6458b049da13f0b463b4b/mudler/LocalAI/releases/tag/dev-master",
       "file": "media/b555393f25bc1600.png",
@@ -116567,11 +116568,11 @@
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13846",
       "title": "llama.cpp b13846",
-      "summary": "sycl: rank each top_k_rows pick in its own sub-group ( #35256 )",
+      "summary": "sycl: rank each top_k_rows pick in its own sub-group ( #35256 ) Website:",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-31T02:32:54Z",
+      "published": "2026-12-31T03:43:37Z",
       "added_at": "2026-12-31T03:34:10Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/15357dea264946c4.png",
@@ -116584,7 +116585,7 @@
     {
       "url": "https://lemmy.world/post/56439584",
       "title": "Iocaine - The deadliest poison known to AI",
-      "summary": "submitted by ManfredMumpitz to selfhosted 8 points | 0 comments",
+      "summary": "submitted by ManfredMumpitz to selfhosted 20 points | 1 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116596,6 +116597,40 @@
       "categories": [
         "homelab",
         "communities"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13848",
+      "title": "llama.cpp b13848",
+      "summary": "sycl: replace deprecated barrier with group_barrier, & tidy warnings …",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T02:34:24Z",
+      "added_at": "2026-12-31T04:04:08Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/a3e472536edffedb.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13847",
+      "title": "llama.cpp b13847",
+      "summary": "sycl: fix SSM_CONV for non-contiguous inputs ( #36144 ) Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T03:59:45Z",
+      "added_at": "2026-12-31T04:04:08Z",
+      "image": "https://opengraph.githubassets.com/456c24307927e1463d6a271289a24374ae760219e957233e439c08f2a14294d9/ggml-org/llama.cpp/releases/tag/b13847",
+      "file": "media/0ef3ac304daab754.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
       ]
     }
   ]
