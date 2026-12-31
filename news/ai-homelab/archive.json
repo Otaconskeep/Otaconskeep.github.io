@@ -403,17 +403,18 @@
     {
       "url": "https://www.youtube.com/watch?v=K2IGHj7KQoM",
       "title": "Are Local Models Finally Good Enough?",
-      "summary": "Video from Techno Tim.",
+      "summary": "I have been covering local and self-hosted AI for a few years now - from running models privately at home to what is still running in my homelab today. But to run the larger, more capable models, you need something more specialized than a general-purpose home server with a video",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-05-18T15:00:34+00:00",
+      "published": "2026-09-23T10:55:29-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/K2IGHj7KQoM/hqdefault.jpg",
       "file": "media/01.jpg",
       "video": "K2IGHj7KQoM",
       "categories": [
         "local-models",
+        "homelab",
         "video"
       ]
     },
@@ -471,11 +472,11 @@
     {
       "url": "https://www.youtube.com/watch?v=8NFV6duMKQA",
       "title": "What Is an NPU Actually Good For?",
-      "summary": "Video from Techno Tim.",
+      "summary": "What is an NPU actually useful for? Is it faster than a GPU, more efficient, or meant for a completely different kind of AI workload? I tested the Intel NPU in the MINISFORUM MS-03 using Frigate and OpenVINO, comparing the same workload across the CPU, GPU, and NPU. MINISFORUM se",
       "source": "Techno Tim",
       "kind": "youtube",
       "lane": "Video",
-      "published": "2026-08-22T16:12:28+00:00",
+      "published": "2026-09-23T10:55:29-07:00",
       "added_at": "2026-09-26T14:30:18Z",
       "image": "https://i.ytimg.com/vi/8NFV6duMKQA/hqdefault.jpg",
       "file": "media/322193c3ccae5516.jpg",
@@ -116584,7 +116585,7 @@
     {
       "url": "https://lemmy.world/post/56439584",
       "title": "Iocaine - The deadliest poison known to AI",
-      "summary": "submitted by ManfredMumpitz to selfhosted 64 points | 6 comments",
+      "summary": "submitted by ManfredMumpitz to selfhosted 70 points | 8 comments",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116668,7 +116669,7 @@
     {
       "url": "https://lemmy.world/post/56441342",
       "title": "2.5 MB pure-Go DNS blocker for OpenWrt: whole-home site & app blocking that runs locally offline",
-      "summary": "submitted by jinke to selfhosted -11 points | 2 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
+      "summary": "submitted by jinke to selfhosted -15 points | 2 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116685,7 +116686,7 @@
     {
       "url": "https://lemmy.world/post/56441304",
       "title": "2.5 MB pure-Go DNS blocker for OpenWrt: whole-home site & app blocking that runs locally offline",
-      "summary": "submitted by jinke to selfhosted -10 points | 0 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
+      "summary": "submitted by jinke to selfhosted -12 points | 0 comments Sharing a tool I built and run on my own router - posting here because the self-host angle is the whole point. What it is A single ~2.5 MB Go binary that turns an OpenWrt box into a whole-home DNS-based blocker. Every devic",
       "source": "Lemmy selfhosted",
       "kind": "social",
       "lane": "Lemmy",
@@ -116718,15 +116719,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13851",
-      "title": "b13851: vulkan: optimize matrix-vector multiplications for Intel Xe2 (#35859)",
-      "summary": "vulkan: optimize matrix-vector MUL_MAT/MUL_MAT_ID for Intel B70 further optimizations and tuning correct comment fix spec var fix MUL_MAT_ID bf16 path choice and tune crossover from matvec to matmat update tuning vulkan : use large MMVQ workgroups for IQ2/IQ3/IQ4_NL on Intel Assi",
+      "title": "llama.cpp b13851",
+      "summary": "vulkan: optimize matrix-vector multiplications for Intel Xe2 ( #35859 ) vulkan: optimize matrix-vector MUL_MAT/MUL_MAT_ID for Intel B70 further optimizations and tuning correct comment fix spec var fix MUL_MAT_ID bf16 path choice and tune crossover from matvec to matmat update tu",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2026-12-31T05:46:40Z",
+      "published": "2026-12-31T06:44:33Z",
       "added_at": "2026-12-31T06:34:09Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/ab9398e9b01c62ea.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+      "title": "llama.cpp b13852",
+      "summary": "openvino: resolve view inputs in SSM_CONV ( #36373 ) SSM_CONV now handles inputs that are views Assisted-by: Antigravity Co-authored-by: Mostafa Faheem mostafaaafaheem@gmail.com Website:",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2026-12-31T07:00:21Z",
+      "added_at": "2026-12-31T07:04:05Z",
+      "image": "https://opengraph.githubassets.com/ee97f9e4f7515ba538f98aa494353f9425f82a66d5ec70542a6537eef43e5f7b/ggml-org/llama.cpp/releases/tag/b13852",
+      "file": "media/4c4900a772b77920.png",
       "video": "",
       "categories": [
         "local-models",
