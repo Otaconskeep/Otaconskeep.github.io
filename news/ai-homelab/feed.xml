@@ -5,6 +5,27 @@
 <description>AI and homelab news for people running it at home. Self-hosting, local models, videos, Reddit, and social.</description>
 <lastBuildDate>2027-01-01T13:34:16Z</lastBuildDate>
 <item>
+<title>llama.cpp b13883</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13883</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13883</guid>
+<pubDate>2027-01-01T14:31:45Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/7e88c5ac34487433.png" alt=""><p>Article · llama.cpp. vulkan : use more matmul split-k on Intel ( #36411 ) Assisted-by: Claude Opus 5.6 Website:</p>]]></description>
+</item>
+<item>
+<title>Development build (f203708)</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
+<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
+<pubDate>2027-01-01T14:18:18Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: f203708 Date: 2027-01-01T14:00:32Z Subject: refactor(strata): family descriptor and shared packaging for new families (P0, no behaviour change) ( #14433 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
+</item>
+<item>
+<title>llama.cpp b13882</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13882</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13882</guid>
+<pubDate>2027-01-01T14:13:21Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e0ce5f5004a80acc.png" alt=""><p>Article · llama.cpp. CUDA: multiply the Q8_1 tile scales in FP32 without MMA ( #36369 ) Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so m</p>]]></description>
+</item>
+<item>
 <title>n8n@3.8.6</title>
 <link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6</link>
 <guid isPermaLink="true">https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6</guid>
@@ -33,11 +54,11 @@
 <description><![CDATA[Social · Fosstodon #localllama. Social from Fosstodon #localllama.]]></description>
 </item>
 <item>
-<title>b13882: CUDA: multiply the Q8_1 tile scales in FP32 without MMA (#36369)</title>
-<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13882</link>
-<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13882</guid>
-<pubDate>2027-01-01T12:27:28Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/e0ce5f5004a80acc.png" alt=""><p>Article · llama.cpp. Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so most of its precision is lost. The K-quant kernels before #35431 and</p>]]></description>
+<title>b13884: vulkan: remove hand fusion logic for rms_norm (#35720)</title>
+<link>https://github.com/ggml-org/llama.cpp/releases/tag/b13884</link>
+<guid isPermaLink="true">https://github.com/ggml-org/llama.cpp/releases/tag/b13884</guid>
+<pubDate>2027-01-01T12:28:12Z</pubDate>
+<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/978021fe361561c0.png" alt=""><p>Article · llama.cpp. vulkan: remove the rms_norm hand fusions Codegen now covers the hand-written fusions of RMS_NORM with MUL, ADD, ROPE and SET_ROWS, so their shader variants, pipelines, matchers and graph_optimize rules are gone. ADD + RMS_NORM with partial sums stays, and codegen fuses what follo</p>]]></description>
 </item>
 <item>
 <title>[AIT] Give the AI a controller</title>
@@ -52,13 +73,6 @@
 <guid isPermaLink="true">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3</guid>
 <pubDate>2027-01-01T10:59:28Z</pubDate>
 <description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b986add1664ebc08.png" alt=""><p>Article · Ollama. Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version&#x27;s mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.</p>]]></description>
-</item>
-<item>
-<title>Development build (92144b6)</title>
-<link>https://github.com/mudler/LocalAI/releases/tag/dev-master</link>
-<guid isPermaLink="true">https://github.com/mudler/LocalAI/releases/tag/dev-master</guid>
-<pubDate>2027-01-01T09:37:41Z</pubDate>
-<description><![CDATA[<img src="https://otaconskeep.github.io/news/ai-homelab/media/b555393f25bc1600.png" alt=""><p>Article · LocalAI. Commit: 92144b6 Date: 2027-01-01T09:19:51Z Subject: feat(basalt): add a backend for the Basalt engine on a shared line-protocol driver ( #14428 ) This is an unsupported development build of the master branch. Use a release for anything that matters.</p>]]></description>
 </item>
 <item>
 <title>n8n v2</title>
@@ -7324,7 +7338,7 @@
 <link>https://github.com/webbrain-one/webbrain</link>
 <guid isPermaLink="true">https://github.com/webbrain-one/webbrain</guid>
 <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-<description><![CDATA[Hacker News · Hacker News · llama.cpp. Article URL:]]></description>
+<description><![CDATA[Hacker News · Hacker News. Article URL:]]></description>
 </item>
 <item>
 <title>LiteLLM v1.112.0-rc.2</title>
