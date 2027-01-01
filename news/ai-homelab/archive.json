@@ -117498,15 +117498,32 @@
     },
     {
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
-      "title": "b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)",
-      "summary": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comment in ggml_cuda_load_mxfp4_block use __ldg for the five aligned 32-b",
+      "title": "llama.cpp b13894",
+      "summary": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ ( #36172 ) CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comme",
       "source": "llama.cpp",
       "kind": "article",
       "lane": "Article",
-      "published": "2027-01-01T19:41:06Z",
+      "published": "2027-01-01T21:32:47Z",
       "added_at": "2027-01-01T20:04:17Z",
       "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
       "file": "media/c839d1f2c0cf9b3f.png",
+      "video": "",
+      "categories": [
+        "local-models",
+        "releases"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "title": "b13895: chat : pass add_generation_prompt to Jinja when false (#36520)",
+      "summary": "chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove Co-authored-by: Alde Rojas hello@alde.dev",
+      "source": "llama.cpp",
+      "kind": "article",
+      "lane": "Article",
+      "published": "2027-01-01T21:15:29Z",
+      "added_at": "2027-01-01T21:34:13Z",
+      "image": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+      "file": "media/94aa0f96da47d660.png",
       "video": "",
       "categories": [
         "local-models",
